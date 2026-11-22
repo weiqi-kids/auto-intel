@@ -1,0 +1,16 @@
+{
+  "total_raw": 700,
+  "dup_title": 357,
+  "no_date": 0,
+  "too_old": 169,
+  "gate1_fail": 44,
+  "gate2_fail": 45,
+  "passed": 85,
+  "gate2_samples": [
+    "Hyundai-POSCO recognized at 2026 Louisiana Energy Awards - AOL.com",
+    "EU Imposes 16% Anti-Dumping Duties on Vietnamese Cold-Rolled Steel... POSCO Also Included - 파이낸셜뉴스",
+    "ArcelorMittal breaks ground on $57 million Macon headquarters - 41NBC News",
+    "ArcelorMittal halts mills on energy costs, Italians follow - EUROMETAL",
+    "\"Russia has been trying to destroy ArcelorMittal for months,\" - Zelenskyy - Цензор.НЕТ"
+  ]
+}

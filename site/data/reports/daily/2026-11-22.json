@@ -1,0 +1,276 @@
+{
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T16:03:47.451043Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "honda-2026-11-22-020",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Ford, Honda, and Other Automakers Are Fighting a $375 Million Repair Law — Could Drivers Be Affected? - AOL.com",
+      "companies": [
+        "honda",
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkVUWlVZVlFhWjY1WWc4dzFhdXl1UWV0MkQ3SlJRTWc5WTJycl93RURnb0RKVjUwUFRKV1FUd2FuNXBEbjFSRjJiYkxicS1GTVMtVWxXVXZBMjhjMGNLdzVURXhUbDAxNmYzWk5jTjltTVlxaGs0NmlIem9fUEotWW9yaWdtMjA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bridgestone-2026-11-22-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Videos from after the Penguins' loss to the Predators here at Bridgestone Arena: - DK Pittsburgh Sports",
+      "companies": [
+        "bridgestone"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1ZJbC1vZUVscTJkUmtiWTFOdjI5SElfSUNpVTFONHU1MXlLZTdEenU1YmhvUE43WS05Q25NOERlVE9uMGJobWpqYzRyeGt1ZmFLVGxMYS1sOU9PMVZDVjh4Yy12UzgxVFFHWjFuMnhOaVlvV3VFMWhvdTBqMUg1MC1XT1MzVExuRmdodFNzMkhnMXVKT2NLNE0tMDY?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-11-22-008",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis wins W1tr in braking, steering system orders - The Korea Herald",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "ev_penetration",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iaHB6ekx5aTFMN0JCUXhERGVwLXNEMEdGaE8zY1JPZlozdEJRaU1XWl9rbEVfV0trSWxDNi1yT3hjTWJPc0pET3BSVERuUUtVTE1xMjJZRQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "bridgestone-2026-11-22-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Photos from Penguins vs. Predators, Saturday night here at Bridgestone Arena: - DK Pittsburgh Sports",
+      "companies": [
+        "bridgestone"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNU1GQ21iWEx1UTRiaC1xS3g3R1F5YW90X1NmNW13SU9sOGJzSEhvODJPOEVnenpNSXBBTDFmMDJSQ1hRR0kxTEFTYVlkbWhDYVlDdEVRSWVOcks5bXJkTFNTQjRuUGV5bXpISngtQUVsY3pSYTc4a0RjNi1Sb3lmUjZtdEJSRUpnN2czczF3OVJYNFV0d2lxYm5Qa0Y?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "continental-2026-11-22-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Daniel Garcia suffers arm injury as Continental Classic match stopped on AEW Collision - POST Wrestling",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTGFxZFVnR1JSem0zeHhGTGtkcHhQN2Flc2JuNjRtVDdKZHNCc2xMaEc1UDZyM2VwUGlIZ3M2Y09kYUE1RDFmSzFaVjJBcGQ1OGZXdTR3Rkx6ZEtuR1MxbmZJSjRNWHpLampkRWkzWDFaWWNnS3BWNFpJR212czM1NklESEVZekp4S0FDTk4tOEtMRkZrWTVRTzgyVUlYUS12YTQ3bW9Ic0NGMEZISllHbHVWTDU3X2ZYMjBKNGNxM3EyZXJ1SDJB?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 28,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ford",
+      "to": "honda",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 42,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 37,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 11
+      },
+      {
+        "id": "hyundai",
+        "count": 6
+      },
+      {
+        "id": "continental",
+        "count": 3
+      },
+      {
+        "id": "stellantis",
+        "count": 3
+      },
+      {
+        "id": "bridgestone",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 28
+      },
+      {
+        "id": "earnings",
+        "count": 16
+      },
+      {
+        "id": "ev_penetration",
+        "count": 5
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 700,
+    "dup_title": 357,
+    "too_old": 169,
+    "gate1_blocked": 44,
+    "gate2_blocked": 45,
+    "passed": 85,
+    "pass_rate": "24.8%",
+    "gate2_block_rate": "13.1%",
+    "gate2_samples": [
+      "Hyundai-POSCO recognized at 2026 Louisiana Energy Awards - AOL.com",
+      "EU Imposes 16% Anti-Dumping Duties on Vietnamese Cold-Rolled Steel... POSCO Also Included - 파이낸셜뉴스",
+      "ArcelorMittal breaks ground on $57 million Macon headquarters - 41NBC News",
+      "ArcelorMittal halts mills on energy costs, Italians follow - EUROMETAL",
+      "\"Russia has been trying to destroy ArcelorMittal for months,\" - Zelenskyy - Цензор.НЕТ"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 42 則事件，焦點為Ford、Hyundai Motor、大陸集團相關動態：「Ford, Honda, and Other Automakers Are Fighting a $375 Mil...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Ford, Honda, and Other Automakers Are Fighting a $375 Million Repair Law — Co...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Videos from after the Penguins' loss to the Predators here at Bridgestone Are...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
