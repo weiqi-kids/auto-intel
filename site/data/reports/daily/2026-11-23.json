@@ -1,0 +1,276 @@
+{
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T19:58:45.311153Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2026-11-23-017",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis signs KRW1trn overseas braking, steering deals - Just Auto",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGRKc1pKcUZDRDNkQ2dJYWltX05rVDZBRHB6RDhCZnh0OVBKeWhLTy1yUVFrNjIxQTZmaFRWNUJpTTRMVEhmSW5sTjFXTFpXRWp2aWVMcFZJSjI4Q081cmVPLWlsTzZZLXpVZUs5YU1WbTRfcU10c1VwSUotcklFWEp0UEdEMUthN2JsbEZkX3I4a3lEWGc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "arcelormittal-2026-11-23-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "ArcelorMittal (ENXTAM:MT) Gains From EU Steel Duties, Is The Stock Still Cheap? - Yahoo Finance",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRU1WYkF6Q2hCOXQwSFFITURmajJjTEdTRWhpbDY0eXpFcHRTZ3FYb29ibkRnaXFDM0w4NldlUVhiUXZTZjBEN05ZY1V4MUItNFEtOVYzNHBVdEYta2tKa0htOXZTVVFDQ3oycmRINDNVbVg0VXFnVlpwTVJveVUwREJOMm1xaVdPZFJGT2pENDVINW14WHA4T3JIazhxZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "saint_gobain-2026-11-23-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Air Liquide Egypt starts pipeline gas supplies to Saint-Gobain’s Sokhna glass plants - Daily News Egypt",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNHJ3N2JWRnFCZzF3dzlqTWxmNWxrWm5rYlRWcnZzYVZ1SkEwZXZSUWgxVVNkbW5zcnRVellsUGxBM3BpUUFoTE5ZeVhtTGwyX2pnUmNFUnM3bFp0TmFOUDllY2lrOGRaU0hSc3F4Z1RyeGdnNzNhWUtSbnVvUFgweWZRenpCRHBrdEg0LVpWalN4TUwwanFhZ0RnaG0xWnE0SUlKNlNlSlgtRTJjQ3RaWGNKNWk3Yi1DZWNuOWF3Zw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "continental-2026-11-23-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "TotalEnergies acquires interests in US gas assets from Continental Resources - Oil & Gas Journal",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUE11cW42VkZCN3kyYVpuTnlPLTZ5M1NBbjhmcmliN1NhdHNHVnN6Q1J6clhmb2lSbXU0dVZnSWRrRTNtS1NENVJnblhLUHpIemdRbk1NQXFUMFJoTVUtZi0zMFMycFl0UnJQekVmX2EtMnhfVk9zd2x1aVlyMHl6ZERhc1YtcWY1TVdyOGNQdnVtR2YxSWw0VXJXZWNqR2FzV3A2eEtLSGE1dDFndk5DYjZDUS1WRFhqNkQ1dGp1MUdVSUpMNTRBY2dJNy1BNnZLc25R?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "continental-2026-11-23-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "TotalEnergies makes another big gas acquisition from Continental Resources - Oklahoma Energy Today",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczdZWkFIYzhOTkxjZExZX3RxclhlNTlsR3pZalF4SFExNXV2T3l1WmhrbXVpLVN5Z054dVBObkhYSWJZb1JyY3dDcUFhb0tSR0xvWDZWSXN3ZlhaYklxaHNBbFhDTU44MEdXekxwNHZBQ3NJUmsxXzRfSEp3VlFXbjdOZUQwdU1Hcnl0WDA4WG0xS3FPT3FiNjlpMVFPTUZuX0Zfb0JJRXk1d1d6R2c?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 48,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 86,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.01,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 126,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 121,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 22
+      },
+      {
+        "id": "stellantis",
+        "count": 18
+      },
+      {
+        "id": "hyundai",
+        "count": 14
+      },
+      {
+        "id": "continental",
+        "count": 10
+      },
+      {
+        "id": "tesla",
+        "count": 7
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 86
+      },
+      {
+        "id": "earnings",
+        "count": 48
+      },
+      {
+        "id": "ev_penetration",
+        "count": 11
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 689,
+    "dup_title": 289,
+    "too_old": 165,
+    "gate1_blocked": 42,
+    "gate2_blocked": 44,
+    "passed": 149,
+    "pass_rate": "37.2%",
+    "gate2_block_rate": "11.0%",
+    "gate2_samples": [
+      "Hyundai-POSCO recognized at 2026 Louisiana Energy Awards - WGNO",
+      "ArcelorMittal, Century Aluminum Company, Kaiser Aluminum, Aura Minerals, and SSR Mining shares skyro",
+      "ArcelorMittal (ENXTAM:MT) Stock Could Be 38% Undervalued On Cash Flow - Yahoo Finance",
+      "ArcelorMittal halts mills on energy costs, Italians follow - EUROMETAL",
+      "ArcelorMittal breaks ground on $57 million Macon headquarters - 41NBC News"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 126 則事件，焦點為Ford、斯泰蘭蒂斯、Hyundai Motor相關動態：「Hyundai Mobis signs KRW1trn overseas braking, steering de...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Mobis signs KRW1trn overseas braking, steering deals - Just Auto（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "ArcelorMittal (ENXTAM:MT) Gains From EU Steel Duties, Is The Stock Still Chea...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 689,
+  "dup_title": 289,
+  "no_date": 0,
+  "too_old": 165,
+  "gate1_fail": 42,
+  "gate2_fail": 44,
+  "passed": 149,
+  "gate2_samples": [
+    "Hyundai-POSCO recognized at 2026 Louisiana Energy Awards - WGNO",
+    "ArcelorMittal, Century Aluminum Company, Kaiser Aluminum, Aura Minerals, and SSR Mining shares skyro",
+    "ArcelorMittal (ENXTAM:MT) Stock Could Be 38% Undervalued On Cash Flow - Yahoo Finance",
+    "ArcelorMittal halts mills on energy costs, Italians follow - EUROMETAL",
+    "ArcelorMittal breaks ground on $57 million Macon headquarters - 41NBC News"
+  ]
+}
