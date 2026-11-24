@@ -1,0 +1,16 @@
+{
+  "total_raw": 667,
+  "dup_title": 285,
+  "no_date": 0,
+  "too_old": 149,
+  "gate1_fail": 48,
+  "gate2_fail": 46,
+  "passed": 139,
+  "gate2_samples": [
+    "POSCO International acquires Appalachian shale gas fields for $550 mn to expand US foothold - KED Gl",
+    "ArcelorMittal breaks ground on $57 million Macon headquarters - 41NBC News",
+    "Why ArcelorMittal Stock Is In Focus After EU Steel Import Duties - Yahoo Finance",
+    "ArcelorMittal halts mills on energy costs, Italians follow - EUROMETAL",
+    "ArcelorMittal (ENXTAM:MT) Stock Could Be 38% Undervalued On Cash Flow - Yahoo Finance"
+  ]
+}
