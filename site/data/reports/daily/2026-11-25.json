@@ -1,0 +1,344 @@
+{
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25T18:32:08.445145Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2026-11-25-016",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis says it expects $14.5 billion in global orders this year - upi",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbS1TR0hwOHUwa25aRmtLV1pMQVIyM1BJZjR5bjB6cnNmNFdEeEpEbFdqR0NIc1MxWlRwOThOVC1LT0VqTnlRUlc5VjdDSUdWOFZyRkhKbTY5Mzd3bDNyWGh3RHFDYUt3a2hJbTBwc3MzMkowMkFzMGlYZmptX180aXdCYlpuMWNCaHRjQjBINGdjWVl6QzVB0gGcAUFVX3lxTE1nSGVXeE5TZXNwQnpyM2ZUVjVYVjhDV0JWdjhhYmhpTFV3TzRvenRyMThYQzV1UUdVOE43RnFxaXA3VGozYVhOYXdoYTVhSjd1ckxhWEM2WlplcXR4OHJ1RFFvWkY0V0VEemYtTVJKOXN3WFRNbmdETlZ1TzZkZjgxUzM3ZmJoN01pLVBrQ1NIZFVBVlA3M0pieDBsTA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-11-25-017",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis wins $745 mn in parts orders; full-year overseas contracts to surpass target - KED Global",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95S29uWTZPcmNnRXMyYzRMRThvSUREYzdRMjRvVFBfNGJ1WE16cTdvT25VanNQSHkxdTVGdEd1d2ROdXozWEpoTExQRlZLY2FXZnBYTkZfLXR4TkI5M2t3eUxmTksxUFBINlVZaVU2Yw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai_mobis-2026-11-25-018",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis wins KRW1tr in brake and steering orders - Automotive World",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVd4eE9VQzl2djlRNXlqOXVLMDdORUJfYkdCM1BnNHF2eDEwdXgzejZLUnJVbG1VVmt0azRVQUdxd05DbEZjblpibkoxdXBKSUI2cG1CV1RVdk82ZkRlT3NURm5fM2JsaUpUVC1hRFRPMG1XRG9aMUt1V0ZHQXVfa2lUNHQ2N2pzMGdkTXQ1czFsdC1UaXNn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai_mobis-2026-11-25-021",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Nears 20 Trillion Won in Overseas Orders - Businesskorea",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxZTg1N0kxSEFmWGg5SFl3QllCN3lVWlJYRDFyWUhFY1VxRmtOWWttQjVPSVhRRmNvVXhzdE5sRWZRMGQ3SUswMFBtSmZOcEtRT0NFMGZrd2dMT2RsV0J3Um9Dd0QtYzN6eGhfUmJ6eFJ0dWVW?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai_mobis-2026-11-25-022",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis wins $744 mil. orders from clients in Europe, North America - The Korea Times",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUpiMlBja1BaRHBkWDZ4dXJzeURnNDJMc3ZGX0JDWnUzTFh3dnhQeWxGbnEwVzNOWE01c1JnSGdKSjhYNHZKZTQ4a1BJeDhpV1prWW5OV1pHRmhQV2tfM0RISkdVZEYxQ3lQWnI4N2lxN2piRUNzMnhYRmZVdTh4OHQ0QnZGNjdTZjJhWFViMV9pQVlxNVlHNk1FbmhqTHlYX29GNlJac0VpdnZKejJscVpNX25EQ3JCb2paR3ZJV1dCOGxzQkHSAcsBQVVfeXFMTWJUc2dYNWR6UFVuTDF3QlJNbTdhQnJpQ3VrZjlmTzluUjlmTEg3Tlh5TUVfaTYtd2VhZDFXZ3JMUGx5VGJLWnl0RDd5dmJ0MDJwQWlkTnItOGwzS01CV2Vjc28xT0JTZ05lbGRrSjdZNUVHMk1BdWF4VnQtQXoxLVU4c3B0NWZtTzRfWUpIalRORWh4U2ZnTWZIU2lCV3lPYzRCSGNfTmFLdXhlVFhtLTg4UW5CTXVJXzdkUEJsOTc5OVJOSk5QVWZrNzA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 35,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 68,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    },
+    "auto_tariff_trade": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 13,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "stellantis",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "tesla",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings",
+        "ev_penetration",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 102,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 94,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 27
+      },
+      {
+        "id": "hyundai_mobis",
+        "count": 13
+      },
+      {
+        "id": "stellantis",
+        "count": 11
+      },
+      {
+        "id": "ford",
+        "count": 10
+      },
+      {
+        "id": "tesla",
+        "count": 9
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 68
+      },
+      {
+        "id": "earnings",
+        "count": 35
+      },
+      {
+        "id": "ev_penetration",
+        "count": 7
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      },
+      {
+        "id": "auto_tariff_trade",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 620,
+    "dup_title": 255,
+    "too_old": 139,
+    "gate1_blocked": 45,
+    "gate2_blocked": 46,
+    "passed": 135,
+    "pass_rate": "37.0%",
+    "gate2_block_rate": "12.6%",
+    "gate2_samples": [
+      "ArcelorMittal shares back above their €50.26 support and rebound - Idéal Investisseur",
+      "ArcelorMittal, Century Aluminum Company, Kaiser Aluminum, Aura Minerals, and SSR Mining shares skyro",
+      "ArcelorMittal (ENXTAM:MT) Stock Could Be 38% Undervalued On Cash Flow - Yahoo Finance",
+      "ArcelorMittal Kryvyi Rih needs tax relief during mothballing – Kinakh - GMK Center",
+      "Bridgestone Arena To Host PWHL Takeover Tour™ Game - NHL.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 102 則事件，焦點為Hyundai Motor、Hyundai Mobis、斯泰蘭蒂斯相關動態：「Hyundai Mobis says it expects $14.5 billion in global ord...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Mobis says it expects $14.5 billion in global orders this year - upi（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Hyundai Mobis wins $745 mn in parts orders; full-year overseas contracts to s...",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
