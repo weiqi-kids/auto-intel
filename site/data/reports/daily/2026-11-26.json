@@ -1,0 +1,293 @@
+{
+  "date": "2026-11-26",
+  "generated_at": "2026-11-26T18:14:41.614695Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-11-26-016",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Wins iMEB Brake Order From European Automaker - The BRAKE Report",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tanI0cU5RWVE5UXVReE53T2psQUdaUHFLZHhORFhINWZKTk13dVFCTmlOMjBhS3k1YzZkR2l6amdFZ19Jd1FDRVYwT2FmczFlcHFoZVF1ZUM4LTZ2SjNYNlJIS0dCWFBZeGNOZTRiOHl3SVU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-26-056",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "EV Stocks’ Big Split: Legacy Value Outperforms as Premium Pure Plays Face Earnings Test - ChartMill",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNHpPRU50bmVpNjQ4cXB5bWlZd1Z2UGhYMW84SmhoQjlfclgyN2NsWG5KYTZEY2tkUFZNUHZsR1NrNUpVTnFUTnVvX2trN190a1psbEVmdVlnYVQ5dlJNa3Q0Y25zTmt0VkxNUE9JbWg0M05oOTVPTmdmS3YxaTFIYXRPSDEycXlxWlp5ZVo4alV1YVNWbXpkU2RBWkpXZ3VsVjc1bFJuQmwwWGJ4TC1NSXg3cGJrVHo0T3ZMUlZPNUQ3Y0pnX0dnSm1WU3QwNGl6?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nippon_steel-2026-11-26-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Japan: Nippon Steel cuts 300-series stainless steel prices in Nov'26; distributors grapple with high-cost inventory - BigMint",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "parts_price",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbDdnV0VNVHFMLWxGMkhkUXJqRGZtTEVKSXZrY2c1ZW5SalREQU5OQ3Foakx5UXJ0NnRKNFdGZHFyUUYzd3djcEljdXJkV1p0b3ZuQkJXQVd2dnktczZ3b3o3OUdDTzdfNVF3a1BPSXhsSFpFX3FpcmdtSzlVSktTb1pHNXZsZUVkM0FSY01mNDRpbjJ4d2lYMmlaNUlHSWZ2YUkzRTBFVjFUVjFvb29sVlhydTBFYlU5V0cxSDh0UG9NSUtLbURORGVTUndLckE0b0FZa0ZjcVZhck9wZjBUV29ka0JUQTA3Vl9NZWVhR2Q?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "arcelormittal-2026-11-26-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tauron Signs Deal to Transfer Tameh Holding Shares to ArcelorMittal - TradingView",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGNSVzBkN3YxeFlldDBZMHJJQjkzMGVyMnZ6ZUpGUThpUTRzdlFxMm1qTXJfZWpnSDF1Vi1GNFFhMS1pSzlpZHJzQmZXN0RMXzI4VllYMXg0NkxUeER1TVNrYm9qUkVDU1JiNFhCOWVLV3Z6MXdDakV5X2kyOVdTc2Rra3dWMFF2bmNfQzF2UHhibW1XQ3ViNmE1a2RXWFN3Y0ZGeXpzZGFYUjFmMFYtVW5Vb1JnakVVUFRiV3FtT2FnV0czeUdaU0x3Z0RNbWNUekg4?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-26-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "NGC’s $85m claim revived - Trinidad Express Newspapers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmpQUHVkSlpPZzlzZU1nMUE5V0w5SlM4NkFiVXVTNHF4ckxzZE9JVHRhbTExRTNCODcyTDFkTXVMY3NZODhSUWdLRWFLVHh4WTl5bTN4ZVdfQ2ZrMFdUQk5wSVhrcWM4UU00RDlSd3ZINmJEeFI1NUlmQl9nLW5oM0dqTEJfX1RFSTk3MWxVTmlXTWRuV2sxU3JyY2FqMkxHNGJPM1lyV0RNYVpLZ3o5eVN30gG3AUFVX3lxTFBfZkdWaU9JQWZma1pFRy1ieU41SmhJSjdVNEF6YlE0UkN2VEFaRWlLUVFVZ29iMXdMLUZhSTFqTXA0WWlMTlNMRVhpazk4ZzVoZUtBeFZXSDdCYTFISDBYUlNCTVlNdWxLLXI3ZGRfa1EtQ3RuUW5DRFo0OVo2a0FrVkpCd1E1NFdTUXROVkFkcjV3OWgwR1hQeUlPdjhjbGpoQVZpd2E3YzhnMlVnOG5ObVJZVlo4MA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "parts_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 24,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 49,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.33,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_tariff_trade": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 75,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 69,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 12
+      },
+      {
+        "id": "hyundai",
+        "count": 9
+      },
+      {
+        "id": "stellantis",
+        "count": 7
+      },
+      {
+        "id": "continental",
+        "count": 5
+      },
+      {
+        "id": "toyota",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 49
+      },
+      {
+        "id": "earnings",
+        "count": 24
+      },
+      {
+        "id": "ev_penetration",
+        "count": 5
+      },
+      {
+        "id": "auto_sales",
+        "count": 3
+      },
+      {
+        "id": "parts_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 707,
+    "dup_title": 326,
+    "too_old": 153,
+    "gate1_blocked": 49,
+    "gate2_blocked": 52,
+    "passed": 127,
+    "pass_rate": "33.3%",
+    "gate2_block_rate": "13.6%",
+    "gate2_samples": [
+      "POSCO 1% Foundation Builds AI Detection Systems in Four Wildfire-Prone Villages - 파이낸셜뉴스",
+      "ArcelorMittal Spain targets early December start-up of new Gijón EAF - SteelOrbis",
+      "ArcelorMittal (ENXTAM:MT) Stock Could Be 38% Undervalued On Cash Flow - Yahoo Finance",
+      "ArcelorMittal nears early December start-up for new electric arc furnace in Gijón - Yieh Corp.",
+      "Privy Council rules in NGC’s favour in US$12.6M ArcelorMittal dispute - Trinidad Guardian"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 75 則事件，焦點為Ford、Hyundai Motor、斯泰蘭蒂斯相關動態：「Hyundai Mobis Wins iMEB Brake Order From European Automak...」。主要關注主題為汽車產業通用、財報、電動車滲透率，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Hyundai Mobis Wins iMEB Brake Order From European Automaker - The BRAKE Report（汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "EV Stocks’ Big Split: Legacy Value Outperforms as Premium Pure Plays Face Ear...（電動車滲透率、財報）",
+        "level": "red"
+      },
+      {
+        "text": "零件價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

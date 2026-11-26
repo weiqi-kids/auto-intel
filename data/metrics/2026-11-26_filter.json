@@ -1,0 +1,16 @@
+{
+  "total_raw": 707,
+  "dup_title": 326,
+  "no_date": 0,
+  "too_old": 153,
+  "gate1_fail": 49,
+  "gate2_fail": 52,
+  "passed": 127,
+  "gate2_samples": [
+    "POSCO 1% Foundation Builds AI Detection Systems in Four Wildfire-Prone Villages - 파이낸셜뉴스",
+    "ArcelorMittal Spain targets early December start-up of new Gijón EAF - SteelOrbis",
+    "ArcelorMittal (ENXTAM:MT) Stock Could Be 38% Undervalued On Cash Flow - Yahoo Finance",
+    "ArcelorMittal nears early December start-up for new electric arc furnace in Gijón - Yieh Corp.",
+    "Privy Council rules in NGC’s favour in US$12.6M ArcelorMittal dispute - Trinidad Guardian"
+  ]
+}
