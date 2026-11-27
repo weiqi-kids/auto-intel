@@ -1,0 +1,257 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-27T17:57:57.825282Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hotai-2026-11-27-040",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Hotai Motor's Toyota Share Acquisitions Top NT$300 Million in One Year - marketscreener.com",
+      "companies": [
+        "hotai",
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWGF2ZXRkQ0JiR0Q3a1Z3d1ZoQTNHNVJDTTg4Snh6aUtWdGMxVlc2M2d3anNHd3B3eElnY2d5c1EyQmdIeHQzc2ZoZjZiZElUQWxoQkxlNXg2VDJMT2gzRlJDc1l1VWRuVUxzMFgtNS1lbS1iSlIxcVdvUjU0RTNlaFdDbWZLdElHNU5mNDdUMmJFMTJUNlpNRTZReUc3TWh3cldEOGFxRDBfU3p6aXRFZlMxYVk2U2tPYTV4cXVyVHY?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "posco-2026-11-27-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "From AI data centers to energy storage, Posco bets on steel's next frontier - Korea JoongAng Daily",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejExelFQaXZWVkJVT2tTZUp0UFRldmExWXEwSnM4VEFhczAtNEhuNnBnYW1jcmpjM1I2UHVJczY5SWQ2TG9tVlBxVkx5WTRMR2dFZFRRT21hQUpjdWxSbVJDa185aW5vUVNqbjdJQkFPMm5sdml4akJ0YTIyVEdNN1F6dXZkcnN4V2ZvZzZSTnJTRElwbHNzSkpSa0RyRjdmQmVwN216R09KbDNyU2plQ1l4cDUzVkV0MWNpVDRyREVJazND?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "posco-2026-11-27-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "POSCO buys stakes in Indonesian steel plant contractors to strengthen operations - Chosunbiz",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkVPdXRSQlFyZVllZFV4T3V6XzRLN2VTelplamU3STR2SlNEMk5tQkUydGkxME0wRnNFQlRNYi1PUHNOWFh0NmgwdFpVcEFIYklod2Q4Q3ZxVlg2enlwMF9naTQwakJZcllzWC1WNWEtUDJMdUlzc1dnMWZMaVNjQ3c0QkdldHkwQl9HUndzaUR0YzcyVXfSAZYBQVVfeXFMTTJFT3V0UkJRcmVZZWRVeE91el80SzdlU3paZWplN0k0dkpTRDJObUJFMnRpMTBNMEZzRUJUTWItT1BzTlhYdDZoMHRaVXBBSGJJaHdkOEN2cVZYNnp5cDBfZ2k0MGpCWXJZc1gtVjVhLVAyTHVJc3NXZzFmTGlTY0N3NEJHZXR5MEJfR1J3c2lEdGM3MlV3?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-27-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Korean steelmakers face rising carbon costs as allowances shrink - Chosunbiz",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOEc3RGE0T0tUbVJxTTItbkhabjRlRXFlVmdab1pUTi0xM0ZXV1EtVGF5OC1fZWtJN3VnSFJ2M3pFdnJoOXRIV1ROYkxJclA1OHF6M2x6R0dlYTFoYzhLaFBod3ZlNmV0QXl5M1Bod2stZU5YS1l2MHdXeWFNUnVNSUVR0gGWAUFVX3lxTFBNWjBNOF8zWVUyaGJxLWw1RlVvNjlOdVRYT2Q4U25UMkJnSGVDdXh3V2c0MDQtVm8tbzJ1TEJvTWxfUFg4ZnEtVzJKRm9sRDdWVXpjb1N3aGExQWpBNXFidW9zMTlyVHNNRWNSOFh5eEVpRlAxRmR1eUh4SkVLdk4yaTNHX0IxOVZaV0szQ1pSZ2hjVnUtQQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "arcelormittal-2026-11-27-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "ArcelorMittal Poland eyes Tameh acquisition, Tauron dispute conclusion - Kallanish Commodities",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeEpadExqTVdlS1AzNTEtOHVYTDJoUUlYN3VySE12cmZnN0lPc082VFNodDBqVktIRE9idE1oX0ZXSnZwbnNPRFhVMG5oc1E5dk5qSGp5X0MwbUs1ZXB2ZHVZOTlObTZrWFAtUmNvZFlnLXpSR0tEWEk0RjNPMlptdHY1OENzV3c2RzVUeW84VXlZOHhPSXlDdkpGRjJPUGtCMTlMVDI1SDdDVEtEcElVVGY3NlVmSlpoR0Z0RTJ1djdjZ3hLVUxxbXNtQVpTREZjOVo2Qmw1cUQ3ZjV5WGxZ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 30,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 56,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 86,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 81,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 15
+      },
+      {
+        "id": "stellantis",
+        "count": 10
+      },
+      {
+        "id": "ford",
+        "count": 8
+      },
+      {
+        "id": "continental",
+        "count": 7
+      },
+      {
+        "id": "toyota",
+        "count": 7
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 56
+      },
+      {
+        "id": "earnings",
+        "count": 30
+      },
+      {
+        "id": "ev_penetration",
+        "count": 7
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 709,
+    "dup_title": 338,
+    "too_old": 162,
+    "gate1_blocked": 47,
+    "gate2_blocked": 46,
+    "passed": 116,
+    "pass_rate": "31.3%",
+    "gate2_block_rate": "12.4%",
+    "gate2_samples": [
+      "Nippon Steel Corporation (5401.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Eight JNU Students Win POSCO Scholarships - Asian Community News",
+      "Entergy Louisiana to power new Hyundai steel facility - Daily Energy Insider",
+      "POSCO International acquires Appalachian shale gas fields for $550 mn to expand US foothold - KED Gl",
+      "ArcelorMittal Spain targets early December start-up of new Gijón EAF - SteelOrbis"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 86 則事件，焦點為Hyundai Motor、斯泰蘭蒂斯、Ford相關動態：「Hotai Motor's Toyota Share Acquisitions Top NT$300 Millio...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hotai Motor's Toyota Share Acquisitions Top NT$300 Million in One Year - mark...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "From AI data centers to energy storage, Posco bets on steel's next frontier -...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

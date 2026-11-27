@@ -1,0 +1,16 @@
+{
+  "total_raw": 709,
+  "dup_title": 338,
+  "no_date": 0,
+  "too_old": 162,
+  "gate1_fail": 47,
+  "gate2_fail": 46,
+  "passed": 116,
+  "gate2_samples": [
+    "Nippon Steel Corporation (5401.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Eight JNU Students Win POSCO Scholarships - Asian Community News",
+    "Entergy Louisiana to power new Hyundai steel facility - Daily Energy Insider",
+    "POSCO International acquires Appalachian shale gas fields for $550 mn to expand US foothold - KED Gl",
+    "ArcelorMittal Spain targets early December start-up of new Gijón EAF - SteelOrbis"
+  ]
+}
