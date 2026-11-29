@@ -1,0 +1,16 @@
+{
+  "total_raw": 698,
+  "dup_title": 376,
+  "no_date": 0,
+  "too_old": 164,
+  "gate1_fail": 38,
+  "gate2_fail": 47,
+  "passed": 73,
+  "gate2_samples": [
+    "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles - The Korea Herald",
+    "POSCO International acquires Appalachian shale gas fields for $550 mn to expand US foothold - KED Gl",
+    "Here's How Much $1000 Invested In ArcelorMittal 5 Years Ago Would Be Worth Today - Benzinga",
+    "Vilkul accused ArcelorMittal of using rocket attacks as a pretext to shut down the steel mill - UA.N",
+    "Why ArcelorMittal Stock Is In Focus After EU Steel Import Duties - Yahoo Finance"
+  ]
+}
