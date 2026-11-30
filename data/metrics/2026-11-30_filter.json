@@ -1,0 +1,16 @@
+{
+  "total_raw": 695,
+  "dup_title": 309,
+  "no_date": 0,
+  "too_old": 155,
+  "gate1_fail": 41,
+  "gate2_fail": 48,
+  "passed": 142,
+  "gate2_samples": [
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+    "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles - The Korea Herald",
+    "POSCO International acquires Appalachian shale gas fields for $550 mn to expand US foothold - KED Gl",
+    "South Korea: POSCO stainless steel coil centres seek to raise prices in Dec'26 amid continued losses"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:58:51.753005Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-11-30-098",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "BYD Outsells Tesla at a Fraction of the Valuation. So Why Did Warren Buffett's Berkshire Sell Every Share? - Yahoo Finance",
+      "companies": [
+        "byd",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbWdQcHNXZWFzaHNvQ1FWMTZuVUExOHl6UHRHNVc0Smt2VzhZQlkzaU9jTFl4UG5Zb0R0Y2ViMEx4bjY4OUhLUXNPdExwUEFlUVdBYjJ3ekF2RkJ4b1R1VDBDOU9LX05La2l5RndPQXltX1ItWjM2YjRqeGV3TE1vTzRGYndKRlRLLVdrRnFQUUdoTFQ1TlgxX2JsbHV1Nk13QVJIWQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-30-093",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Polestar’s Q3 net loss widens to $403 million as revenue, margins decline - CBT News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TM0lDdjZ2alNhWnc2MHNxcWN2Mk16SkRLWkNDdWo3b043M2hsemdJV3ZWUTBCaDJRaGZRTWpjb05Ya3FhVFNXTUtlMnJqb1NQc0JHU2ZpUWtZZWtGVnViVlhXZUpsLVMtb0JGQzhtRQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nippon_steel-2026-11-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel Corporation 2027 Q2 - Results - Earnings Call Presentation (OTCMKTS:NPSCY) 2026-11-29 - Seeking Alpha",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdjVyczgzemg2MzdYMWNDNy1ZZUpzdkVWM3cyM0gwcl9JZ09SQ2RkX2ktYmtLNkxoQWtuY3QxRDF1dzhFQW1oQ2pnN3V0dUZCZlJIYlB3QVNGNnBPM3o5NzNiR0RlOUxzME1OM3hSM192SEtGRkhwVzlzZ2JtRDhOaTJscDJLa2NsMkhjTVFpZWFnMS1oUUhONEhUTDB6ZDZGYzNkUENKSG9tSGsxY0U2b3lyaXRCcVE2akYtTVhmQTBEYWliblAxbWh6SDd2dw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "posco-2026-11-30-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nine-month operating cash flow fell to KRW 1.74T at POSCO Holdings (PKX) even as profit rose. - Stock Titan",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3BSVF9DTFlQRzUwTE83VGdyTnA4T0doQTVyLU1ZUW5GQ2JWZkhES0U1UkY0dklBekxGVTBkblRScTBsUzBEV0Vkc092aUxTYXNiOVh5bHIxUTVESHBuVjcwTjV1YTVMTU01cm4zb3FXUEdXaEpDdzhyb1c3bWxZUjV6U0xiWmY4MHlaajN5SkRmNjd2cURoeS1DRXdZbC1DcmMybUZxaDdFV1ZPNnA4ZFRuUQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "posco-2026-11-30-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "POSCO expands advanced materials business for emerging industries - Chosunbiz",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRmg1WGQ0UXl1Ukd4QUdydENBUjVnU19aZGZFakxVN0FueG96OTUxTDRxaF9rRVNDQ1pvQlRnX19RdV9wSF92OFRRZFZrdjFuWjQ3YXNJbDZwRDFseC1VLXNxZl85cFBNalgybjZBeW9fYWtFbnloX2JIdlRlZUNZajhB0gGWAUFVX3lxTE1Ya0Q1SnBVYmtrclc4dHUxaXlhbG80eWlVb29tQUg3RjdGWnBaX0Z1Y1REMUV4eDhWbEJUazJ2R0t0NTFjZDR0WEpkcWZvYUpCTzRLSHVKUU1xMzRFZDJqWHAyRnVkUDBYZkRZMGJsazRoR1NrWHJHZG1qQTE1NndialFmZUd5SWpIc2xfNWpoalg1OC1udw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "ev_penetration": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 46,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 67,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.01,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 115,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 103,
+      "negative": 7
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 16
+      },
+      {
+        "id": "arcelormittal",
+        "count": 14
+      },
+      {
+        "id": "hyundai",
+        "count": 12
+      },
+      {
+        "id": "continental",
+        "count": 9
+      },
+      {
+        "id": "toyota",
+        "count": 8
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 67
+      },
+      {
+        "id": "earnings",
+        "count": 46
+      },
+      {
+        "id": "ev_penetration",
+        "count": 10
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 695,
+    "dup_title": 309,
+    "too_old": 155,
+    "gate1_blocked": 41,
+    "gate2_blocked": 48,
+    "passed": 142,
+    "pass_rate": "36.8%",
+    "gate2_block_rate": "12.4%",
+    "gate2_samples": [
+      "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+      "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+      "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles - The Korea Herald",
+      "POSCO International acquires Appalachian shale gas fields for $550 mn to expand US foothold - KED Gl",
+      "South Korea: POSCO stainless steel coil centres seek to raise prices in Dec'26 amid continued losses"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 115 則事件，焦點為Ford、安賽樂米塔爾、Hyundai Motor相關動態：「BYD Outsells Tesla at a Fraction of the Valuation. So Why...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "BYD Outsells Tesla at a Fraction of the Valuation. So Why Did Warren Buffett'...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Polestar’s Q3 net loss widens to $403 million as revenue, margins decline - C...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

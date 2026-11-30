@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-30",
+  "total_events": 115,
+  "by_company": {
+    "nippon_steel": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "posco": {
+      "count": 4,
+      "sentiment_avg": 0.25
+    },
+    "arcelormittal": {
+      "count": 14,
+      "sentiment_avg": 0.0
+    },
+    "bridgestone": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "continental": {
+      "count": 9,
+      "sentiment_avg": -0.11
+    },
+    "toyota": {
+      "count": 8,
+      "sentiment_avg": -0.06
+    },
+    "volkswagen": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "ford": {
+      "count": 16,
+      "sentiment_avg": 0.06
+    },
+    "hyundai": {
+      "count": 12,
+      "sentiment_avg": 0.04
+    },
+    "byd": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "tesla": {
+      "count": 7,
+      "sentiment_avg": 0.0
+    },
+    "stellantis": {
+      "count": 7,
+      "sentiment_avg": 0.0
+    },
+    "honda": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "ev_penetration": {
+      "count": 10,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 46,
+      "sentiment_avg": -0.02
+    },
+    "guidance": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 67,
+      "sentiment_avg": -0.01
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
