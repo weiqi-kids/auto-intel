@@ -1,0 +1,16 @@
+{
+  "total_raw": 701,
+  "dup_title": 296,
+  "no_date": 0,
+  "too_old": 151,
+  "gate1_fail": 38,
+  "gate2_fail": 42,
+  "passed": 174,
+  "gate2_samples": [
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+    "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles - The Korea Herald",
+    "Hoa Phat plans to supply 660,000 t of HRC to POSCO Vietnam - SEAISI",
+    "State-backed IDC offers to buy out ArcelorMittal South Africa for ZAR1.80 per share - TradingView"
+  ]
+}
