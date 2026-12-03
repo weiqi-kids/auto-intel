@@ -1,0 +1,16 @@
+{
+  "total_raw": 697,
+  "dup_title": 268,
+  "no_date": 0,
+  "too_old": 153,
+  "gate1_fail": 32,
+  "gate2_fail": 62,
+  "passed": 182,
+  "gate2_samples": [
+    "Nippon Steel Corporation (5401.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+    "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po"
+  ]
+}

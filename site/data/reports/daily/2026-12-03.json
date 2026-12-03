@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:59:10.880245Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "denso-2026-12-03-015",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "MediaTek-Denso car chip project stalls as Toyota holds back - Nikkei Asia",
+      "companies": [
+        "denso",
+        "toyota"
+      ],
+      "related": {
+        "customers": [
+          "toyota"
+        ],
+        "suppliers": [
+          "denso"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkpzZV94eG5ON3djRzBSOE55S1FsTjdfY1dfaFJ1VmpSclVDSE00NDF1SVdEdm1hT1N5SFBVbGhHdm5QeC1pVFdnaGVENFpudUs5SFM2aUJYNmhsSGRyUlZRenV6UHlXQmQ3V2hKRXdCSElUdWJGX2N0RGNSeWNnWmJURC0xTnU2bHZobXlrRFNKR0tWbTViRWFPRm9mSDd4dXhrVVRHNA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-12-03-024",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis to show robot hands at CES 2027 - Aju Press",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWjBMREp4N084bzVBZGkwd0dwVENadl9tazEyV1Q1ZVhXZlRzbTZjeFJSQUFDSlBGVmJsQzRNX0FHN0pEZTZBVTJFYnF6UWZ1S3ZmdjJxaHJSdGc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai_mobis-2026-12-03-025",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis to Showcase Robotics Convergence Technologies Beyond Mobility at CES 2027 | Corporate - EQS News",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUi1SQWgyQnZBMjFKWEdCeXFWSlgwenktS3lCbkxUY2ZvMzRoQzI1V2wxSHFRTndlVlQ1b0p0aDBxLUViVEhwelZBRklzRzRBd29yS0U0bms3NFhBbmoyQzNoVTFrMU1ueEt0cEluSXJVdGJ2WEJseG9KY2dhR1c4UVlSSk9tTlVMMWIxSHdPRVRJX1lFamxPUW1VdXBVRGFTRGE0S2tRcXNtQW5LRVRqYlNpczkzN20tcWQ0bkhVU3p6SmRZb3lfa29ReWJ6Qm54aUFXMlUtcmRwWnBwWW4wWnp4WVRLaHU3eE5qV200Y0dlbUZnUmhxVTdfSQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai_mobis-2026-12-03-026",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis to unveil robotics strategy and mobility tech at CES 2027 - Chosunbiz",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzdOT25rdHNPR1dlaU9BZjRiVUpWRnFCTlREcTU5d2hZV251aG5lb1NFMXBrLVZoVnJlRThGM3N0Zk55MEY3TlVPMWViZzBJcGl6WDdRdGRrcEp3cXR4TlVRaEIwM3Y3Zk1pbV9MRVY5Qm5wa0FzeGV3SDJsUGtzR3NB0gGWAUFVX3lxTE9lZXRHVmtxMmczWG5pU21ZVGRuYkhaNUtlVWxhN3o1YXMtWFlVR3MtcDFwTGhRUGcwMU5tQ2Vzb1JLd21CY3BaR29ycWxMRmEwbWpQUnV2RlRDWi04dkp0UnUzTVhJa0hjSHNUSnJxOWJuM2xqYXJkZnY0cE5IbDN2bkR3SldOazZsb2NCVDMtZFRNQmRuZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai_mobis-2026-12-03-028",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis to Unveil Robotics Parts Lineup at CES 2027 - Seoul Economic Daily",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU25mbm96WER2NUo3VFZtel9TVGFNMWx1N29nQlR1U3FWUld1aVRucEtXX0k4WFNNcFltRXlMZTRtdy1xQjQ2QS1nMnJjRTM4cllaaDZ5LU5TekxUdUU1c1hOVzNuUkNUdWwzTEIwMlhZdml3ZTFOWXZJQ1dZMW9SYThmOVA4eDhoVkpYVUh2MFphM00zQVlCUkVFYU4xREN5R0E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 28,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 39,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.01,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 8,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 66,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 57,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 22
+      },
+      {
+        "id": "continental",
+        "count": 8
+      },
+      {
+        "id": "hyundai_mobis",
+        "count": 8
+      },
+      {
+        "id": "saint_gobain",
+        "count": 7
+      },
+      {
+        "id": "stellantis",
+        "count": 5
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 39
+      },
+      {
+        "id": "earnings",
+        "count": 28
+      },
+      {
+        "id": "ev_penetration",
+        "count": 5
+      },
+      {
+        "id": "auto_sales",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 697,
+    "dup_title": 268,
+    "too_old": 153,
+    "gate1_blocked": 32,
+    "gate2_blocked": 62,
+    "passed": 182,
+    "pass_rate": "42.4%",
+    "gate2_block_rate": "14.5%",
+    "gate2_samples": [
+      "Nippon Steel Corporation (5401.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+      "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+      "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 66 則事件，焦點為Hyundai Motor、大陸集團、Hyundai Mobis相關動態：「MediaTek-Denso car chip project stalls as Toyota holds ba...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "MediaTek-Denso car chip project stalls as Toyota holds back - Nikkei Asia（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Hyundai Mobis to show robot hands at CES 2027 - Aju Press（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
