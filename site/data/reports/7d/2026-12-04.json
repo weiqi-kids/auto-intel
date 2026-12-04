@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-04",
+  "date_range": {
+    "start": "2026-11-28",
+    "end": "2026-12-04"
+  },
+  "generated_at": "2026-12-04T16:44:03.050161Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "posco-2026-12-02-024",
+      "date": "2026-12-02",
+      "title": "Port of South Louisiana greenlights $400M bond to build megadock for Hyundai-Posco steel plant - WBRZ",
+      "importance_score": 1.0
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "honda",
+      "company_b": "hyundai",
+      "co_mention_count": 3,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 147,
+      "last_week": 218,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": 0.02
+    },
+    "industry_general": {
+      "this_week": 236,
+      "last_week": 390,
+      "week_over_week_change": "-39%",
+      "sentiment_this_week": 0.01
+    },
+    "ev_penetration": {
+      "this_week": 29,
+      "last_week": 48,
+      "week_over_week_change": "-40%",
+      "sentiment_this_week": 0.09
+    },
+    "auto_sales": {
+      "this_week": 9,
+      "last_week": 11,
+      "week_over_week_change": "-18%",
+      "sentiment_this_week": 0.22
+    },
+    "guidance": {
+      "this_week": 4,
+      "last_week": 8,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "posco": {
+      "event_count": 8,
+      "sentiment_avg": 0.19,
+      "rank": 11
+    },
+    "bridgestone": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "continental": {
+      "event_count": 29,
+      "sentiment_avg": -0.03,
+      "rank": 3
+    },
+    "ford": {
+      "event_count": 46,
+      "sentiment_avg": 0.01,
+      "rank": 2
+    },
+    "hyundai": {
+      "event_count": 59,
+      "sentiment_avg": -0.02,
+      "rank": 1
+    },
+    "stellantis": {
+      "event_count": 22,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "tesla": {
+      "event_count": 18,
+      "sentiment_avg": -0.04,
+      "rank": 6
+    },
+    "arcelormittal": {
+      "event_count": 21,
+      "sentiment_avg": -0.02,
+      "rank": 5
+    },
+    "magna": {
+      "event_count": 4,
+      "sentiment_avg": 0.13,
+      "rank": 15
+    },
+    "toyota": {
+      "event_count": 11,
+      "sentiment_avg": -0.04,
+      "rank": 9
+    },
+    "byd": {
+      "event_count": 8,
+      "sentiment_avg": 0.19,
+      "rank": 12
+    },
+    "nippon_steel": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "volkswagen": {
+      "event_count": 5,
+      "sentiment_avg": -0.1,
+      "rank": 14
+    },
+    "honda": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 16
+    },
+    "gm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 17
+    },
+    "saint_gobain": {
+      "event_count": 13,
+      "sentiment_avg": 0.23,
+      "rank": 7
+    },
+    "aptiv": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 18
+    },
+    "denso": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 19
+    },
+    "hyundai_mobis": {
+      "event_count": 9,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "yulon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 20
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 764,
+        "last": 829,
+        "change_pct": -7.8
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-28",
+      "event_count": 61,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 53,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 125,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 149,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 129,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 150,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 97,
+      "sentiment_avg": 0.06
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-28 ~ 2026-12-04）共 764 則事件，重點為「Port of South Louisiana greenlights $400M bond ...」。聖戈班表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "浦項鋼鐵",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Bridgestone",
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "大陸集團",
+        "reason": "本週出現 29 則相關事件且情緒偏負面，需特別關注。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

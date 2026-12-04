@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:44:02.872936Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tesla-2026-12-04-025",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker’s Own Hands-Free Driving Tech - Benzinga",
+      "companies": [
+        "tesla",
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWlnNVlaSVcyWkJnekNHNzFFUWw2WkFzOVg5Z29QSWt5ZzNOTWVzakhrdUN3Z2prREZCTTBoZTcySXNzWUlBamJOZDJaRlZkcEpUeGtvNjhITXdtQlRiakdKQTFndG1VTlVOTS1xZ1owR0w5Y1A5YlQ3UFpjcEgwOEtUU19tTGlHRkd2ampjSG9HZUl4M1l2UlNfTS1wV0djZ194Um1pQWRjNl9ucG12UmFPMWU3NFVQNWtYU19RWEtDNEVGLUIzSVZsYUw3Znhwdnc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-04-023",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "What Top Investors Are Doing Now: Buy Plunging Chips, Sell Hyundai Mobis - 매일경제",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiM25WT1FoT1ZWNTFlN0gyRnNYOExCUUVqZDFSRTE5QWpzRFlKR0ZjanhhaHVVVjY1NEtaQjViQS1id1MzS1RZQ0NhSlJBbmM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "byd-2026-12-04-044",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units - CnEVPost",
+      "companies": [
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclJNRjFlZTFYM0QwX0gwSmI4WEVDenZuZGxfbGtnRGJETXZtZnFfU1gxOVFtSlJOLV9jRjZkSzlmd3RyQnlMVFMtbnUwZTlsTjZYUFU1bjA4eVZtM0ZWb3BpQ0x0a2Q2NVpxV29sTFRQVVVXNW1CTW1TNWNqVzZYTnFVTkVPeHZ4Rzh5T1QwNy05M3BxYTRWR0lB?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-04-075",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "UK EV sales hit record 34.3% market share: Top 10 best-selling electric cars - Beinsure",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcm9RRWtpYzVWZEtOdnZVRXJFMDlzUHdzM2xleWkzUWtUVnJSTGJsVUd3d0liN1A3SVpnZFpOZ0liaFIzZnViZUk4dngtSmthVjZNN2VHSVo2NnhfZENTQVVPcVJJVU1xOWVBN1J2VnNDTXhsSWNkQ2VpeUZjREhEN2VBWQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-076",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Sales of EVs hit record share of new car market in the UK - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFNMM3g4ejh2cm1TZFloN3Y5eVNOQ3hhckJuazhZaFVlR3FWOHhwWlVIOGlBaFcybWVfbkhaeWFiMkJDcnFaN3ZQVWdUMkprNS14Uzk2N1V5NFNRQ2ZnQ1JobTdnaXZJZmhHTHJBaXdFREZuQ1JpTlFiRG9NbzMwUkdfSEdTdEhoSTFF?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 39,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 61,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.29,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 97,
+    "sentiment_distribution": {
+      "positive": 11,
+      "neutral": 82,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 15
+      },
+      {
+        "id": "hyundai",
+        "count": 10
+      },
+      {
+        "id": "continental",
+        "count": 7
+      },
+      {
+        "id": "stellantis",
+        "count": 7
+      },
+      {
+        "id": "saint_gobain",
+        "count": 6
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 61
+      },
+      {
+        "id": "earnings",
+        "count": 39
+      },
+      {
+        "id": "ev_penetration",
+        "count": 7
+      },
+      {
+        "id": "auto_sales",
+        "count": 7
+      },
+      {
+        "id": "guidance",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 700,
+    "dup_title": 276,
+    "too_old": 151,
+    "gate1_blocked": 37,
+    "gate2_blocked": 50,
+    "passed": 186,
+    "pass_rate": "43.9%",
+    "gate2_block_rate": "11.8%",
+    "gate2_samples": [
+      "Nippon Steel Corporation (5401.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+      "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+      "Nippon Steel Sakai Blazers - Tokyo Great Bears 1-3 - Flashscore.com",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 97 則事件，焦點為Ford、Hyundai Motor、大陸集團相關動態：「Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker’...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker’s Own Hands-Free Dri...（電動車滲透率、財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "What Top Investors Are Doing Now: Buy Plunging Chips, Sell Hyundai Mobis - 매일경제",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
