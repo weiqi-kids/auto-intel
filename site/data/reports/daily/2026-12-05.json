@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:55:11.175110Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ford-2026-12-05-009",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Ford, General Motors, Stellantis stocks fall for week ending Dec. 4 - USA Today",
+      "companies": [
+        "ford",
+        "stellantis",
+        "gm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeW05US02LVVZaEs3amhqcXpLY2JPd1JzTkVxTVhpczlINU5ZUkV5X0NwdVMtOGtXTzM3N3AzRWxTenl2NGxZWVUxVlRRR21MZnlGVnE2RXVqQ09TLWxJTmQ4bkltaEVuZGFDbG5NZWt1LWJDeFhCY3ZjVmY3YnhYT2t0aHRuMmc1cXlBbGJkQUwzTkpST0tSMHk5eklSdnhUY3JpSG00SC0tNThJV3Ruc3BqTjU5ZjJrQTBIS2ZROFBGS1UwRmc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ford-2026-12-05-015",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Ford, General Motors, Stellantis stocks fall for week ending Dec. 4 - Yahoo Finance UK",
+      "companies": [
+        "ford",
+        "stellantis",
+        "gm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm9hcHBoYVIzSWthZHJjd1l6RGFVcUFGNWphaGE3M01hRUQ4dVNVeXFzU2hYUkloMGtuMWFLSnFhT0hHM3hmUUNHTFhVQVdUWGU1RG5VMkgycjh4VHFuQmJhVVhMZzQ5Rm1YYmEwZGtxa2RzZDNLUDhVV3NhRGRLdUIyUWM4VDBmd21aQ25pTTg?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nippon_steel-2026-12-05-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel Corp (NPS.DU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4MFE4NUhDd256eXl0ZUdSVXFmMVd6eUZKblpWTk1MT0k4dnNrZHFRSHJqMDR3a1U1b3JaTFZHeHQ1d2RPcnpzS0ltSFBPQS1JcVM1c0c5NF95Q1VzaUV3NFpsWHE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "bridgestone-2026-12-05-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bridgestone plans to close manufacturing facilities in Kings Mountain and Gastonia, NC - WCNC",
+      "companies": [
+        "bridgestone"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUGFReThFTlBpNG43ZnRWbWNVVDFnQllwY056ajBzM0E1VXluNlRKRk51NlNCdjJXUWNBSF9QemY3TENGd3p1S2E5aklyWnhYeC02WEhjWlRpaTUybjh0LVl3YW1GMWthYUNtbUtDbmlXRjlpQkNQZU5iOGVhQXBKcU1KdVpRUFJLVkc1MEVySHo1SmZDZWlWTGhGVm44TjU3bDRVT0dxSkZ1Y3Axbm9kd2Rwakg4eVFjeUk5UE55YmdXaGwzRTE1WjhzQ3Q5a2VrQ2ZJVFRTeGstbzlFamhqUjFYR1F3dEgycTVXbHhIMVFpdHBzN21pcWNNbmVsdnM?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "bridgestone-2026-12-05-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bridgestone plants in NC set to close by middle of next year; more than 100 jobs impacted - WCNC",
+      "companies": [
+        "bridgestone"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdkM4REdIYVNxbENOZlI5R2tSQ0VURkhXZHNNRlpUWjV6TXR0SXE0ZUQ5cUg4S0pwN0VzOHlBblRqZThUZXVtRWQ4bm5lOFRfbkhubHRzX1lFTzVUdWU1QkhZUUNhZlpycF9qY0RqRnVNYTV6RlpoVTJVV1BHR1RMMW5aMkRScVpDVWxTMFBBYnEtUnkxa1ZXMnZQTTN0emR1LXZ1Z3dhdDNjSkdpbnUtM2VkNHZIcEV5b1Q0TzZKekpSWlVVV2NRSHk0X3RhcTF2d0dGa2V5MkRUMU9qLUM1a3ZZZVZQSThwZjExak5Sa0hiU0kxX0ZRUDRGZUJNZ0to?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 31,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.38,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ford",
+      "to": "stellantis",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "gm",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "gm",
+      "to": "stellantis",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 42,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 36,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 12
+      },
+      {
+        "id": "stellantis",
+        "count": 5
+      },
+      {
+        "id": "bridgestone",
+        "count": 3
+      },
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "nippon_steel",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 31
+      },
+      {
+        "id": "earnings",
+        "count": 8
+      },
+      {
+        "id": "ev_penetration",
+        "count": 4
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 692,
+    "dup_title": 366,
+    "too_old": 142,
+    "gate1_blocked": 33,
+    "gate2_blocked": 53,
+    "passed": 98,
+    "pass_rate": "30.1%",
+    "gate2_block_rate": "16.3%",
+    "gate2_samples": [
+      "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+      "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+      "POSCO labor, management agree to overcome steel crisis - The Korea Times",
+      "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles - The Korea Herald"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 42 則事件，焦點為Ford、斯泰蘭蒂斯、Bridgestone相關動態：「Ford, General Motors, Stellantis stocks fall for week end...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Ford, General Motors, Stellantis stocks fall for week ending Dec. 4 - USA Today（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Ford, General Motors, Stellantis stocks fall for week ending Dec. 4 - Yahoo F...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

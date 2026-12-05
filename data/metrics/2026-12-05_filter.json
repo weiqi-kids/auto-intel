@@ -1,0 +1,16 @@
+{
+  "total_raw": 692,
+  "dup_title": 366,
+  "no_date": 0,
+  "too_old": 142,
+  "gate1_fail": 33,
+  "gate2_fail": 53,
+  "passed": 98,
+  "gate2_samples": [
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+    "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+    "POSCO labor, management agree to overcome steel crisis - The Korea Times",
+    "Hyundai-Posco’s $5.8b Louisiana steel mill project clears financing hurdles - The Korea Herald"
+  ]
+}
