@@ -1,0 +1,16 @@
+{
+  "total_raw": 695,
+  "dup_title": 387,
+  "no_date": 0,
+  "too_old": 147,
+  "gate1_fail": 28,
+  "gate2_fail": 54,
+  "passed": 79,
+  "gate2_samples": [
+    "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+    "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+    "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po"
+  ]
+}
