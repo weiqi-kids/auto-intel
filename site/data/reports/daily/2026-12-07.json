@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:33:40.635218Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2026-12-07-027",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Phoebus Holds Ulsan City Day With Actress Yura Charity Toss - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzhISE9GYjBuQ25WeHBYQ3hKTzl1bzlxbWpyUEpLd1daRjJTY1BLaVI1ZzdmOHAyQU5OX1gwbTR4eDRIa3ExazlCRVJveG5nLTVhb0ZYc1BORzR0VTJROHprdlNYUlR0ZllIWGxNMkRjRXQtbHl0emFoSjJmUjBCNl9pbmJMQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "aptiv-2026-12-07-030",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Toyota’s Captive Finance Arm Gets New Leader - F&I and Showroom",
+      "companies": [
+        "aptiv",
+        "toyota"
+      ],
+      "related": {
+        "customers": [
+          "toyota"
+        ],
+        "suppliers": [
+          "aptiv"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEticEF1LW9XWWVVX01KRTUxemYzcmRPTlhRQTBOdExxQkt5bTJiczViTlVuSkh2S2ZZaWZFTnB0bkFja2RDSnFoejNmaTBfaUdKQTBPcG9McUFFWmd0Q3ZIUXR2MXcxazlQMGo4eVhJMk1ldzJQSzYxeFlyMTZHOVdn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-07-043",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Tesla, Hyundai battery supplier LG Energy Solution shuts all plants globally after cyberattack - Moneycontrol.com",
+      "companies": [
+        "hyundai",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2pzZzZOYzNib2NUYzhnWVdmUTFVUU5sanBVdVZveTcyUFlSY01hMVQ2VmhHbm5vWEQxblVnT0kwUmZDUWQzNGtpSWRubXJQcVZVczF4RWcydEphUjlUdmVtV0RvakJnTWhkcGxTZ3ZhNldBNktENGxfeDd0Z3l1UnU1Tzl4ZTQ5LWxTeWE2bjFwczBDQUxYcVY4bW1BRjdOVUpDNHhobFhmUGdBQ0hOR0dUc04zZFJSSnc5NS1lbkdISWFxbkNGRE9uY1kyRnJFNVpEcV93OEdndDdSdjNBdVVUYk8?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai_mobis-2026-12-07-028",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Liquidates Another China Plant, Accelerating Restructuring - Seoul Economic Daily",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOem5DT2VKVU9LalRyUFJQZU1tUXZQY3BqdGgzTkZpU2J1QkRNbHV3MWVHV2hTdENJUmVZOHRIRnVwcUN4UEhoVTIwZVB1d0p4NUJtaktFZzZoeG5mbWZPcU53SmFQTFZ2MHNzUzcxZU56cnJJbG9DeUg3OHhxVHgzc01VaERZN1ZwNWVmSVV3SjVTSFoybzU2M0J2NUs5bTREdXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "stellantis-2026-12-07-054",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Why Stellantis CEO Antonio Filosa has few quick fixes as shares hover near record low - Automotive News",
+      "companies": [
+        "stellantis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ2prTU5OUmtzUVRxbHNUbFJNMHU1dmVlNmNhLTBhYmpxZEhhQkZjbmtQOFdLSzlsUzN4a3p2MHZZaU14NlZRNlEzc21NWjBLZU9kUlJZSWZYLXhFWjNjc3ROdjMyN09sVlVRdXpUVXVKYjk2Y2loWU9pOTVNdDUyRHdheVNiSGdWSHc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 52,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 64,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 119,
+    "sentiment_distribution": {
+      "positive": 8,
+      "neutral": 108,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 19
+      },
+      {
+        "id": "hyundai",
+        "count": 12
+      },
+      {
+        "id": "stellantis",
+        "count": 12
+      },
+      {
+        "id": "tesla",
+        "count": 11
+      },
+      {
+        "id": "saint_gobain",
+        "count": 7
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 64
+      },
+      {
+        "id": "earnings",
+        "count": 52
+      },
+      {
+        "id": "ev_penetration",
+        "count": 7
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 692,
+    "dup_title": 310,
+    "too_old": 140,
+    "gate1_blocked": 37,
+    "gate2_blocked": 60,
+    "passed": 145,
+    "pass_rate": "38.0%",
+    "gate2_block_rate": "15.7%",
+    "gate2_samples": [
+      "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+      "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+      "POSCO labor, management agree to overcome steel crisis - The Korea Times",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - megaproject.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 119 則事件，焦點為Ford、Hyundai Motor、斯泰蘭蒂斯相關動態：「Hyundai Mobis Phoebus Holds Ulsan City Day With Actress Y...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Mobis Phoebus Holds Ulsan City Day With Actress Yura Charity Toss - 조선일보（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Toyota’s Captive Finance Arm Gets New Leader - F&I and Showroom（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

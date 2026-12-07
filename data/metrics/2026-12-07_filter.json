@@ -1,0 +1,16 @@
+{
+  "total_raw": 692,
+  "dup_title": 310,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 37,
+  "gate2_fail": 60,
+  "passed": 145,
+  "gate2_samples": [
+    "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update",
+    "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+    "POSCO labor, management agree to overcome steel crisis - The Korea Times",
+    "Port approves $400M dock financing for Hyundai-POSCO mill - megaproject.com"
+  ]
+}
