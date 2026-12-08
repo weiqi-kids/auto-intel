@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:08:13.252983Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "posco-2026-12-08-001",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "POSCO and Hyundai Steel shares rally despite US tariffs on strong demand for Korean steel - 머니투데이",
+      "companies": [
+        "posco",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "posco"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12d3R1dF9acXdGbFFGMldJZFUwXzhpMFVTWld3WnhmTWVVZXRDVjlQdl8wdmtJbDJWaDhsZGtjSUgwSkhMX2lmNTRBNV92WTRwRkQ4Q3V2aGhicTZGak5sS3hZdTZfMndCamFTVA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-12-08-025",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Coach Yang Dong-geun Sighs Over Four-Game Losing Streak - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUVVQTBLdzllNHVuQnRjNUhzQ3dQOG16U2o5Q1BfcG14azdVSHI0eEtZLTNwTnFuQXVJbjRWbjFKcDc1clhqOXVuWlMwWVlBVlJGTEhXWGVMTW52aVRlQ2RLTW9PN1pETTVwVHJ0UndMYkhZSkNaWW80R200QWZaZXJLTlVWZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "byd-2026-12-08-043",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "BYD vs. Tesla: Which EV Automaker Giant Stock Is a Better Buy for 2027? - Yahoo Finance",
+      "companies": [
+        "byd",
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTFRREVrX2dJRThfbGsySlBmakF5UWZpRlRLTFMtMmNYT1pjWHBWOVhLN1hRclVhbl9mQl9KNlVwWU5KOHpucGdaUmJZU20zaWRlNTZRQ1l1UmlSbjRGTHBiUGI3SVJnUmF4a0RLZmdHYkFtOEx0QnhhWkRIZ1FkRERFdTY3Q21ZVmxXRUJsU0dUNWRo?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "ford-2026-12-08-053",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "2027 Detroit Auto Show to Feature Ford, GM, Stellantis, Toyota, and More - DBusiness Magazine",
+      "companies": [
+        "ford",
+        "toyota",
+        "gm",
+        "stellantis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlFMQTRqWmZaY2NMSkZjS3E0Z0RxbG9rNU15dVczRXVMYjhTYmVEa090V2hhSFpuRFc4SFFVUUowRjRFS0JXeGNheVJKY1c5MG1ST0ZNQmJpamdXMTBWeklLenZoc25NNGVmcVAxRnhxTnlYMFA4WmNoajdYUzgzUFVwSFFOMTdCR2YxQ2wwWjBRTDE2N0Zaajk4SzhjUmdBY0JCYWZCczlYdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai_mobis-2026-12-08-026",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Extends Spellman Three Weeks, but He Misses Dec. 8 Game - 매일경제",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mZkVJVVBKdFFfd1dkTU55dTIxWGFfTWEyUlNrblhjWG5pdlRMNjQxOWZqa2VOWGpkN1Y5S0FmcTg5ZThiMjcyak1FNFNpVkZj?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 44,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 79,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "parts_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "byd",
+      "to": "tesla",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "ev_penetration",
+        "industry_general",
+        "earnings"
+      ]
+    },
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "earnings"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "toyota",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 114,
+    "sentiment_distribution": {
+      "positive": 8,
+      "neutral": 102,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 14
+      },
+      {
+        "id": "stellantis",
+        "count": 11
+      },
+      {
+        "id": "ford",
+        "count": 10
+      },
+      {
+        "id": "arcelormittal",
+        "count": 7
+      },
+      {
+        "id": "tesla",
+        "count": 7
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 79
+      },
+      {
+        "id": "earnings",
+        "count": 44
+      },
+      {
+        "id": "ev_penetration",
+        "count": 2
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      },
+      {
+        "id": "parts_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 647,
+    "dup_title": 275,
+    "too_old": 136,
+    "gate1_blocked": 44,
+    "gate2_blocked": 59,
+    "passed": 133,
+    "pass_rate": "35.8%",
+    "gate2_block_rate": "15.9%",
+    "gate2_samples": [
+      "SMM steel | Nippon Steel Trading to Invest in Vietnamese Steel Pipe Manufacturer SRE - Shanghai Meta",
+      "ESR, Mitsubishi Estate, Nippon Steel Kowa Real Estate and JOIN to Develop Five Logistics Facilities ",
+      "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 114 則事件，焦點為Hyundai Motor、斯泰蘭蒂斯、Ford相關動態：「POSCO and Hyundai Steel shares rally despite US tariffs o...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "POSCO and Hyundai Steel shares rally despite US tariffs on strong demand for ...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Hyundai Mobis Coach Yang Dong-geun Sighs Over Four-Game Losing Streak - 조선일보（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "零件價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
