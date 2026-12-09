@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:14:04.150252Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-09-021",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Motor Group's 'Physical AI' Revalued: South Korea's Hyundai Mobis Surges 9% - BigGo Finance",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SaXo5Q183T1ZSMGxzbUdNVkYyMVV0aDVyU1V6eExCcV84TDNXUDhiZDYyS0drRVBZRjlQdF9YemxoNUJHODVScXhFZUVLcjNsTjh4YjN5Rjk4Y0h1aEkxYnZUNmNmMmduNU1pTzZrUjNoTHpMd1E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-09-022",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Shares Jump 9.1% to 700,000 Won Ahead of CES - 매일경제",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsVmtsbEQ5cG5KZ0ZqQ29wbW9fdFhvU242OG1VVEY3NU9pZl96OGNLTGlaWVJ1YTJ2MlptMFZSZi1jQUNaQTdxbnVYOGFsWWc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-09-025",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Ulsan Hyundai Mobis Rookie Kim Seung-woo Records Double-Double - 조선일보",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZVhUQW9zVDR0d0pfdHlYZE9zN3FvUHBKS0ktVkNkRWU2NzZqcjRTMGQ3a1NGMUZ2bXFtU3pSeUc4MldwQmc1OHJacjc0VU5kd0R1dmdmbFBOY1Z3VkVZbm9hSU9JYkpRZ052bU9MSDV2dE5EcjJSMFhTRHJpTlFBdS1KWVNGdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai-2026-12-09-046",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Hyundai Nexo beats Toyota’s hydrogen range record in Japan - Automotive World",
+      "companies": [
+        "hyundai",
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0tLOTBfZEtYazhrLVVPNGZKS2F4Sm56cVZ2Nk9TS0w0TXphdlYyV2g1UFQ0MDlzcTRzUmlZQ2x2SEFZdTNRblctdzNHbTJRaEdhSWo1bDdTZ2U1RGlUTEtEOERicUhwZlZZMGhwaVp6ZFJraXdSVXlzWXJBUmRQTHhXTHNYc3FnekItMEVzZW5heHJwby1FSnlRSQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tesla-2026-12-09-054",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7% - CnEVPost",
+      "companies": [
+        "tesla",
+        "byd"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3ZacjVtQldBOWJ5dnZFOU1nOWRRblRsS1VkUTFXSWFKbld1UnhwT1dORTZDQUxBWXY2c3RobmcxYXU1dzRiekdhZUtjbWJTanpvV1VFNnYyX3dDQjAzcmdOcC1tVzhTaGRaWlJLOVhaQUV3eDRIWnlIeElaQ2o4MEdRbw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 45,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.09,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 103,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 5,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "byd",
+      "to": "tesla",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "ev_penetration",
+        "earnings",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 143,
+    "sentiment_distribution": {
+      "positive": 11,
+      "neutral": 128,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 22
+      },
+      {
+        "id": "ford",
+        "count": 17
+      },
+      {
+        "id": "tesla",
+        "count": 12
+      },
+      {
+        "id": "continental",
+        "count": 8
+      },
+      {
+        "id": "stellantis",
+        "count": 8
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 103
+      },
+      {
+        "id": "earnings",
+        "count": 45
+      },
+      {
+        "id": "ev_penetration",
+        "count": 10
+      },
+      {
+        "id": "guidance",
+        "count": 4
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 691,
+    "dup_title": 277,
+    "too_old": 128,
+    "gate1_blocked": 38,
+    "gate2_blocked": 66,
+    "passed": 182,
+    "pass_rate": "44.0%",
+    "gate2_block_rate": "15.9%",
+    "gate2_samples": [
+      "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - EUROMETAL",
+      "Nippon Steel Slovakia Taps Primetals Technologies for Electric Steelmaking Project - https://megapro",
+      "SMM steel | Nippon Steel Trading to Invest in Vietnamese Steel Pipe Manufacturer SRE - Shanghai Meta",
+      "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+      "Port approves $400M dock financing for Hyundai-POSCO mill - Steel Market Update"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 143 則事件，焦點為Hyundai Motor、Ford、特斯拉相關動態：「Hyundai Motor Group's 'Physical AI' Revalued: South Korea...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Motor Group's 'Physical AI' Revalued: South Korea's Hyundai Mobis Sur...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Hyundai Mobis Shares Jump 9.1% to 700,000 Won Ahead of CES - 매일경제（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
