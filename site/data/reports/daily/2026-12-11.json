@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:17:38.125646Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-11-002",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "South Korea's Hyundai Mobis Sees First Robotics Revenue as EV Volumes Recover; Brokerage Price Targets Diverge - BigGo Finance",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oLU5DRUxHdW00T0Rtb2xjU0RicGQ1ODhLMnB1OW5ianhLSk9iVi1aYkxQU3RtdzN5eFUtdzl3VjczQU9Ec0VlVWZaNXlqSF9qRFdBOWtlRjA1Qmw0Tkt6SkNwN3VHa2RGaGx5NWxYaUIwSFFsWUE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "continental-2026-12-11-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Students in 'Construct My Future' program learn from builders at the Continental Coliseum jobsite - KFOR",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHV3ZURmelljTWhjT1VCQXJZdmJiRXJwTFdSYzNFVEZLQ1R5aEdFTDExRDJMVldRcG5OX0Q0dmFWMUt6NXd3R2lWdWhvOGh2U0VZWVBFOEI3eXBJellfcVVxYkM4ZjdWZUQ5Zk9IaG5VcjRpWXFYX002aE53NjZmSkFMUThmMnRRODFVamRyMlA2aFgwOEJpaUtVOUhZUTVfdHc0MzMtMVkzRkd0MkhsNFZocnlUWERPTG11bVlyTGpSR2tuVFpn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "ford-2026-12-11-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "In 1903, Albert Strelow And Horace Dodge Each Bought 50 Shares Of The Newly Formed Ford Motor Company. 16 Years Later Dodge Sold His Stake To Henry Ford For $12.5 Million, While Strelow Had Lost It All - 24/7 Wall St.",
+      "companies": [
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNOHRmLU9DRldtcVo5cXVYck9KY1h1TlNQaTlJVVJVNm5LVTNRWVNvTHlNUWM0ejh2NDdJVWk3MDFFQlZUSHpockZGNVI0R3ByRmRJSU50VktaTWJZd2xQbHRrNmVrQXBXV1hhNHIyVjk2LXo2a055dU8zSjAtQXlIWDdJTnJnTUx1WVZxLUtRMnJLRlktNk9MMHpvZ3dXX3h4ZzZrX3Ezc0NHRURUSk1SR1dfM3g3Q2pfVzFmZXppSzkyZ0JCT0tQQ250UlVtM1gwZ3dTVE9TRHdYQ1lLSzZpOUtBQmNJOS1uNjVUQmk0dWl3MnkxWnkzR21zaHFtVWhxWW1ZRlIwdjh1WWY0cE1wU3Azd0Z3RE5UVU1SbjNTMlhlYzdKRVhOdEFiWlFLWFNGY214eDBnNEpZS25aQ3Joa3FCQlBSU2FBZHg0N3pLdjFnMlNxdkpwejJKakU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "ford-2026-12-11-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Stanton holds ribbon cutting for Ford Community Center in historic African-American school - Daily Memphian",
+      "companies": [
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SMEJZV1VUOXMwNFhJR3lJOVZiSWhsckhIRlZkZ1c2bUtGdVRyaERMSEIzWTM4NWZUQ2RhTnZubFFnNXk2aUh5cDZvcmgyUkFt?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai-2026-12-11-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Exploring Next-Generation Military Robotics at K-DEX 2026 - Hyundai Motor Group",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQjJacnp2U2lEOWZ1U3hrZi1tV2ZicVZLRnp4WW56RGhrajZjQjZkSUwxT1dQSWlleVFYYnlBbEFFZnRQUW1ORi1IVURyVTBheFI0NWJ1cFg3UHY5S1J0S0pTU2NDU0J0bFNfSDZNYTFjSnBLck1WWUwxV2g2bjV5cFNEeVRaLUdndVJPc0l1NkRjUEl4RG9CLXhB?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 2
+      },
+      {
+        "id": "ford",
+        "count": 2
+      },
+      {
+        "id": "continental",
+        "count": 1
+      },
+      {
+        "id": "hyundai_mobis",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 694,
+    "dup_title": 288,
+    "too_old": 129,
+    "gate1_blocked": 45,
+    "gate2_blocked": 73,
+    "passed": 159,
+    "pass_rate": "39.2%",
+    "gate2_block_rate": "18.0%",
+    "gate2_samples": [
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+      "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - https://megaproject.co",
+      "Nippon Steel Slovakia Taps Primetals Technologies for Electric Steelmaking Project - https://megapro",
+      "ArcelorMittal takes global port operations digital - Splash247"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為Hyundai Motor、Ford、大陸集團相關動態：「South Korea's Hyundai Mobis Sees First Robotics Revenue a...」。主要關注主題為財報、汽車產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "South Korea's Hyundai Mobis Sees First Robotics Revenue as EV Volumes Recover...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Students in 'Construct My Future' program learn from builders at the Continen...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
