@@ -1,5 +1,645 @@
 [
   {
+    "id": "nippon_steel-2026-12-12-001",
+    "date": "2026-12-12",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Primetals Wins Electric Steelmaking Project from Nippon Steel Slovakia - Machine Maker",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVlyYXNvQTZvdzA2SzVtb05xNEEzNHFvV2ktVzBLUWlHY3B1SEZOMTk4UVAtV0VOVkItb3NUQmlnSUhYZktIb3JYMEZ1LUNpelBaRlBZZlVYdHU0ODE1bUpyV1d4RWlRQ2dFajNSYS",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVlyYXNvQTZvdzA2SzVtb05xNEEzNHFvV2ktVzBLUWlHY3B1SEZOMTk4UVAtV0VOVkItb3NUQmlnSUhYZktIb3JYMEZ1LUNpelBaRlBZZlVYdHU0ODE1bUpyV1d4RWlRQ2dFajNSYS1OVmRlQ3VKUDBIazdUQUxBR3g0UkVaUkxfNk0zUUQtaXZtd3JVd1FSNF84dzJnc0FiV3hWSzR4cw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-002",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Brazilian Mayor Gunned Down in Street Ambush During Morning Walk - Howl.Link",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjSGM4WGRieWNMU0hpNUQ4QVkwZnFCeEVESVZ0S0xFQm56SUdPZ3l5WTFFbHlWQ3NhZjhj?oc=5\" target=\"_blank\">Brazilian Mayor Gunned Down in Street Ambush Du",
+    "sources": [
+      {
+        "name": "continental",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjSGM4WGRieWNMU0hpNUQ4QVkwZnFCeEVESVZ0S0xFQm56SUdPZ3l5WTFFbHlWQ3NhZjhj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-12-003",
+    "date": "2026-12-12",
+    "companies": [
+      "hyundai",
+      "hyundai_mobis"
+    ],
+    "topics": [
+      "ev_penetration",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai Mobis stock rises 3.4%… Electrification and robotics in focus - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aN3dNSjZJVWRwVE1DVm8tNEFQNEV0V19YOEpXcW0yeEZEeEZ4NTdOalVYT2VxR09UR0FOUzF1NTJCWjdFWVM3MkxlcERKcVRZX3JvWEtic3JZMTc1Q3piazBn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "hyundai_mobis",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aN3dNSjZJVWRwVE1DVm8tNEFQNEV0V19YOEpXcW0yeEZEeEZ4NTdOalVYT2VxR09UR0FOUzF1NTJCWjdFWVM3MkxlcERKcVRZX3JvWEtic3JZMTc1Q3piazBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-12-004",
+    "date": "2026-12-12",
+    "companies": [
+      "hyundai",
+      "hyundai_mobis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Daol Securities Lowers Hyundai Mobis Target Price to 660,000 Won, Citing Physical AI Potential - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE40UVhRei1GQ0Jad3lja2gxc0VrcWltMVowWDhUNXlnQ2tQemx1Z2kyalMyZlRDYmlKazRiem80bHh1cUhuX0ZlNVJRbHNWbUhUTXVRVWlLRThKbEduNXVydVh3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "hyundai_mobis",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40UVhRei1GQ0Jad3lja2gxc0VrcWltMVowWDhUNXlnQ2tQemx1Z2kyalMyZlRDYmlKazRiem80bHh1cUhuX0ZlNVJRbHNWbUhUTXVRVWlLRThKbEduNXVydVh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2026-12-12-005",
+    "date": "2026-12-12",
+    "companies": [
+      "ford",
+      "stellantis",
+      "gm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ford, General Motors, Stellantis stocks fall for week ending Dec. 11 - USA Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSThIbEM0Y0phWHJoc0c2dHpZd3JCdHgwNXM0QkRuY2FWdXN3NTRvRndqUWhTVUhqMERaR3oyVkExSE5pLTRrMXU2X3ljRXJJRlVJOC1Sc1pPQ0MtenZUQXRQM3JVamtaUGdyMlUxVU",
+    "sources": [
+      {
+        "name": "ford",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSThIbEM0Y0phWHJoc0c2dHpZd3JCdHgwNXM0QkRuY2FWdXN3NTRvRndqUWhTVUhqMERaR3oyVkExSE5pLTRrMXU2X3ljRXJJRlVJOC1Sc1pPQ0MtenZUQXRQM3JVamtaUGdyMlUxVUwtUkhJVUM4QjJZbjU0NFd6Z2JjdW9KcWExVXUwY3ZHZlVsRFUzbE11cUtPWEZQOVdsclloMlhhbnV2NXFhYUVVSGNBdDUtMU1COGk5Z2FPX2xVOHFJRU9xNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-12-006",
+    "date": "2026-12-12",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "These 7 Competitors To The Hyundai Tucson Offer More Base Horsepower - CarScoops",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNSW5LR2pJb1pWbWlDMzBPNlNadHlMVkh5aUdva0tucHFhN2cwWHdOaGZYeUtmOXhUQWZMenNUd2RXejhNazZhM3ZHY20tSXFtV21aYkNDdXZRSjJjOUYtcjV3aXJZdXQ3Q0xweG9sT1",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSW5LR2pJb1pWbWlDMzBPNlNadHlMVkh5aUdva0tucHFhN2cwWHdOaGZYeUtmOXhUQWZMenNUd2RXejhNazZhM3ZHY20tSXFtV21aYkNDdXZRSjJjOUYtcjV3aXJZdXQ3Q0xweG9sT1RGVHdUN2hrRFhQY1NkZFRHNGZuU1hVRlkxM2dWRENBRXBXQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-12-007",
+    "date": "2026-12-12",
+    "companies": [
+      "hyundai",
+      "toyota"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Hyundai Just Smashed Toyota’s Hydrogen Range Record With a 913-Mile Run - Autoblog",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzhCQ2FpTXc3NE44d3ZhaFZhZ2lSUXhUamRhRE1NYU9UZlNMcTl1VTFoTzNMN2FwR2E0ODFxQ0p5WFFZNTI4Z25RRDVDNUd1T3JoS0NVVkxvS2Z1NTAtM3AzMUxHWVFpQUwzVFNjcW",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzhCQ2FpTXc3NE44d3ZhaFZhZ2lSUXhUamRhRE1NYU9UZlNMcTl1VTFoTzNMN2FwR2E0ODFxQ0p5WFFZNTI4Z25RRDVDNUd1T3JoS0NVVkxvS2Z1NTAtM3AzMUxHWVFpQUwzVFNjcWEzMG12MnJiOXp5Z0NScnpiZi1LMHlQNTd6ZjA2Zl9xekp1cnlvZU9MbzBWTTFvWERvZlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2026-12-12-008",
+    "date": "2026-12-12",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Future Ford EVs Could Use Other Vehicles To Locate Charging Stations",
+    "summary": "That are in good working order.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2026/12/future-ford-evs-could-use-other-vehicles-to-locate-charging-stations/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-009",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Chinese Vehicle Ban On Hold Until 2027 As GOP Senator Sinks Quick Passage",
+    "summary": "Amid various concerns.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2026/12/chinese-vehicle-ban-on-hold-until-2027-as-gop-senator-sinks-quick-passage/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2026-12-12-010",
+    "date": "2026-12-12",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Average Age Of American Cars Pegged At 13 Years, But Most Are Cared For",
+    "summary": "With the Ford F-Series being one of the most commonly serviced.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2026/12/average-age-of-american-cars-pegged-at-13-years-but-most-are-cared-for/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2026-12-12-011",
+    "date": "2026-12-12",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Supercars Champion Isn't Expecting Easy NASCAR Ford Debut",
+    "summary": "Going to be a challenge, but a welcome one.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2026/12/supercars-champion-isnt-expecting-easy-nascar-ford-debut/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2026-12-12-012",
+    "date": "2026-12-12",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Max Verstappen Bids Good Riddance To 2026 Red Bull Ford Car",
+    "summary": "\"I'm not touching this car ever again,\" he said.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2026/12/max-verstappen-bids-good-riddance-to-2026-red-bull-ford-car/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-12-013",
+    "date": "2026-12-12",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+    "summary": "<p>Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved in the talks, was ",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2026-12-12-014",
+    "date": "2026-12-12",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
+    "summary": "Rivian’s answer to Tesla FSD starts rolling out next week at about half the monthly price. We’ve already tried it.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-015",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/IVECO_S_banner.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Spanish logisti",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-016",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "auto_sales"
+    ],
+    "impact": "positive",
+    "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/brazil_main.png?w=1600\" /></div><p class=\"wp-block-paragraph\">This week, the Geely-owned Zeekr brand surpassed ",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-017",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Michael Schumacher Had a Sneaky Workaround to Drive This Porsche Carrera GT",
+    "summary": "<p>Schumacher's Ferrari contract prevented him from driving Porsche road cars, so he had this one registered in the name of his longtime manager.</p>\n<p>The post <a href=\"https://www.thedrive.com/news",
+    "sources": [
+      {
+        "name": "thedrive",
+        "url": "https://www.thedrive.com/news/michael-schumacher-had-a-sneaky-workaround-to-drive-this-carrera-gt",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-018",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Roundup: House passes Chinese vehicle ban bill, Lithia settles Oregon markup claims, Lucid wins Pennsylvania sales case - CBT News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLVljWVJ0MHoxZURDNHR1NlpjNGRaX3hOYVgwTk5VdTNSNkhLUXlmOE42UmMxeDV3RXFEc3lSYS14S3BhZjU2M2JBdWtqVkpDVEQxcG4yTlRjM3FVYW5selBiVDAxLWR2QjlKazBPQ0",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLVljWVJ0MHoxZURDNHR1NlpjNGRaX3hOYVgwTk5VdTNSNkhLUXlmOE42UmMxeDV3RXFEc3lSYS14S3BhZjU2M2JBdWtqVkpDVEQxcG4yTlRjM3FVYW5selBiVDAxLWR2QjlKazBPQ0FPN0R1bDRzN3JuWGlFbGljMDZHTlRtZ3RmVjlpajJfaWI5cXlEVnhpU1MtLWE5Sjd1V3pvX1JCSjBOcjBEX3ZtRVBmVlZyQmFSZ2IzS3hZbE5INzRvN05SYVQ0bllBc3otYl9VOTNuUTRxWjVudWpNZ1lB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-019",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "3 EV Stocks With Earnings Growth Up To 91% - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0owRjRiLU1MeEN4ZzN5NHJKbVRfQnM3b1RCeGtaQldyWFZ2WWZrZURoRVpnMFFRX2MzSF9KWWpQN09RSkc1Z1RwRmJlWGpXOUNaS1NuNHlHSlc2NG90NVI3azF3NHhFV0ZpbWp6bn",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0owRjRiLU1MeEN4ZzN5NHJKbVRfQnM3b1RCeGtaQldyWFZ2WWZrZURoRVpnMFFRX2MzSF9KWWpQN09RSkc1Z1RwRmJlWGpXOUNaS1NuNHlHSlc2NG90NVI3azF3NHhFV0ZpbWp6bnRUTnlHR2dhTU9kcExYanBFb1ZmMlpvNzRLcHlDU0ZVVHcydGZJRHIw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-12-020",
+    "date": "2026-12-12",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Toyota's Forgotten RAV4 EV Just Popped Up On eBay For $2,500 With A Catch",
+    "summary": "More than 20 years ago, Toyota dabbled in the electric vehicle segment with its RAV4 crossover, and now one of these rare vehicles is up for sale.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2340993/first-gen-toyota-rav4-ev-for-sale-ebay/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-12-021",
+    "date": "2026-12-12",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Consumer Reports' Most Reliable Car Isn't From The Most Reliable Brand",
+    "summary": "Toyota is consistently the most reliable brand, according to Consumer Reports. However, CR&#39;s top-rated model for reliability is not a Toyota.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2337709/consumer-reports-most-reliable-car-vs-brand-subaru-toyota/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-022",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Get Almost 500 HP On The Cheap With A Used Chevy Blazer EV Police Car",
+    "summary": "Retired police cars are often bargains, but the Blazer EV PPV takes the cake. Where else can you get so much horsepower for so little money?",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2337706/used-chevy-blazer-ev-police-pursuit-vehicle-cheap-500-hp/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2026-12-12-023",
+    "date": "2026-12-12",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Makes Toyota's 2JZ Inline-6 So Durable And Reliable?",
+    "summary": "The Toyota 2JZ 3.0-liter inline-6 is famous for its strength and reliability, even at high boost and horsepower levels. What makes this engine so special?",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2337669/what-makes-toyota-2jz-inline-six-cylinder-engine-so-durable-reliable/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-024",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2028 Genesis G90 Is All Glamour And No Grille",
+    "summary": "Sporting a dramatic new front-end treatment, you might find yourself mistaking the updated Genesis G90 luxury sedan for an entirely new model.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2342493/2028-genesis-g90-refresh/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-025",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why NASCAR 'Clarified' The 'Double Yellow Line' Rule",
+    "summary": "Drivers aren&#39;t allowed to cross the double yellow line at the bottom of the track. NASCAR needed to define exactly what &#39;cross&#39; means after a controversial win.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2337666/why-nascar-clarified-double-yellow-line-rule-controversial/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-026",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Shockingly, C8s Don't Have The Highest Skidpad Grip Of Any Corvette Generation",
+    "summary": "The mid-engine Chevy C8 Corvette is better than it&#39;s predecessors in almost every way. But there&#39;s one area where its C7 predecessor still beats it.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2337661/corvette-skidpad-grip-c7-vs-c8/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-12-027",
+    "date": "2026-12-12",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "These 7 Competitors To The Hyundai Tucson Offer More Base Horsepower",
+    "summary": "There&#39;s a new Hyundai Tucson, but its entry-level models are far from the most powerful compact SUV. Several competitors from around the world beat it.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2337651/competitors-hyundai-tucson-more-base-model-horsepower/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2026-12-12-028",
+    "date": "2026-12-12",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Would You Quit Your Job For $54k? VW Hopes Thousands Of German Workers Will",
+    "summary": "In the face of ongoing challenges from Chinese competition and U.S. tariffs, Volkswagen is offering its employees big severance packages to leave the company.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2343144/vw-job-cuts-54000-severance-offer/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-029",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict",
+    "summary": "Jay Leno samples the 2027 Dodge Charger Super Bee Launch Edition, a 600-horsepower inline-six sedan aimed at replacing the old V8 halo.",
+    "sources": [
+      {
+        "name": "motor1",
+        "url": "https://www.motor1.com/news/818528/dodge-charger-super-bee-six/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-030",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maserati Tells Us Its New V8 Engine Is Primarily For America",
+    "summary": "The outgoing CEO discusses strategy, models, and decisions behind Maserati's relaunch.",
+    "sources": [
+      {
+        "name": "motor1",
+        "url": "https://www.motor1.com/news/818545/maserati-new-v8-targets-america/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-031",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Zoox Is Expanding Its Service in San Francisco",
+    "summary": "<p>Our San Francisco waitlist is live, and Zoox Explorers are invited to ride What’s new? Zoox is now available across nearly the entire 7&#215;7. We’ve officially expanded across San Francisco, bring",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-12-032",
+    "date": "2026-12-12",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "auto_sales",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "BYD’s Electric Bus Sales Soar 232%",
+    "summary": "<p>Following up on my report on BYD&#8217;s passenger vehicle sales in November, let&#8217;s have a look at the company&#8217;s commercial vehicle sales. Starting with the buses, BYD had a bug surge i",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2026-12-12-033",
+    "date": "2026-12-12",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "auto_sales",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "BYD Approaching Record Sales Results",
+    "summary": "<p>BYD passenger vehicle sales rose very slightly in November, but that hides that there were actually huge changes underneath the surface. First, let&#8217;s have a look at the passenger vehicle sale",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/11/byd-approaching-record-sales-results/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "continental-2026-12-11-001",
     "date": "2026-12-11",
     "companies": [
@@ -2562,6 +3202,47 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/10/rivian-autonomy-ai-day-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "posco-2026-12-11-133",
+    "date": "2026-12-11",
+    "companies": [
+      "posco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Posco Group reshuffles executives with focus on safety, AI and decarbonization - 헤럴드경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE10d3ZwSUd2UnNYMTZ6VERnTzdTbjN1T1o0Rkd2OGlVVmliYnpwS0FWNmpwSGlCN2pkX1NfUEJBZVNKNnp2cXMybWNqTHRsLVpjaEdwcVNNSQ?oc=5\" target=\"_blank\">Posco Gro",
+    "sources": [
+      {
+        "name": "posco",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10d3ZwSUd2UnNYMTZ6VERnTzdTbjN1T1o0Rkd2OGlVVmliYnpwS0FWNmpwSGlCN2pkX1NfUEJBZVNKNnp2cXMybWNqTHRsLVpjaEdwcVNNSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2026-12-11-134",
+    "date": "2026-12-11",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "ev_penetration",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "FAW-Volkswagen ID. AURA T6 Tops November Joint-Venture NEV Retail Sales Chart - Gasgoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT09fVGEyNXBveEozYWV0OEhEVHdfTzdwZWw5LXVQSFJETmJmUnQ4dnFxQ0RtNXkwdDRRN20wQS1FSG9sdng2VWJ2NXk4NmJQY1A1Q3JqWklRZUdma01KME1CWFlXTnFLNlBfdF9Nbi",
+    "sources": [
+      {
+        "name": "volkswagen",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT09fVGEyNXBveEozYWV0OEhEVHdfTzdwZWw5LXVQSFJETmJmUnQ4dnFxQ0RtNXkwdDRRN20wQS1FSG9sdng2VWJ2NXk4NmJQY1A1Q3JqWklRZUdma01KME1CWFlXTnFLNlBfdF9Nbi1DYXQzWGRQU0F0RFhOOGtVSVNEdHhJQzIxdElQWEJaLUR5Mk9VVGZ5S293aUNtcXBCMnVTZ2FZQUlxS1RyTVYyMTVmMFJOejBpZFBtTm0xNGZXSXBESzYzQ3FmSm5KcUxpVW9Pcw?oc=5",
         "type": "rss"
       }
     ]
@@ -5426,6 +6107,45 @@
       {
         "name": "google_ev_market",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWY1RVd6UmgwOEI0S1lFdDkyTzRuS2hEcHhRcjZfNGJIMVRNcWstZHZldzRCbld0S2R4enVrMkVDUkJtWnkwOGIxQVRyeVctZ29zUkk5c1JUUGh5SDJsTzlKZGNmT182YkVPNjNabVA3MnUyUEF4RzlYczl2T20xcGsyZTZINXFrdm1qajExblI1bGF5OE5TZzl3cmotemg0OG1fVEJlTEd6aW5oLU9QQ1JOVWhHdW9KUFNKRUZubG9YcXJpZElnMHNIMWUzZEk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "posco-2026-12-10-148",
+    "date": "2026-12-10",
+    "companies": [
+      "posco"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "POSCO expands premium auto steel production at Gwangyang mill - 매일경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWURydHNYaWtWZVp0SVNUZVJsd3g4Q3lfWkxYMm1qNUtGLWZHMVBCLWdJQ0k4c1RGdWJ1VGRTVi05czE4M2hIakI3Y09hWjdVbzhKT1NXWQ?oc=5\" target=\"_blank\">POSCO exp",
+    "sources": [
+      {
+        "name": "posco",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWURydHNYaWtWZVp0SVNUZVJsd3g4Q3lfWkxYMm1qNUtGLWZHMVBCLWdJQ0k4c1RGdWJ1VGRTVi05czE4M2hIakI3Y09hWjdVbzhKT1NXWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2026-12-10-149",
+    "date": "2026-12-10",
+    "companies": [
+      "ford"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ford Otosan CEO says Turkey could consider retaliation over EU's Made in Europe rules - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWpUc1d5cTVjUHVmREtISnljMGNIc3FDR2wzUE5xYmlHS1ZSbUFVRVVNMVhEajlmejRERkdmdS0zSkh5OTNwRUR3X094M2haY2ExRng2czRKMVlFSEwyNlpVNkpTN3hSb01pZkxqTG",
+    "sources": [
+      {
+        "name": "ford",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWpUc1d5cTVjUHVmREtISnljMGNIc3FDR2wzUE5xYmlHS1ZSbUFVRVVNMVhEajlmejRERkdmdS0zSkh5OTNwRUR3X094M2haY2ExRng2czRKMVlFSEwyNlpVNkpTN3hSb01pZkxqTGFEVDFuaHlkSHAxNS1DUjloYi1Hak14aEZPQUtYN2ExRUlUSXVsNWdNSHBtQ0ZRNkxaYXUtbmJtVkdBb0RVVGZuM1lZWXJ1N3lnODFIMg?oc=5",
         "type": "rss"
       }
     ]
@@ -8547,6 +9267,25 @@
       {
         "name": "google_auto_industry",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NT1ROdnRhNlVUT0pxcS05ZTRaem1DN3UtOXZ5TmYtRXVhSEgtZTlfMFNIdkp0QWRqOHc5ZGlvd25FUktWRWJ5T25QUTZ6MXZqU2lNX1dwUmdaWW9PWFEyUzItd19mZEp0VkVHRmFrd08wZGY3dVM1cUE0WQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-162",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The holidays are usually a great time to buy a car—but dealers have little reason to offer big discounts this year - CNBC",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE13Y1pSQ1JCNENNNlo1TkN6bFI0V1JBLW1GS0VTektQX0dDLUhpQ0h6UlhENlNIa2EwWVNta3FheVZHalpnVF91Z25UaWVSdjVPbFAxWlNYclhnZTlHZ0E2UFVMcjNKaHdiT0hENGpmdG",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Y1pSQ1JCNENNNlo1TkN6bFI0V1JBLW1GS0VTektQX0dDLUhpQ0h6UlhENlNIa2EwWVNta3FheVZHalpnVF91Z25UaWVSdjVPbFAxWlNYclhnZTlHZ0E2UFVMcjNKaHdiT0hENGpmdGo4NUNsZmfSAXtBVV95cUxPVUxNNzlHYTFnOWlyVHRNNTIxWmxVa2lKbEJRaEY3cVo5a2xzNE8tbmd0dWZBUnhsdG5aeGtBRE10dGZqU250M252dGRJWFZ2dE9oZ2VSdXUwV1M2VHpuMWw4MDV2OHluVndMV0dBbG1FR2J5M2VvSDU0UU0?oc=5",
         "type": "rss"
       }
     ]

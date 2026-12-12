@@ -1,11 +1,11 @@
 {
-  "total_raw": 694,
-  "dup_title": 317,
+  "total_raw": 1326,
+  "dup_title": 689,
   "no_date": 0,
-  "too_old": 121,
-  "gate1_fail": 40,
-  "gate2_fail": 67,
-  "passed": 149,
+  "too_old": 245,
+  "gate1_fail": 77,
+  "gate2_fail": 128,
+  "passed": 187,
   "gate2_samples": [
     "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
     "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK",
