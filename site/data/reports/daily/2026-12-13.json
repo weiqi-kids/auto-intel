@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:36:15.902161Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-13-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Hyundai Nexo Sets Guinness World Record With 1,469 km on Single Hydrogen Charge - 조선일보",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR3FabzRtSjhoNFVOeDJEQWVpZFJUWTBNM2d0ZWVFWGNfX1ZkdGdsdzhqWnhHb3N2MEp6cWJVQlg3bUN3ZHdXZ1NYZ3FuSUdOVWNJNEZRWkxKaDRYZ1lmMWxhWWZRbzd2U2dBSmhYQ3FNOUdaUnhfdmRqVkRrLVBPQTRYTE1BUm1V?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "honda-2026-12-13-012",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Airbag warning for 3,000 Honda drivers in South Africa - TopAuto.co.za",
+      "companies": [
+        "honda"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0kyTWFjWTRxaTdzU25GMC1faVU3cjQzZFlZUkk0a2xMQlAxN3J0UlB6NzlhUGhyZU9IZlhORGNyVmUwTmliYWdUOFFuTEU0WHgzTHU5eUQ4eThrY0pSOUxCZDdORXV4NTBzRUVCT09XQ01nNUJFZG1tU2RnZDhNc2xnOExMUUEzZkNiMmFteW56QQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "continental-2026-12-13-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "European banks lack continental scale. Can they bulk up? - The Economist",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlU0dDZJTVZzWDRibXBwZmcyYVhIVjdjdlFrNnN2NFl4VlJmdFN4WXk2aWpfcWxkN1JXX0sxUUlDc2RmNXRROThiX0FmM1UwY2NSTlluMDA5LTQ4dUdOd05GbmdoNE95cFFseUlsNUVZdUZjYXpMNk9nR3FiX0FGRDk5U3Ryd0NFNzhjYmsxQ1M2YW5DR1lmeGVPZlo4OEZLUGZHTnc2RGNadzlQVFZXQ0FVSQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "continental-2026-12-13-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AWF President Pledges to Continue Advancing Weightlifting Sport at Continental Level - Fana News -",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOHFqWU9rWUNuVXVVaVVjS2JPSWdXNW01aGFyczB3cURqcGdZZFBoLVJJLVUtOWdBOTExTEtINmdsXzhOeUNCZjV3bEdyTFpfZ00wRmFhajNpTWhyZ2NPVTVHZDFCYU9idWQ3U3lPclNYemJuR2lyVks3S0dzT0hNMzIwbXo5UmlxdTdmZDBQcnlBYzNpelFyN2d6X1VvQV84NUlucjZla2tJVjBWN2RxNE9tVUpQY0Rzb0VfM1VYWQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "continental-2026-12-13-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Students help build Continental Coliseum through nonprofit partnership - The Oklahoman",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN1B6V2lPZzNqZ2tyRi1kaW5CSTdOUnJwbl9uNFhoV0t4R2VWRzhDMlNMQzI0OFJrRUNyb0daMTBuNmU2LUM5ZFNCc2xmSndqMDF6aE5yQkhwV2RFY2EtZldYdnc4eURhV1pGOGU0VjN5NGFlWFdfR1dlVWozc0tfVnBNU2VBYnZJakxJLXdxZ1RPZE52dUdPSGlIQWh3aHB4clRSelBadFVyNW1TNHVDS2hSRTZHMUc0YTJPMTVGZW1SMEVWSTJKMUVJclpneTNoZFhvVXJnanBROVJBZ2NBRUE1QWs?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 26,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 35,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 32,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 9
+      },
+      {
+        "id": "hyundai",
+        "count": 5
+      },
+      {
+        "id": "continental",
+        "count": 3
+      },
+      {
+        "id": "gm",
+        "count": 2
+      },
+      {
+        "id": "toyota",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 26
+      },
+      {
+        "id": "earnings",
+        "count": 11
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 689,
+    "dup_title": 398,
+    "too_old": 143,
+    "gate1_blocked": 33,
+    "gate2_blocked": 67,
+    "passed": 48,
+    "pass_rate": "16.5%",
+    "gate2_block_rate": "23.0%",
+    "gate2_samples": [
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+      "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - EUROMETAL",
+      "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK",
+      "ArcelorMittal standardises global port operations with LR - Lloyd's Register",
+      "White & Case London Partner to Succeed ArcelorMittal Group General Counsel - Law.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 35 則事件，焦點為Ford、Hyundai Motor、大陸集團相關動態：「Hyundai Nexo Sets Guinness World Record With 1,469 km on ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Nexo Sets Guinness World Record With 1,469 km on Single Hydrogen Char...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Airbag warning for 3,000 Honda drivers in South Africa - TopAuto.co.za（財報、汽車產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

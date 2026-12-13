@@ -1,0 +1,16 @@
+{
+  "total_raw": 689,
+  "dup_title": 398,
+  "no_date": 0,
+  "too_old": 143,
+  "gate1_fail": 33,
+  "gate2_fail": 67,
+  "passed": 48,
+  "gate2_samples": [
+    "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+    "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - EUROMETAL",
+    "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK",
+    "ArcelorMittal standardises global port operations with LR - Lloyd's Register",
+    "White & Case London Partner to Succeed ArcelorMittal Group General Counsel - Law.com"
+  ]
+}
