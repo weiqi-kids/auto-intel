@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:42:55.364620Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "bridgestone-2026-12-15-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bridgestone donates over $3.6 million to United Way and other nonprofits - Aftermarket Matters",
+      "companies": [
+        "bridgestone"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkdyUV9odFFsVVJKRzFpOHI0TTlrakRjMkNURkdPZmV2cWo4SzRZQWtQZWtBcXlTVTl6WkJpeUNNUm13SWk3VXFLSFNkQ0hlcDB2T2pYZUt2T240Z3NsQ0JnSG9RdTRRNkEzSXhzQlYwVjlsTThqSXd2WjNrV25xc2hNQS1tcGt1cW5Gczh1aUhIdVZiZll6alpiUWZhTjRvNUJjR3Y4UzhER0w3dkZKRTRKOWt5ZTVGMjYwVUtR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "continental-2026-12-15-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Continental to Supply 'SportContact 7' Original Equipment Tires for Mercedes-AMG Electric CLA - BigGo Finance",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwbUpUZkZyWTRmWm5ZZGRKWEw2REZNTk5YWUZFUVNleXdJM3JUUjBWaGI0b283ckJTaWRRSU9kN0JTbUdVU0h0VmlnaXNaQ2Z3bTZ5RWRuNkdBcktTdzJTT2VfS25MZDVOT2dzeEV3QlVvSDVyOFE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "stellantis-2026-12-15-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Stellantis Maps Maserati Comeback With Three New Models and Lower Investment Costs - Yahoo Finance",
+      "companies": [
+        "stellantis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkRKSWgtSkRvNU5uclBoU01hOHMxdU14ZnhDT1Jfa2NFRFJINjlFZHpoeXV3Rm9rcjBRcFNabG8yQ2tXMk1hWFczbDNzOUVHUW9CU1U4dFFrQXFtQlZJQWJJdjRfcWYyWlVTd3cxRGY2SFg0aWl1NzFfWGFTY1dfQndjZnVfcWVLTU42d3VCaHJqeTUtc2cxNVFsbV9vV1lZWWZyall0bw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "stellantis-2026-12-15-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Investors Are Now Dumping Stellantis (STLA): What You Need to Know - Yahoo Finance",
+      "companies": [
+        "stellantis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdS16TGFvSXVqbmwxbGNHUS1nX0RUcnhOMUlzajVMZjIwNmk2Tlh2SU9ROHpjd3RfTnpFRkJXOVI4VUhSVnNNYUk1VXNrcHl1cDk2OGNmYlE2QTVubWxmbGd4NUkzNlVGdG14TExBMXdGV2ppMWQwbEdpb2h6cklYdlZ1N2xZa0w0c3RHUHFEOERQZXZicnNmV1Q3ckpNYW81S2hUdg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-15-013",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "The Decline of the ICE Industry: Is the Tipping Point Closer Than We Think?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/14/the-decline-of-the-ice-industry-is-the-tipping-point-closer-than-we-think/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.11,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 12,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "stellantis",
+        "count": 2
+      },
+      {
+        "id": "bridgestone",
+        "count": 1
+      },
+      {
+        "id": "continental",
+        "count": 1
+      },
+      {
+        "id": "volkswagen",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 9
+      },
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "ev_penetration",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 698,
+    "dup_title": 309,
+    "too_old": 139,
+    "gate1_blocked": 30,
+    "gate2_blocked": 70,
+    "passed": 150,
+    "pass_rate": "38.6%",
+    "gate2_block_rate": "18.0%",
+    "gate2_samples": [
+      "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+      "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK",
+      "POSCO begins chairman search as Chang In-hwa faces open competition - Chosunbiz",
+      "ArcelorMittal standardises global port operations with LR - Lloyd's Register"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為Hyundai Motor、斯泰蘭蒂斯、Bridgestone相關動態：「Bridgestone donates over $3.6 million to United Way and o...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Bridgestone donates over $3.6 million to United Way and other nonprofits - Af...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Continental to Supply 'SportContact 7' Original Equipment Tires for Mercedes-...（財報、汽車產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
