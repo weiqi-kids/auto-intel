@@ -1,11 +1,11 @@
 {
-  "total_raw": 647,
-  "dup_title": 274,
+  "total_raw": 1353,
+  "dup_title": 625,
   "no_date": 0,
-  "too_old": 132,
-  "gate1_fail": 43,
-  "gate2_fail": 65,
-  "passed": 133,
+  "too_old": 279,
+  "gate1_fail": 90,
+  "gate2_fail": 126,
+  "passed": 233,
   "gate2_samples": [
     "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
     "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",

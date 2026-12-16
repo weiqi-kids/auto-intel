@@ -1,9 +1,39 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:34:27.503698Z",
+  "generated_at": "2026-12-16T18:45:13.694837Z",
   "top_events": [
     {
       "rank": 1,
+      "event_id": "ford-2026-12-16-050",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "2025 Ford F-150 Lightning Burns To A Crisp In Philadelphia: Video",
+      "companies": [
+        "ford",
+        "aptiv"
+      ],
+      "related": {
+        "customers": [
+          "ford"
+        ],
+        "suppliers": [
+          "aptiv"
+        ]
+      },
+      "topics": [
+        "ev_penetration"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://fordauthority.com/2026/12/2025-ford-f-150-lightning-burns-to-a-crisp-in-philadelphia-video/"
+    },
+    {
+      "rank": 2,
       "event_id": "unknown-2026-12-16-002",
       "importance_score": 0.75,
       "importance_reasons": [
@@ -25,7 +55,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNakwxY2ZMaFdLWHR4X3RsSUdFMENQbzYyaHJHNVJzQ2N0MjBNSFNlSk0tendKVEtqSlVLdjR3VERNc3RhbGdwUjNXZHJiRkhuSWY2VGFqUzI5QzRzT0VsNkNIRG1OaXlPbHI5Sjk0LTRCbEwxRmdDdTd5cDRIUHJudmdvX2N5N1d4cUYxMHFLOWRsLWhkUTJTcHVXSThrbkw5SzRHdnFqNzBxSlFWc0VpVkdRYTFMRUVwMHQwdU5sc3YzNktYWjZxNnlqQXdDbWpmSlN0eDJLYW5mZWJlZkdub0R6SXQ5M0NwR1hZ?oc=5"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "event_id": "stellantis-2026-12-16-006",
       "importance_score": 0.75,
       "importance_reasons": [
@@ -50,7 +80,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVXNLUWIxUWtDbDBha2dDenNTUjZ5WWVmV083TXR1ZTZOYXM5YW5KY3p5RkpkM0xObFJCTGs3YW1WZmdUTlNQLWRZMk5HcDRQTTZLSWRmREFBUXJJTlNYMmJDQ1JJamN3YkdVOGFPUHk1UEV3OWw5b3gzc256ZGdHODN5dS01ZGc?oc=5"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "event_id": "unknown-2026-12-16-009",
       "importance_score": 0.75,
       "importance_reasons": [
@@ -72,46 +102,26 @@
       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUxrQWlaanF1SmRZWEYxRjBWd1MwRm9wNV9oX2hfMUdFRE55c0txVm5xSDdVbEFRWllqeXpCNUxOZ3BIa0lCWnR0cXB6Ul9TZHV6TGxMNkVjY0RCSjQ3TVpObklGWEh3a2U5cGZjUHpyT3pQaHlHenB6YS0xaDY0NUpadm9TZjNHZTJ0amZlQkI?oc=5"
     },
     {
-      "rank": 4,
-      "event_id": "unknown-2026-12-16-001",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "South Korea accepts steel price undertakings as Japan rejects them - Chosunbiz",
+      "rank": 5,
+      "event_id": "unknown-2026-12-16-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "U. S. Steel Announces $475 Million Investment at Gary Works to Strengthen American Steel Manufacturing - FinancialContent",
       "companies": [],
       "related": {
         "customers": [],
         "suppliers": []
       },
       "topics": [
-        "parts_price"
+        "earnings"
       ],
       "sentiment": {
         "label": "neutral",
         "score": 0.0
       },
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFl0ZFZIRXYyaXlrdEJ0WHlGaXV2M2R6RU1DYVJEaE5TaGR0NnlxN0JXaElBMzByR05MNUdKcFl3X3FadTB0MXNCUnZnUTk0M3BQbnZfYUozejNNeU51SlNNUjBVaTh2ckRhaGl4QkxITXNzaTlKY2pSUUFNMlJ2d1p30gGWAUFVX3lxTE5HN2xCV0pxRVR0bFY4S1dRYk91MFpxME9DeDdFS2wxWnFMeWZaRHJ2SGhUYU5YSlFlNjltcS1NMEFpWnRoSzRzemFZUEwxeWRpQVBfbTBLVXM5ODdmdEdnbHh5N1pIblRsV3VtemQyS1FhbXVXUjVadW5zd0s4XzVHbnY5YnJweVJ5Q0ZzWkJ4d0UwUGFVUQ?oc=5"
-    },
-    {
-      "rank": 5,
-      "event_id": "hyundai-2026-12-16-003",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Hyundai Motor Unveils 'The New Santa Fe' in South Korea, With New-Generation Powertrain and Design - BigGo Finance",
-      "companies": [
-        "hyundai"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [
-        "industry_general"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwbFZhVjUtR2M3U2UzQzdZS1J6OGYtN1lIM2FrS1pQTnNRME14VUozbUVBbG9GZ2taWUE3RWNNd1ZoY0tWd3c5NEp5YnNiVDhrNlVUcXg1cW1odXcxUWR5NTZ0RlRjZTJxMC1ST1VGanV0WjFQSXc?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUFNBbUQ4OVZYSDhhQkhzbGxPdzZZcm5EZ1RXYWpwdDB4cTBiVUprb1hHNl9NanZYWkozVGgycWRWaW44LW1GSFZFWmxOd0tqTko5RmJDM0puNkQ3RVZoNE1pMEliLXpVTWd3Sjh2ejc1aWZQem1DSkphbXZBdU1fWVVNb2VRQ1ZmczFPSTFQaW05RVNKandveXI1MkJobmxrTHBISjcxYzljZzFoNVBZR2ptQThHVDdYcWp1TW5nVUFHNXpDNmVlZktTMVdJTlQzVXNjX1gyQUt5NDhNaTVsVTdLQXEzMjd4V2ZNaXdIdDhZeXA5V3JzSG5OUlBZZGs?oc=5"
     }
   ],
   "anomalies": [],
@@ -127,17 +137,37 @@
       "sentiment_7d_avg": null
     },
     "earnings": {
-      "today": 3,
+      "today": 38,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.0,
+      "sentiment_today": 0.01,
       "sentiment_7d_avg": null
     },
     "industry_general": {
-      "today": 6,
+      "today": 68,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "auto_tariff_trade": {
+      "today": 1,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -146,8 +176,8 @@
       "sentiment_today": 0.0,
       "sentiment_7d_avg": null
     },
-    "ev_penetration": {
-      "today": 2,
+    "guidance": {
+      "today": 1,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -157,60 +187,79 @@
       "sentiment_7d_avg": null
     }
   },
-  "supply_chain_activity": [],
+  "supply_chain_activity": [
+    {
+      "from": "ford",
+      "to": "gm",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "guidance"
+      ]
+    }
+  ],
   "stats": {
-    "total_events": 11,
+    "total_events": 99,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 11,
-      "negative": 0
+      "positive": 3,
+      "neutral": 94,
+      "negative": 2
     },
     "top_companies": [
       {
         "id": "hyundai",
-        "count": 2
+        "count": 11
+      },
+      {
+        "id": "ford",
+        "count": 11
       },
       {
         "id": "stellantis",
-        "count": 2
+        "count": 7
       },
       {
-        "id": "yulon",
-        "count": 1
+        "id": "arcelormittal",
+        "count": 5
       },
       {
         "id": "tesla",
-        "count": 1
+        "count": 4
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 6
+        "count": 68
       },
       {
         "id": "earnings",
-        "count": 3
+        "count": 38
       },
       {
         "id": "ev_penetration",
-        "count": 2
+        "count": 8
       },
       {
         "id": "parts_price",
+        "count": 1
+      },
+      {
+        "id": "auto_tariff_trade",
         "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 647,
-    "dup_title": 274,
-    "too_old": 132,
-    "gate1_blocked": 43,
-    "gate2_blocked": 65,
-    "passed": 133,
-    "pass_rate": "35.7%",
-    "gate2_block_rate": "17.4%",
+    "total_raw": 1353,
+    "dup_title": 625,
+    "too_old": 279,
+    "gate1_blocked": 90,
+    "gate2_blocked": 126,
+    "passed": 233,
+    "pass_rate": "32.0%",
+    "gate2_block_rate": "17.3%",
     "gate2_samples": [
       "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
       "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
@@ -221,14 +270,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 11 則事件，焦點為Hyundai Motor、斯泰蘭蒂斯、Yulon Motor相關動態：「Nashville Predators host Seattle Kraken in NHL matchup - ...」。主要關注主題為汽車產業通用、財報、電動車滲透率，市場情緒中性。",
+    "summary": "今日共 99 則事件，焦點為Hyundai Motor、Ford、斯泰蘭蒂斯相關動態：「2025 Ford F-150 Lightning Burns To A Crisp In Philadelphi...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "Nashville Predators host Seattle Kraken in NHL matchup - The Tennessean（財報）",
-        "level": "yellow"
+        "text": "2025 Ford F-150 Lightning Burns To A Crisp In Philadelphia: Video（電動車滲透率）",
+        "level": "red"
       },
       {
-        "text": "Stellantis Has Too Many Unsold Cars, So It's Pausing Production At Nine Facto...（財報、汽車產業通用）",
+        "text": "Nashville Predators host Seattle Kraken in NHL matchup - The Tennessean（財報）",
         "level": "yellow"
       },
       {

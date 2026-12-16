@@ -13,8 +13,8 @@
   },
   "arcelormittal": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "bridgestone": {
@@ -43,14 +43,14 @@
   },
   "saint_gobain": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6926,
+    "latest": "2026-12-16",
+    "count": 6927,
     "history_complete": true
   },
   "3m": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "denso": {
@@ -61,20 +61,20 @@
   },
   "continental": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6889,
+    "latest": "2026-12-16",
+    "count": 6890,
     "history_complete": true
   },
   "aptiv": {
     "earliest": "2011-11-17",
-    "latest": "2026-12-15",
-    "count": 3790,
+    "latest": "2026-12-16",
+    "count": 3791,
     "history_complete": true
   },
   "magna": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "hyundai_mobis": {
@@ -85,8 +85,8 @@
   },
   "valeo": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6926,
+    "latest": "2026-12-16",
+    "count": 6927,
     "history_complete": true
   },
   "hota": {
@@ -109,20 +109,20 @@
   },
   "volkswagen": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6889,
+    "latest": "2026-12-16",
+    "count": 6890,
     "history_complete": true
   },
   "gm": {
     "earliest": "2010-11-18",
-    "latest": "2026-12-15",
-    "count": 4042,
+    "latest": "2026-12-16",
+    "count": 4043,
     "history_complete": true
   },
   "ford": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "hyundai": {
@@ -139,14 +139,14 @@
   },
   "tesla": {
     "earliest": "2010-06-29",
-    "latest": "2026-12-15",
-    "count": 4142,
+    "latest": "2026-12-16",
+    "count": 4143,
     "history_complete": true
   },
   "stellantis": {
     "earliest": "2010-06-09",
-    "latest": "2026-12-15",
-    "count": 4156,
+    "latest": "2026-12-16",
+    "count": 4157,
     "history_complete": true
   },
   "honda": {
@@ -169,8 +169,8 @@
   },
   "etf_carz_etf": {
     "earliest": "2011-05-10",
-    "latest": "2026-12-15",
-    "count": 3924,
+    "latest": "2026-12-16",
+    "count": 3925,
     "history_complete": true
   }
 }
