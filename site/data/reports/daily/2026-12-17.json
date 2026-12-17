@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:57:44.918310Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-17-015",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Wonju DB Defeats Ulsan Hyundai Mobis 70-67 for Second Straight Win - 조선일보",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWkdvVG00NTZzTDZRb2w0aVp1Z3VpaGh0QmFEcVlibFQyTWJxa3p6QmZpdzZQSkZCZkVVc2pNYklVMGYwSmwzNENsQ1dob0o0SVpud1RscnhQRWhCZldzNGtqZ19uVmdRNmF4Z1h0MWxtYkpFWXdoc2dFSDAxM2J6dk00Q1dyUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai-2026-12-17-049",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "GM and Hyundai reportedly end EV partnership before planned vehicle launches - CBT News",
+      "companies": [
+        "hyundai",
+        "gm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1bVBEQWdnOTMzekc0Sm1nQ1dZMmk2aGllTjFSQ0JXU19uenpwdXpjZ29Ja1o5dzVXQkdOU3FxbHdzRXFtcklWR2djazl1WnhOTUFadHg5VVk4Tk1TSi1WTGlfcUMtdjZ1dFlmaEU5OXVoV1U?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "posco-2026-12-17-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Posco Assan TST CEO urges stronger protection against dumped stainless steel imports - Yieh Corp.",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWZLS2ZlcUxPeWtaLWdWNVlEaFJ2RXZQNTNEZTVzOERFZ254V21ORjM5dzE4RVh3UXFXUm0yOVVUVHdwVXNXcUVNa3oteFhkbVN3WFYzd19odDEzVEh6dmVJdzNVeF9pX0N1bVRaNjlGQnZxWWpqV2dEcW90RU9xQWR1UWZJQ3dRQXJIZlVRZ0RHeWk1UE5pN1ZtdmxVem42WHRWVFdIQWEyY01JOHcxUE5fTnJTd0E?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "arcelormittal-2026-12-17-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "ArcelorMittal announces 2027 financial calendar, with Q4 2026 results on 4 February - marketscreener.com",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUEwteDdSYnZaaHM2cjVIU3Y3UFRJWVVMUGFaX1JUamFnY3Bkei1lelBjMHUzUFd3eTdvLWgyM1FDcVlqZDZudmotWkRCd2U1Z1paTVJ6OVF2TDZoOUVsazV3YTFkQjNJZHlWSU1qSkNNdU5QQmlob25hUENXOXRmOUNwX1RQbnBRQlFHVERFOE83UVpob3UxX2hiTUxXbFJFZWhoNnJvZ1VJZU9fWjhnU3N6cUJtZG9YM3V5amZ0anlWeUpCZ2tOR2hJUmgteUJV?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "arcelormittal-2026-12-17-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "ArcelorMittal shares rebound 2% but remain down 7.5% over one week - Idéal Investisseur",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVhBanZmOXpWcEZWZXowWl94VEFsdUdVR3hzS1ktcEdCTjdJYXV1SjR1LTNlXzhySEtOeWZvalhLY0pFQ2lYX3JQWXkySk9DYzBYVXpFNlRrcm1pakwzLThfbjVLZS1vWlNqS21yaEo1UzFqM0NKMGJrN2hhakU0b3VSRmwzZ19WVVpOaklYY09uT21vZDQ3ZHhHSzFuZVdFUEQzUXJjMl9ocFlYZXZtanpHdWNndU1GRmprb3RueEk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 29,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 48,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 66,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 61,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 12
+      },
+      {
+        "id": "continental",
+        "count": 6
+      },
+      {
+        "id": "stellantis",
+        "count": 5
+      },
+      {
+        "id": "ford",
+        "count": 4
+      },
+      {
+        "id": "saint_gobain",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 48
+      },
+      {
+        "id": "earnings",
+        "count": 29
+      },
+      {
+        "id": "ev_penetration",
+        "count": 5
+      },
+      {
+        "id": "auto_sales",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 721,
+    "dup_title": 354,
+    "too_old": 154,
+    "gate1_blocked": 43,
+    "gate2_blocked": 62,
+    "passed": 108,
+    "pass_rate": "29.4%",
+    "gate2_block_rate": "16.9%",
+    "gate2_samples": [
+      "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+      "POSCO begins chairman search as Chang In-hwa faces open competition - Chosunbiz",
+      "ArcelorMittal: Operations At Lázaro Cárdenas Complex To Be Fully Resumed After Agreement - TradingVi",
+      "Gear Trials 2018: Bridgestone Tour B XD-5 - GolfWRX"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 66 則事件，焦點為Hyundai Motor、大陸集團、斯泰蘭蒂斯相關動態：「Wonju DB Defeats Ulsan Hyundai Mobis 70-67 for Second Str...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Wonju DB Defeats Ulsan Hyundai Mobis 70-67 for Second Straight Win - 조선일보（財報）",
+        "level": "red"
+      },
+      {
+        "text": "GM and Hyundai reportedly end EV partnership before planned vehicle launches ...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
