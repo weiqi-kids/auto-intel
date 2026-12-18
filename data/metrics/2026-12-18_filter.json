@@ -1,0 +1,16 @@
+{
+  "total_raw": 706,
+  "dup_title": 313,
+  "no_date": 0,
+  "too_old": 144,
+  "gate1_fail": 43,
+  "gate2_fail": 69,
+  "passed": 137,
+  "gate2_samples": [
+    "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+    "POSCO International stock faces preliminary U.S. subsidy finding - AD HOC NEWS",
+    "POSCO begins chairman search as Chang In-hwa faces open competition - Chosunbiz",
+    "Battle at Bridgestone - Vanderbilt Commodores",
+    "Gear Trials 2018: Bridgestone Tour B XD-5 - GolfWRX"
+  ]
+}
