@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:56:42.312233Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2026-12-19-003",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Spellman and rookie Kim lead Hyundai Mobis comeback win over KCC - Chosunbiz",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ELUY3Wm56RDhGUm1MbjBBNTNnd2ZkRklmRHB2T2ZEVGNvTHFXZWZJUVAwcE1NMHZqRVZYR014ekliU1BIcEMxNmVnN1l4YWpCRF8wWF9pVjRTVDZKbnRtVG5wRzdBQ1AxTHkzWndoNEg4dHBaY2NwT3U1NWgxVEXSAZMBQVVfeXFMTmRQT3hzdVF3TEVoMHd6WXk1cW5xcGUyRWhMSEc3MUpsSXNjYUktSkNHOFlLNUtEaEROWFRJV2VhdXRMNVgwQlh4WFZmSlhXWTh0emxKMmliN2FkX0NxQTdPUmxiUHNoZzFwa3h0RGIzdUtoc25WWnBGNkRqRWhob2pkaHVCNG9UeGFQLWVhWTNJQzVZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "continental-2026-12-19-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Games: 2027 Continental Cup Group D - IIHF",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWI5LWRBcXhOd1BsZnhiZGsxWTV3b1hLY05zbTBiSFlya2UzdzdqaVRFbEJYUUFaejlIRXJnOGVzYUVKQ2RUcVRacEpYams0b2ZyQW43MGZGNHNvZG03cVBjZWptU3V4NHFBbVk0VUtJRXdVcy0wRzVady03V3VOeEpaNA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "ford-2026-12-19-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ford Has 8 New Models Coming In 2027. Here's All Of Them - Motor1.com",
+      "companies": [
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TNE1oN2FBNF80Q1pxOW45a0FSSkI1VGVmMzM0MmI0VVBEVlhhRjNuMU94RHdUZG9ucWJtOE5nVzNHT0hyVmdqVURkYnkwd09NTFhFb19tbUtJYUVDdUFsZHVVTEZES1pQT2VUcQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "ford-2026-12-19-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ford Defeats Transmission Defect Action In Mass. - Law360",
+      "companies": [
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZnVPNWMxQ1FubUtMUWc5RnMzYllxWmlGWVZkVmdYaEd4Qm1JZnRsQnRyQjh5WklvNkJQRW13a2tBQlpBT2h0SUd2ZDgtVndFNTZkX0ptUWszZ21sb2oweEJRWk5tVjFCZ0RmQU5XOEZHV1k5Z0xvYnRISFNQU3FnVlhGczVzN1o4aHpWNnVSM0xWZ9IBVkFVX3lxTE9vRGEzT1FKanZPd2lyM01JeVh0SkZCamFqVk94aUN2STI1TDNMUzlfNldleEZMdHJlX1E0Zzl6cGhpckFkSUVBa2hZWWhEdnJiNkxWSzFn?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai-2026-12-19-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects - CleanTechnica",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "ev_penetration",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT1BaUUdQSUxBQ1phaWE5bDhIaEd1ejNpZ3pRYm9iRjdZQTZfZGhqejVhTVZTVjlSS1JQTi1LU3cyNXYtUXBEVHh1cmNVQUlHOUpsYy16bnJkekhKc21xOU9IT0F0MEJwbGx5bUthWXhPaldvLTRGMTBzU2FZM0MxYmFjRVNwZ0N1VERselkwSEdMU1hrUFNPREFfWlM0SVJVVjR3bmhvRFJ6djQ1U3o0Sk41Vy1DTDVVdnFSeWc4SHM2VVpXenZjUl9yczJvdEhJa1E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 22,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 10
+      },
+      {
+        "id": "hyundai",
+        "count": 5
+      },
+      {
+        "id": "continental",
+        "count": 2
+      },
+      {
+        "id": "hyundai_mobis",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 18
+      },
+      {
+        "id": "earnings",
+        "count": 6
+      },
+      {
+        "id": "ev_penetration",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 683,
+    "dup_title": 359,
+    "too_old": 136,
+    "gate1_blocked": 41,
+    "gate2_blocked": 65,
+    "passed": 82,
+    "pass_rate": "25.3%",
+    "gate2_block_rate": "20.1%",
+    "gate2_samples": [
+      "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+      "Rajat Naithani joins ArcelorMittal Nippon Steel India as Channel Marketing Manager - Exchange4Media",
+      "Samsung could be prepping an exclusive POSCO Edition watch face for the Galaxy Watch Ultra 2 - Andro",
+      "POSCO begins chairman search as Chang In-hwa faces open competition - Chosunbiz",
+      "POSCO Group begins selection of next chairman. What are the key points to watch? - 머니투데이"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為Ford、Hyundai Motor、大陸集團相關動態：「Spellman and rookie Kim lead Hyundai Mobis comeback win o...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Spellman and rookie Kim lead Hyundai Mobis comeback win over KCC - Chosunbiz（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Games: 2027 Continental Cup Group D - IIHF（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
