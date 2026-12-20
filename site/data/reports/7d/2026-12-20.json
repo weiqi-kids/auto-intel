@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-20",
+  "date_range": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "generated_at": "2026-12-20T14:11:27.168370Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "hyundai-2026-12-14-002",
+      "date": "2026-12-14",
+      "title": "US preliminarily sets zero dumping margins for Hyundai Steel & POSCO on South Korean cold-rolled AD probe - Yieh Corp.",
+      "importance_score": 1.0
+    },
+    {
+      "type": "sentiment_reversal",
+      "subject": "auto_sales",
+      "subject_type": "topic",
+      "this_week_sentiment": -0.17,
+      "last_week_sentiment": 0.37,
+      "delta": -0.54,
+      "rank": 2
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 113,
+      "last_week": 163,
+      "week_over_week_change": "-31%",
+      "sentiment_this_week": 0.01
+    },
+    "industry_general": {
+      "this_week": 207,
+      "last_week": 299,
+      "week_over_week_change": "-31%",
+      "sentiment_this_week": 0.0
+    },
+    "ev_penetration": {
+      "this_week": 25,
+      "last_week": 22,
+      "week_over_week_change": "+14%",
+      "sentiment_this_week": 0.02
+    },
+    "parts_price": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "auto_tariff_trade": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "guidance": {
+      "this_week": 3,
+      "last_week": 6,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": -0.33
+    },
+    "auto_sales": {
+      "this_week": 6,
+      "last_week": 8,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": -0.17
+    }
+  },
+  "company_7d_summary": {
+    "bridgestone": {
+      "event_count": 6,
+      "sentiment_avg": 0.17,
+      "rank": 9
+    },
+    "continental": {
+      "event_count": 17,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "volkswagen": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "ford": {
+      "event_count": 36,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "hyundai": {
+      "event_count": 55,
+      "sentiment_avg": -0.01,
+      "rank": 1
+    },
+    "stellantis": {
+      "event_count": 18,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "tesla": {
+      "event_count": 11,
+      "sentiment_avg": 0.18,
+      "rank": 5
+    },
+    "yulon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 18
+    },
+    "posco": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    },
+    "arcelormittal": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "fuyao": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 16
+    },
+    "saint_gobain": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "magna": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "gm": {
+      "event_count": 6,
+      "sentiment_avg": 0.08,
+      "rank": 11
+    },
+    "aptiv": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 19
+    },
+    "toyota": {
+      "event_count": 3,
+      "sentiment_avg": -0.17,
+      "rank": 14
+    },
+    "honda": {
+      "event_count": 2,
+      "sentiment_avg": -0.5,
+      "rank": 17
+    },
+    "byd": {
+      "event_count": 9,
+      "sentiment_avg": 0.11,
+      "rank": 7
+    },
+    "hyundai_mobis": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 753,
+        "last": 841,
+        "change_pct": -10.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-14",
+      "event_count": 137,
+      "sentiment_avg": -0.0
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 137,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 149,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 141,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 120,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 43,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 26,
+      "sentiment_avg": -0.04
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-14 ~ 2026-12-20）共 753 則事件，重點為「US preliminarily sets zero dumping margins for ...」。Honda情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Honda",
+        "reason": "本週情緒偏負面（-0.5），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Bridgestone",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "大陸集團",
+        "reason": "本週出現 17 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
