@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-21",
+  "total_events": 104,
+  "by_company": {
+    "arcelormittal": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "nippon_steel": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "posco": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "fuyao": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "saint_gobain": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "continental": {
+      "count": 4,
+      "sentiment_avg": 0.25
+    },
+    "magna": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "hyundai": {
+      "count": 15,
+      "sentiment_avg": 0.07
+    },
+    "hyundai_mobis": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "hota": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "gm": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "ford": {
+      "count": 20,
+      "sentiment_avg": 0.03
+    },
+    "honda": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "byd": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "stellantis": {
+      "count": 9,
+      "sentiment_avg": -0.06
+    },
+    "tesla": {
+      "count": 7,
+      "sentiment_avg": 0.21
+    },
+    "toyota": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 76,
+      "sentiment_avg": 0.05
+    },
+    "earnings": {
+      "count": 42,
+      "sentiment_avg": 0.04
+    },
+    "guidance": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "ev_penetration": {
+      "count": 13,
+      "sentiment_avg": -0.06
+    },
+    "auto_tariff_trade": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    },
+    "auto_sales": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "arcelormittal",
+      "to": "nippon_steel",
+      "relation": "co_mention",
+      "co_mention_count": 4,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 3,
+      "topics": [
+        "ev_penetration"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "gm",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "honda",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings",
+        "industry_general"
+      ]
+    }
+  ]
+}
