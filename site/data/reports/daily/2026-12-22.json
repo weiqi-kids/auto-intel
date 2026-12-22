@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:40:43.535616Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2026-12-22-012",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Samsung Edges Hyundai Mobis in Overtime to Share First Place - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYURkMVJGY2p0Q1Z2TW14RnhMeHVXdjFCaUltU09fbURfdkRCQmwxZ2tXOTc1MUdGTWgzaU93NGQ3YnFVYmgybE9yX3p2S0lhbndkUTVYZFI4dlFPN0pTbnFVcUFia0lJa2xXMEJqc21IYmRmQkNqNXcyeml6X0loT0Y3b3JOdw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-12-22-013",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Seoul Samsung Defeats Ulsan Hyundai Mobis in Overtime to Return to Tied League Lead - news.sbs.co.kr",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PNXVBYk80a3VRRm5uWVJWb0dnV0Z6OWt0bEFiaFlkZENSWFRfRmFiZ3RBOVJTUkxUT0dEbVljS1oySFNSUVpLdl9JcFlVdFJEcmt4V2o5Q2lqSEVGNTFFOGxKMm1LV3ZjbzFweXZR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-22-053",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "December new-vehicle payments expected to hit record $855 - CBT News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EZjJRbDZKb0liWkd3VzJTVnJlT0t1TDVQLThQUlVnMW83dDBXWDdrQXJZQ2tvamRwZkdzcWU5VWtZaW8xTUpvTTZxWVJCZDVyWnNYcW5MZG1vckJSeDhzSWo0anVfVjZ5Nmc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "gm-2026-12-22-065",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Chevrolet Captiva XL Is A Rebadged Chinese SUV For The Middle East",
+      "companies": [
+        "gm",
+        "aptiv"
+      ],
+      "related": {
+        "customers": [
+          "gm"
+        ],
+        "suppliers": [
+          "aptiv"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/"
+    },
+    {
+      "rank": 5,
+      "event_id": "posco-2026-12-22-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "POSCO Holdings: Profit Is Rising, But Shareholders Keep Less Of It - Sell - Seeking Alpha",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 62,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 83,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 78,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 16
+      },
+      {
+        "id": "hyundai",
+        "count": 9
+      },
+      {
+        "id": "stellantis",
+        "count": 9
+      },
+      {
+        "id": "posco",
+        "count": 2
+      },
+      {
+        "id": "arcelormittal",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 62
+      },
+      {
+        "id": "earnings",
+        "count": 25
+      },
+      {
+        "id": "ev_penetration",
+        "count": 6
+      },
+      {
+        "id": "auto_sales",
+        "count": 6
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 698,
+    "dup_title": 336,
+    "too_old": 139,
+    "gate1_blocked": 39,
+    "gate2_blocked": 55,
+    "passed": 129,
+    "pass_rate": "35.6%",
+    "gate2_block_rate": "15.2%",
+    "gate2_samples": [
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK",
+      "Nippon Steel Corp (NPSA.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Hyundai Steel-POSCO Louisiana Steel Mill Secures Raw Material Logistics Network with $400 Million Po",
+      "The 2027 Bridgestone Golf Experience - The Hackers Paradise"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 83 則事件，焦點為Ford、Hyundai Motor、斯泰蘭蒂斯相關動態：「Samsung Edges Hyundai Mobis in Overtime to Share First Pl...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Samsung Edges Hyundai Mobis in Overtime to Share First Place - 조선일보（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Seoul Samsung Defeats Ulsan Hyundai Mobis in Overtime to Return to Tied Leagu...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
