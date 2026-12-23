@@ -1,0 +1,16 @@
+{
+  "total_raw": 675,
+  "dup_title": 321,
+  "no_date": 0,
+  "too_old": 143,
+  "gate1_fail": 36,
+  "gate2_fail": 76,
+  "passed": 99,
+  "gate2_samples": [
+    "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "SMM Stainless Steel Flash | Nippon Steel starts new stainless slab caster at Hikari for thicker plat",
+    "Japan: Nippon Steel starts commercial operations at new stainless steel slab caster - BigMint",
+    "Nippon Steel Corp (NPS.HM) stock historical prices and data - Yahoo Finance Australia"
+  ]
+}

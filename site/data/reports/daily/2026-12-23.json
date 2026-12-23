@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:38:33.557723Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-23-036",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Hyundai Motor’s European Sales Plunge 19.9% as Chinese Rivals Surge - Businesskorea",
+      "companies": [
+        "hyundai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Wa2FJLXh3bjR4WVJKWEdCS3V5WExHUWp1eFJhUzVWbUR1bF9sd3VhckJXczUzZzJaZ215X3BWTzZXTk1uVVlxaDF3RzNwR0lKS1pjN3FnU2VXQnR5WGZCZG5YWkdHa3RwaGNrUGN0QnNnQ3lM?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nippon_steel-2026-12-23-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel launches JPY 38 billion Hikari slab caster for ultra-thick stainless steel plates - Yieh Corp.",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVC10VzVjUjhEQmpuVVJJbGk3WWlSbjQxVFh0Z1UtOVU2M0lfdjBrQXIwZ2M4QUduakxhQ0RJTzIzM1lYeGRlTkpBZndzcHJhWU8wWFVvSXZWdUJkQ1hmVmp3cVJIMmtQUERwVFJLelpWYlBUbEh4Z2ZpaXIwOTM3cUlsMU5XOHYzRGYxcG5MTTdvcmJvRHJpU3oxbE5PVzRHUFdSVGV3dHFzNGQ1VHRYY1ZGTlQ5aFducldoX3VaQUVNS3hR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "posco-2026-12-23-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "POSCO Group targets key strategic resource supplier role with 'triple core' strategy - The Korea Times",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSEN1eDRUTzF1Rm5GY1BYQmg5dE5pNnR2N1h1T3d2MExsUVhlcnZXdHhzamwyUTYwamliQ2dWemFieF9WcnhQYXVxeDMtcFR5NE93Q0xqTkZLdEh3VE1qVF9zMVcxRWFZNzhUNW5sVDBwcEdTZ0N2bm1FN3Vpa01tLXFwNXpXMTJ6Tmo1UnV4TDZIVzJuUXcxTGRSZ2VGTFJuTFI1eDN2V0FWb2tua2ctTFJkZnkxMWRiM0VndTNSTnlkUmZvdWQ1dkRQMmVrYU1tM0d6OUJB0gHbAUFVX3lxTE92VWpmR1FyaDJIbXBiZ3ZmcWNKLXBVY2ZVcXZTMU1yVVZDYld1WmpsS2o0V1k2SnVxQnpMeXd6dzJpUzlPaVRUWHMwa3F3MEh6dTFUZ2RQRVB0SmdWaU9rODVFOGdaNDlwVWJBa1NDVElfME93WDl3NC1ET0lhRW0zNWRNZkJ4N0hHeU0xM29XeVRGVTZQaUwwSW1LTXkwZUNjVzZZQXRkOTBrb3pSQ29PX3lnaGF6TGdjVEVzaDNQNTBCMW92TjU5TFIycWRnSGN5OWhCVnFXSTBHVQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "posco-2026-12-23-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "SEUN Steel, POSCO's Largest Processing Center, Posts 1 Trillion Won Revenue Last Year - 매일경제",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GQ29PVDRLak9sN3JKTUNDWkVQV3BZLU5TX0dDQ3JRM25jMEVrVG91SHRUTUVjRGdkemRKbjJpbW9ESVlLSjVVaW1uV1AxUjVXWmJGamFLZnBjdzBk?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "posco-2026-12-23-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "POSCO International to acquire stakes in Indonesian offshore gas blocks for $120 mn - KED Global",
+      "companies": [
+        "posco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCU2JGSE9tb1g5Q3Vpcjh2RW1RUnF6bUpOUGw3N2F1U3BJMjYwRGlNZURXeDFycXBRY19YSE5Zd045amJ2ODU2LTBPX3lWOHBrVGNhRU8zR1N5Rmgzc05JUGFpTVB6T0VW?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 39,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.01,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 48,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 67,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 62,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 12
+      },
+      {
+        "id": "ford",
+        "count": 10
+      },
+      {
+        "id": "toyota",
+        "count": 8
+      },
+      {
+        "id": "posco",
+        "count": 6
+      },
+      {
+        "id": "continental",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 48
+      },
+      {
+        "id": "earnings",
+        "count": 39
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      },
+      {
+        "id": "ev_penetration",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 675,
+    "dup_title": 321,
+    "too_old": 143,
+    "gate1_blocked": 36,
+    "gate2_blocked": 76,
+    "passed": 99,
+    "pass_rate": "28.0%",
+    "gate2_block_rate": "21.5%",
+    "gate2_samples": [
+      "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia",
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "SMM Stainless Steel Flash | Nippon Steel starts new stainless slab caster at Hikari for thicker plat",
+      "Japan: Nippon Steel starts commercial operations at new stainless steel slab caster - BigMint",
+      "Nippon Steel Corp (NPS.HM) stock historical prices and data - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 67 則事件，焦點為Hyundai Motor、Ford、Toyota相關動態：「Hyundai Motor’s European Sales Plunge 19.9% as Chinese Ri...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Motor’s European Sales Plunge 19.9% as Chinese Rivals Surge - Busines...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Nippon Steel launches JPY 38 billion Hikari slab caster for ultra-thick stain...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "汽車銷量持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
