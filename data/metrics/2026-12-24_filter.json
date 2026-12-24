@@ -1,0 +1,16 @@
+{
+  "total_raw": 458,
+  "dup_title": 189,
+  "no_date": 0,
+  "too_old": 75,
+  "gate1_fail": 37,
+  "gate2_fail": 41,
+  "passed": 116,
+  "gate2_samples": [
+    "ArcelorMittal Nippon Steel India Appoints Suraja Yekkar As Chief, Upstream Projects, Steel - Realty ",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia",
+    "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Nippon Steel Corp (NPS.HM) recent insider transactions – Yahoo Finance - Yahoo Finance Singapore"
+  ]
+}
