@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:33:51.479459Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "toyota-2026-12-25-003",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Team-BHP x Bridgestone: My first Toyota Hilux off-roading experience - Team-BHP",
+      "companies": [
+        "toyota",
+        "bridgestone"
+      ],
+      "related": {
+        "customers": [
+          "toyota"
+        ],
+        "suppliers": [
+          "bridgestone"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbnB4VVlNV1NJVTRuaGc4ajZpOHJSRHNuRkVuMFlabDRQU2Q4ZVVVRmlGQ1BfblAyRW8zczlFdjFwQUF2UHplOWtrYTZkUEt1WkRZTkl2MTFLUlNhNDlQVk9fenQ5cGZWSlNLT213LWp2aWhxV3J6bnZrLWF5TmJ4SmlncFJxQy03VGRDdEVzVlB6RzNhaHBwYdIBngFBVV95cUxOeXJBNkxjNjVreUNsNWNocTU2a2xtVjNNdXNKU3V6WHE5WnJrdU5SM2RwU25neGgtcDhyamZKLUVuTmFtQk1uTUFyNFRiX01ZUGxtOTYwTm1XSHBnM1M3UkJwVDQ5UGlIZnpYVExaU0pvbkVSSnZrdC1qVnhEVFoyUkNRcHJfUlpPY3hjYTlGNVBMX2U4UDVMaWlnTXpHUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-12-25-009",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Goyang Sono Beats Ulsan Hyundai Mobis 80-73 for Seventh Straight Win - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUEZHdGJVWm05TzY2c1F1bXh2eWltM3JzOUFvWHZVa09hQlpfWThXUVQ1VUpKRTlSMWszUDc1ZzVJY1RtdVRvUkd3MVVfTERVQzNiLUVUbUw5NVRVM2lGUGVpR1N4czRNUlRkbFUycm1DOWlpR1lDMUg3ampaVV9oYkZMc05pZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai_mobis-2026-12-25-010",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Sono beats Hyundai Mobis as KOGAS rallies from 17-point deficit - Chosunbiz",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTY3ltZGI4aFVyUVNXejYxZzNIMk1VbnQ3VWh0WVd3Umx0VGdtS2lqMzJPeWItaVRTRzh5OWQ3aDJOYzM2b0ZrSnVzRDQ1aXBGTmxSYlBLWTZIcWdqc3dEeF9WNXAxZUdhVkpjODhuRzJUT1cyRC1NSTFkLTdQaFXSAZMBQVVfeXFMTlRBblJsb25oZWRwZWt2R2ttSWNiUmUwN1Q5b01MV2d1N3ZOU3VsVEEyTjR6SzN2M3dzZnpja3VrOFpUSUN1NDVMN2VHVHU2OGF5bDJweG9wMXBpRHFuZnJ6WGpMVmJhZVRaODM0SmNSQjdpblladjdQZExvc3dfZXR3ZE5VMGdsLU1mT3BONFRXZDVN?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai_mobis-2026-12-25-011",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "KBL's Sono Beats Hyundai Mobis 80-73 for 7th Straight in Series [Goyang Game Review] - 스타뉴스",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qcXFfX29oYndpQ1RmNnJUYzRjeFUxaTZiQ2NVUU4teFBuX3h6Z0lOODZfV0hzczdBR0JaMkk5dFR4UnZPeWNoVFFtRjlQcU5rS0dHa24yRlczeDNoQjFiajZSUU92WTQ0NS1rbTlaM0FpY0xFaUFSZUx3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tesla-2026-12-25-029",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year. - The Globe and Mail",
+      "companies": [
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNM1J2b3Z5XzhfN3F0Z2QyLUlrd01ZS1k2a0g3SFdqYjRTaWRVbW5hN3JHRTFjeWtrS0hPR1V3Nzg0bGlXNVZWQWRBSVc5THk5ejRXekdJRDZfbzhKSEZ2LVdUSzlQV1RwLUxfdmQ5SGdQSnAxaXdvWlVJTjNYT3hwY3hsSElYWlBjS1JoSFlBQUd3N3NmdldZeDh2N3dMUms5b0xSXzRzZjUyaGVaTlA3cFJYSFNoX1ZuTFhnYW4zZGlnYWUxcjRUX1JaTVFMUy1XREcza3pLLUFDanlKME1wdXhISWVlVnFjSXVqR1JYUHRpMjNHcksyUXRTT2VMWVFaaEtTa3lieUZ2cmJNSUxOYjJHQVlxOGNjVDVRQngwREw2QnZv?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 22,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 3,
+      "topics": [
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 34,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 31,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 6
+      },
+      {
+        "id": "hyundai",
+        "count": 4
+      },
+      {
+        "id": "toyota",
+        "count": 3
+      },
+      {
+        "id": "continental",
+        "count": 3
+      },
+      {
+        "id": "hyundai_mobis",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 22
+      },
+      {
+        "id": "earnings",
+        "count": 16
+      },
+      {
+        "id": "ev_penetration",
+        "count": 4
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 699,
+    "dup_title": 366,
+    "too_old": 137,
+    "gate1_blocked": 32,
+    "gate2_blocked": 64,
+    "passed": 100,
+    "pass_rate": "30.0%",
+    "gate2_block_rate": "19.2%",
+    "gate2_samples": [
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK",
+      "ArcelorMittal Nippon Steel India Appoints Suraja Yekkar As Chief of Upstream Projects - Realty Plus ",
+      "SMM Stainless Steel Flash | Nippon Steel starts new stainless slab caster at Hikari for thicker plat",
+      "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 34 則事件，焦點為Ford、Hyundai Motor、Toyota相關動態：「Team-BHP x Bridgestone: My first Toyota Hilux off-roading...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Team-BHP x Bridgestone: My first Toyota Hilux off-roading experience - Team-BHP（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Goyang Sono Beats Ulsan Hyundai Mobis 80-73 for Seventh Straight Win - 조선일보（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

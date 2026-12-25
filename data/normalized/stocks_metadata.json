@@ -1,8 +1,8 @@
 {
   "nippon_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "posco": {
@@ -19,8 +19,8 @@
   },
   "bridgestone": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "cheng_shin": {
@@ -37,8 +37,8 @@
   },
   "fuyao": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6662,
+    "latest": "2026-12-25",
+    "count": 6663,
     "history_complete": true
   },
   "saint_gobain": {
@@ -55,8 +55,8 @@
   },
   "denso": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "continental": {
@@ -103,8 +103,8 @@
   },
   "toyota": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6730,
+    "latest": "2026-12-25",
+    "count": 6731,
     "history_complete": true
   },
   "volkswagen": {
@@ -151,8 +151,8 @@
   },
   "honda": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-24",
-    "count": 6729,
+    "latest": "2026-12-25",
+    "count": 6730,
     "history_complete": true
   },
   "yulon": {
