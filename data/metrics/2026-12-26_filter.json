@@ -1,0 +1,16 @@
+{
+  "total_raw": 699,
+  "dup_title": 412,
+  "no_date": 0,
+  "too_old": 141,
+  "gate1_fail": 28,
+  "gate2_fail": 64,
+  "passed": 54,
+  "gate2_samples": [
+    "Suzuki e SKY Uses Nippon Steel Grades to Trim Crash Part Weight - The EV Report",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK",
+    "ArcelorMittal Nippon Steel India Appoints Suraja Yekkar As Chief, Upstream Projects, Steel - Realty ",
+    "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}
