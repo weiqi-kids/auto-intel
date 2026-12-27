@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-27",
+  "total_events": 38,
+  "by_company": {
+    "continental": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "hyundai_mobis": {
+      "count": 11,
+      "sentiment_avg": 0.18
+    },
+    "hyundai": {
+      "count": 13,
+      "sentiment_avg": 0.15
+    },
+    "toyota": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "ford": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "byd": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "honda": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "tesla": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "ev_penetration": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 14,
+      "sentiment_avg": -0.11
+    },
+    "industry_general": {
+      "count": 19,
+      "sentiment_avg": -0.13
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 11,
+      "topics": [
+        "industry_general",
+        "earnings"
+      ]
+    }
+  ]
+}
