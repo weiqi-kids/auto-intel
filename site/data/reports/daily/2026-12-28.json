@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:46:25.861279Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2026-12-28-005",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Ulsan Hyundai Mobis Nears Complete Roster With Primo's Return - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYTVQLVpOSGxrVGx1WVdSakZjdWpDZWRJcHh4SHVrU0RWYW43MFJEcXQ4d0c5aUVLNW1fMDhjcHc3MUJCN2U1MVpDWncxa284WDJkcndMV1R3VmVIMGJyY2FvMUUtd1pCNl9iZEZ6b3RRbGhhai1XOVdoR0RmUGdEQVZQRTZGQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-12-28-007",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "iLi Hires Former Hyundai Mobis Executive Lee Seung-hwan - Seoul Economic Daily",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEl3MXNQTE1YV0duTjdmR3pCYjRmcTF3Sm9HclFtZlJEOXluYmEyTVNXdWxkeW04eU5jeFdzSWxuLTFuQ2hxd0JWUmdjMmlHYzdZYVEtaDd6T0h1cktLMFdkMFRKQi10NW5PN3BHOWdybGxIQmtoRlJPMXFsX1NqUUc4eDNIbXgyLVpHdVktWmRYTHpWd3luenZkMk9KSkk?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tesla-2026-12-28-031",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+      "companies": [
+        "tesla"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "auto_sales",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+    },
+    {
+      "rank": 4,
+      "event_id": "arcelormittal-2026-12-28-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Weekly Recap: ArcelorMittal shareholder plans buyback sales and Tauron targets Tameh deal - TradingView",
+      "companies": [
+        "arcelormittal"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDRYeGF6UkVGNHB5Qm5aQV9DUnc5R3pVd2JxMjAtQS1XU1ZHdjhucnBlM3NWQ3YyM0JIR25ISFAzOHJiUmI0WXJRSDlWV2V1Tzd0RkhRMkdma291RHRSRzFYZGN2b2NwbkZuTlFuSUc5UlRrc1RneFA5R25PV0x0X0JabmhlX0tEZUhaa2hIN3p5cGY5MWZiUmJHVlNCZzhzM3hSSlcyekZsTUVjcFZPbXV0aEg2T0o3cWRLQ0ZBcmN4U1ViZlk1T3hhMDNEdHhHSE56VEdIdlY1bEFHVFh2UTVremw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-28-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Saint Gobain : Reporting on share buyback transactions carried out between December 14 and December 18, 2026 - www.marketscreener.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNTEJCWWpOalJIM0tsTmRyTjlqX3lTYnh6T0had3hsWWhQOF9iZnRINjlnOExhZ1NQUElXd1NIYXVlR0c1TWdvNHlDeFF2MGNua3ltUFFRREFRa3dLeE1HTnBqdnZIOXM1SVRmM3dCQm9VOS1zQXFsb2dxVTNCd0UxUUl4QmVhMnZNQXRONGZtMFAwYWFsUU5iWDc0OUl3YjMtSW5BMW5OVFJfV1JYaDZWWWc4aXlaenpWSk9FbVgtemVVMWQ2dWhfZlVid2VoQVg4WUgtNDVGakxVWDhJa3RPeHAzbG5aOGZEc1ZSczk2bDVuZjE5VXYyWDFMVDR6OEgycU9LZXBfOUpfVGl1MFh1c055dFhZeTVVbFZ4TmxnZDJ4d1ROaGJMSjhkSHZXR0VXckxyeDFCSTRZaTQ2WF9IN09MMG5qTEZYR2F0OXBRdUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 21,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 55,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_tariff_trade": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings"
+      ]
+    },
+    {
+      "from": "ford",
+      "to": "gm",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 65,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 60,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 18
+      },
+      {
+        "id": "tesla",
+        "count": 6
+      },
+      {
+        "id": "byd",
+        "count": 4
+      },
+      {
+        "id": "hyundai",
+        "count": 3
+      },
+      {
+        "id": "toyota",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 55
+      },
+      {
+        "id": "earnings",
+        "count": 21
+      },
+      {
+        "id": "auto_sales",
+        "count": 2
+      },
+      {
+        "id": "auto_tariff_trade",
+        "count": 2
+      },
+      {
+        "id": "ev_penetration",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 563,
+    "dup_title": 264,
+    "too_old": 119,
+    "gate1_blocked": 38,
+    "gate2_blocked": 61,
+    "passed": 81,
+    "pass_rate": "27.1%",
+    "gate2_block_rate": "20.4%",
+    "gate2_samples": [
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.HM) Income Statement - Yahoo Finance - Yahoo! Finance Canada",
+      "Nippon Steel Corp (NPS.HM) valuation measures and financial statistics - Yahoo Finance UK",
+      "Nippon Steel Corp (NPS.HM) cash flow - Yahoo Finance Australia",
+      "Nippon Steel Corp (NPS.HM) balance sheet - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 65 則事件，焦點為Ford、特斯拉、BYD相關動態：「Ulsan Hyundai Mobis Nears Complete Roster With Primo's Re...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Ulsan Hyundai Mobis Nears Complete Roster With Primo's Return - 조선일보（財報）",
+        "level": "red"
+      },
+      {
+        "text": "iLi Hires Former Hyundai Mobis Executive Lee Seung-hwan - Seoul Economic Daily（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
