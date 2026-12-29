@@ -1,0 +1,16 @@
+{
+  "total_raw": 664,
+  "dup_title": 317,
+  "no_date": 0,
+  "too_old": 133,
+  "gate1_fail": 34,
+  "gate2_fail": 54,
+  "passed": 126,
+  "gate2_samples": [
+    "Nippon Steel Corp (NPS.HM) Income Statement - Yahoo Finance - Yahoo! Finance Canada",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "Nippon Steel Corp (NPS.HM) valuation measures and financial statistics - Yahoo Finance UK",
+    "Nippon Steel Corp (NPS.HM) cash flow - Yahoo Finance Australia",
+    "Nippon Steel Corp (NPS.HM) balance sheet - Yahoo Finance Australia"
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:19:33.833764Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "continental-2026-12-29-011",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Continental Concept Tire Helps Volkswagen Set EV Efficiency Record - Tire Review Magazine",
+      "companies": [
+        "continental",
+        "volkswagen"
+      ],
+      "related": {
+        "customers": [
+          "volkswagen"
+        ],
+        "suppliers": [
+          "continental"
+        ]
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2tPaFhfZmNBZW5feTdtU1E3RFVyd3Y1V1prb2pXMTFWUU03ektUTEJlTmdpV3dhcExpdi0wdVlxdlFJZ1BCQ0V6R1JBN1AyUlE1MWs3OEFvQ1ZRdlZxM1BPWHF4OTFQYUNQcTY1NXpPekRzU2thazk4TlVFQlduLV9Yd2hqRXE2RFQ4SA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2026-12-29-013",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "NOWZ Member Jin-hyuk to Throw Opening Shot at Ulsan Hyundai Mobis Home Game - news.sbs.co.kr",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zbzdhTEJodHBEZ1FfS1QwQkpFVURBVWxHQmlYU3pVeWtEYUF1XzdZYVp5VkgzWWlRYnhjckF0dEFIQ2JqeDJfQldrd0gyVEZYdEdHbXUyQzJKVnNTbzJQbzc5WGlyNzhfOGRaQVRB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai_mobis-2026-12-29-014",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "NOWZ's Jinhyuk to Take Ceremonial Shot at Hyundai Mobis Game - 스타뉴스",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56ZjdSOG1DTlR3dDhJd1l1RHdZRmpQakwzdllIWVVwNnB1Wi1FcHNMQlo5cDBPRUQyQ21UMlpwOE9DZENoZVd1dHdNRmZ5WDJOenhyTmR3NnRXVE1ybTYwTjBGNWM2RDdmUnh1eFJiYzRSb1JTUVlJWmlB?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "continental-2026-12-29-009",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "History Storytellers: Love & Liberty hosting Continental Congress in homes - York Daily Record",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2xNclM2Sm1OOFh0Q3lKb2dTbjJYZEFBVHNmS3oxWXhqQWtxQW9JYUZEdmNySWlrNmFjdU9hVGswTzdhRUw0SUhDajVfbF8xcUF6NjBEcnFhS01TR2FWbFpMcDhUdThISXNBOVlDMk9MZnVSelB1V2NPSXJJT2tBbllCMHU2YnJaQ0NyZnhfV3Q5RzZCMnRzYllqSXpLQ1pyZFpMSWxwakJmb0VfZTlIWlNxNWlERnlSRWc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-29-054",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Leapmotor Surpasses 1 Million Annual Sales, Targets 1.4 Million in 2027 - Electric Cars Report",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUFJVXB6U0sxdU9GZThPOFNqcXU5dlFCN2tFTG91ZlBSXzgwVEwzR2p1SjQ4dDdyZk01anoxaDdaS1kxWFI0WnNsYWVvdDMxY0k5dVkxb1l2YjV5bmlLTmFvWWpwMTlYSDJLZFgyU3E2WlhiMXFWdnBIQzJDNjhsUWp4WUVmMHUyQnRtY0YtY3E3T1g1cFpRWFJWZWhTSUdUR09SbkRDWC1pR1RoeEM4?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 31,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 11,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 57,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 79,
+    "sentiment_distribution": {
+      "positive": 10,
+      "neutral": 67,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 17
+      },
+      {
+        "id": "hyundai",
+        "count": 7
+      },
+      {
+        "id": "continental",
+        "count": 5
+      },
+      {
+        "id": "byd",
+        "count": 4
+      },
+      {
+        "id": "tesla",
+        "count": 4
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 57
+      },
+      {
+        "id": "earnings",
+        "count": 31
+      },
+      {
+        "id": "ev_penetration",
+        "count": 11
+      },
+      {
+        "id": "auto_sales",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 664,
+    "dup_title": 317,
+    "too_old": 133,
+    "gate1_blocked": 34,
+    "gate2_blocked": 54,
+    "passed": 126,
+    "pass_rate": "36.3%",
+    "gate2_block_rate": "15.6%",
+    "gate2_samples": [
+      "Nippon Steel Corp (NPS.HM) Income Statement - Yahoo Finance - Yahoo! Finance Canada",
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.HM) valuation measures and financial statistics - Yahoo Finance UK",
+      "Nippon Steel Corp (NPS.HM) cash flow - Yahoo Finance Australia",
+      "Nippon Steel Corp (NPS.HM) balance sheet - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 79 則事件，焦點為Ford、Hyundai Motor、大陸集團相關動態：「Continental Concept Tire Helps Volkswagen Set EV Efficien...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Continental Concept Tire Helps Volkswagen Set EV Efficiency Record - Tire Rev...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "NOWZ Member Jin-hyuk to Throw Opening Shot at Ulsan Hyundai Mobis Home Game -...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
