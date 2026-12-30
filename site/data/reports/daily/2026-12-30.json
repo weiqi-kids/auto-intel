@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:54:14.017269Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai-2026-12-30-004",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Announces Proxy Solicitation for Jan. 14 Extraordinary Meeting - TipRanks",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVWJoYjBTQ2dDZUJzclFkWk9HMjFhcy05LVZxSXhHUnZyTWZIcG5rWkFTVEhVaER4aWpPaVZyaUt1YlEzbnBsT2dhVGZHNjFYa1dYSHBqdm5OM0F0dkQ4QS1GZ0I4cTQ4eWV0SnBXZE5CSjluNTVFdGxwd1N5NV9uVzBzLXpHLXNPaFFkUkJQVWE4UnBKamkxel8tbkl6eFZQTlJVUHZtS2xtUkdQeGJORmpTR2cwc2dpSHNLRlJZQm04ck5FUVZaeWR5WmJUcktqRW9aeVMxMGI5TXZzb19jY056eDMyMjgzbkpFT0g4MllRQlVBUXI2c3F5NUlmdw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "gm-2026-12-30-020",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO - TradingView",
+      "companies": [
+        "gm",
+        "hyundai",
+        "ford",
+        "toyota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd20yRVM1aFpUb1JhdEZzdnE2V2wxakdPblY4cl9EVEsxNzdXU3hCamY3OEtKSFd5VnV6LVFzY3JwMk5jd294VHFUUS0xdVc2YVI2ZlJqTUlScEl2V0x2UW8zNGtaUXV6dmxyVUQtQ3pkb3dqMnE5SW5lc0RMb05CN2MtamhZRmtkSnZpb3lWWDFvdlRSTVIzMThIRUlUNWxoZGJGZW9BSnBDbFA2aTMzZG96a043RFRMTTBlSURaLVVqQnV3M3Vjd0tlWlZ5dUhpbFdZeFppcXhHMTlVOGtwc0NRVGZvbVlHZTROZ2VRNmc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai-2026-12-30-035",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Stellantis sells battery stake to Samsung SDI, Hyundai-Kia expand engine warranties, AI reshapes dealer websites - CBT News",
+      "companies": [
+        "hyundai",
+        "stellantis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yXzdYZ2paa2lPeENwSlZjNHU0ZjFoZ1JIMnhvdE9JSGxoZEpVM3JILXd6cXFkS2xVQ1VJUThhcDlkb1hiSkRtMGpRaGhWX1ZiMHA4RzRsc0FRVGZhc0x4enZSVGFtYXNVZHZZRFF3RjEzdW8?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai-2026-12-30-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Citibank Korea Helps Hyundai Mobis Unlock Funds Tied Up in China - 매일경제",
+      "companies": [
+        "hyundai",
+        "hyundai_mobis"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96X1lyNFJ3YUNmWnVTcTFHenlVelI5UFVYendRSFNMSndpbmNydmp1WGVNZWdkRmZHWlJQaUVTbzFHbk5RR3NPUjREcTJOMGtRVWc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "continental-2026-12-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "2026 in review: Australia dominate with double continental gold - FIVB",
+      "companies": [
+        "continental"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeW0xOXFBaGNaV1JQX3FkcUhLQ05sWVk2SHFfeWY3RnhIOUJzdEcwV2s3bW9HZVpCMGVzejVKM096MDJfRWs4Q2RLR2gxSUhQWGtySndSeG1lamtQeFNvYllBaUw4S0MxZ2JlcHZGQldVRmhFWjRVZVNaU28zQUZXeGR4MXdCNnhodjlLeA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 26,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 54,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 72,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 66,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 17
+      },
+      {
+        "id": "stellantis",
+        "count": 13
+      },
+      {
+        "id": "ford",
+        "count": 8
+      },
+      {
+        "id": "toyota",
+        "count": 4
+      },
+      {
+        "id": "byd",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 54
+      },
+      {
+        "id": "earnings",
+        "count": 26
+      },
+      {
+        "id": "ev_penetration",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 701,
+    "dup_title": 362,
+    "too_old": 153,
+    "gate1_blocked": 26,
+    "gate2_blocked": 56,
+    "passed": 104,
+    "pass_rate": "30.7%",
+    "gate2_block_rate": "16.5%",
+    "gate2_samples": [
+      "Japan plans to triple green steel subsidies for public construction projects in FY2027 - SteelOrbis",
+      "Nippon Steel Corp (NPS.HM) Income Statement - Yahoo Finance - Yahoo! Finance Canada",
+      "Posco bets on lithium, energy for its next chapter - The Korea Herald",
+      "POSCO Develops Top-Grade Electrical Steel, Accelerates Push Into AI and Power Infrastructure Markets",
+      "POSCO Group reorganizes around steel, strategic resources and energy - Chosunbiz"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 72 則事件，焦點為Hyundai Motor、斯泰蘭蒂斯、Ford相關動態：「Hyundai Mobis Announces Proxy Solicitation for Jan. 14 Ex...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Mobis Announces Proxy Solicitation for Jan. 14 Extraordinary Meeting ...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spo...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 701,
+  "dup_title": 362,
+  "no_date": 0,
+  "too_old": 153,
+  "gate1_fail": 26,
+  "gate2_fail": 56,
+  "passed": 104,
+  "gate2_samples": [
+    "Japan plans to triple green steel subsidies for public construction projects in FY2027 - SteelOrbis",
+    "Nippon Steel Corp (NPS.HM) Income Statement - Yahoo Finance - Yahoo! Finance Canada",
+    "Posco bets on lithium, energy for its next chapter - The Korea Herald",
+    "POSCO Develops Top-Grade Electrical Steel, Accelerates Push Into AI and Power Infrastructure Markets",
+    "POSCO Group reorganizes around steel, strategic resources and energy - Chosunbiz"
+  ]
+}
