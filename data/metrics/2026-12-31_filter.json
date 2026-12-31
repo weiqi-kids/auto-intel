@@ -1,0 +1,16 @@
+{
+  "total_raw": 702,
+  "dup_title": 359,
+  "no_date": 0,
+  "too_old": 150,
+  "gate1_fail": 25,
+  "gate2_fail": 54,
+  "passed": 114,
+  "gate2_samples": [
+    "POSCO completes 2.5 Mtpa EAF at Gwangyang - Shanghai Metals Market",
+    "POSCO Develops Top-Grade Electrical Steel, Accelerates Push Into AI and Power Infrastructure Markets",
+    "ArcelorMittal Kryvyi Rih has entered a cold shutdown - LIGA.net",
+    "Matchbox Twenty Nashville tickets on sale at Bridgestone Arena - TicketNews",
+    "Ali Siddiq Nashville tickets on sale at Bridgestone Arena - TicketNews"
+  ]
+}

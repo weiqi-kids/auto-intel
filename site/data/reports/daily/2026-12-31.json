@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:07:08.731886Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "byd-2026-12-31-012",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "'You need to join the race': BYD executive Stella Li responds to Ford CEO Jim Farley’s China warning - Fortune",
+      "companies": [
+        "byd",
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmp1blpETmxUczMzV0x5QkU4dHlnUzk4M05QMmVPOUpmbWs2Q1cwOGhRblctamMwZl9YQU41YzlXVjVVckV6VWxfYUZxcmt2MjIzVDU2bS1nczBrNGtCOFN6MTRMZUhVVHg2WHlJazVDcXBrZ3UxQW1BMkJlNWxXUVJLREZsYlE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tesla-2026-12-31-017",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Tesla, GM, Ford Shielded From Chinese Car Rivals as Trump Signs 15-Year Ban - Benzinga",
+      "companies": [
+        "tesla",
+        "gm",
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOGh4M1RvZW9OY01UUHdnVm5xRjYyY1pyRzg0NGFMa2xpQTJEVFMzT2tpTURDbTlpWkZMdVhFbkpGOUg4TEhzM2p3ZFhIWFFlaEg3cGZuOENQdUdKN0JQMmwxNzNPWG03TXdkZC1aeHIzXzYxMXUzR1dDQ214dU9jVldOMU5NNVlfc29qLVlFdnVnQjVSTTBxN2VnTUhPWFNYbmFLQ1NzTQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "gm-2026-12-31-035",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Ford Expedition Outsold By Chevy, GMC During Q3 2026",
+      "companies": [
+        "gm",
+        "ford"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://fordauthority.com/2026/12/ford-expedition-sales-numbers-figures-results-third-quarter-2026-q3/"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai_mobis-2026-12-31-011",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis M-Moving Display: CES 2027 Best of Innovation, In-Vehicle Entertainment - stupidDOPE",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcy1JNGtZcW4taEFLLS1fYk5iWVdMUm1LUjZna1VWNnFEd2RGTW1tendNcTBBM3JlanpDWTdQYi1meUxBZUtvX2VvRXRCUXhKaHhRTFJ4Q044U0g5YlVROWpyVGtRRThnNkV1MnV0b0EyS3pYdEQtUDRFMDdWejV0bVlUU19TSVlkTXhHdEMwQTJIYkwy?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-31-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "China's factory slump persists in December as demand sags - Reuters",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 24,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.01,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 41,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ford",
+      "to": "gm",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 64,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 58,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "ford",
+        "count": 14
+      },
+      {
+        "id": "stellantis",
+        "count": 7
+      },
+      {
+        "id": "continental",
+        "count": 6
+      },
+      {
+        "id": "hyundai",
+        "count": 5
+      },
+      {
+        "id": "tesla",
+        "count": 5
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 41
+      },
+      {
+        "id": "earnings",
+        "count": 24
+      },
+      {
+        "id": "auto_sales",
+        "count": 4
+      },
+      {
+        "id": "ev_penetration",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 702,
+    "dup_title": 359,
+    "too_old": 150,
+    "gate1_blocked": 25,
+    "gate2_blocked": 54,
+    "passed": 114,
+    "pass_rate": "33.2%",
+    "gate2_block_rate": "15.7%",
+    "gate2_samples": [
+      "POSCO completes 2.5 Mtpa EAF at Gwangyang - Shanghai Metals Market",
+      "POSCO Develops Top-Grade Electrical Steel, Accelerates Push Into AI and Power Infrastructure Markets",
+      "ArcelorMittal Kryvyi Rih has entered a cold shutdown - LIGA.net",
+      "Matchbox Twenty Nashville tickets on sale at Bridgestone Arena - TicketNews",
+      "Ali Siddiq Nashville tickets on sale at Bridgestone Arena - TicketNews"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 64 則事件，焦點為Ford、斯泰蘭蒂斯、大陸集團相關動態：「'You need to join the race': BYD executive Stella Li resp...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "'You need to join the race': BYD executive Stella Li responds to Ford CEO Jim...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Tesla, GM, Ford Shielded From Chinese Car Rivals as Trump Signs 15-Year Ban -...（財報、汽車產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
