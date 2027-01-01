@@ -1,0 +1,320 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:29:20.929845Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hyundai_mobis-2027-01-01-007",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Hyundai Mobis Rout SK 98-73 Behind Prim and Bazley's 51 Points - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUZocFVuV2o5MW5wZ1dlV1BuNFl2dk16UDJnQjBDY3FhMkJyZWNqSFFxclNYRE55RnF5T2xDYlZjZXRHMlA2ck1yaTFSZlBYV0dTc0FEa3BkNUxwSm9XU2RUakg3cnl1b3RJU2Q1NVMxRnZHOXk1MmpoNW9TV2ZTWndIdmMtdw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hyundai_mobis-2027-01-01-009",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Prim and Bazley combine for 51 points as Hyundai Mobis routs SK - Chosunbiz",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45b001M2ZSS1VXR1lLMFpvMWg3WkVxWHlkUVZCdGhzQ2JIQ3NZcTZ6TlRIcmhqQTMxTTh4c0ZQSWJxR2tobVhIUW5ZeXVyZ21mNnd6R3JGSVZmX0ZBZVNJM1ByNElCSjVFWWE4RURUZm5tOWFzUllJZ19zc0x1dTjSAZMBQVVfeXFMT05rUmxEWnRWWjY4aE1FYl83Y1V1OUNmaUEzYUp6dWV2dE1TWDllaVBGb2FwWEVNdzU2OWgxUzgxeE9WZl9fVDVWemhiWDR1TWVrZlB5cWgyelk0UFlrVWxqa3VVNTFkRHcwSHdqMEFjWDJPSG4tQlBVeUprYlhETFY3V0RKWUloLWo2bHlNTXMyYTdB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hyundai_mobis-2027-01-01-010",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "[Photo] Hyundai Mobis wins first game of the new year - Chosunbiz",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzBLM3YwUDRTMkVOWWZZQ09CM3YtQ2Nxa1pXU3VnMTRqYjZoTXNtdFdqeWQ4ZTdaWEI5cFVBcWdQTnNqaDU1YUlJb2tDaUlBN1ZUMlNkWm1vWjhzb2p2WDJFM3JnT1JLRVhXTndNRmhJOUp0UWE3TGd1c0RWT0ppUjVWUdIBlwFBVV95cUxNcjhtUmZuNzVOUlp3ZHF6M3h3aVhQUFlXSFozcHZ4S0toUUIwVE9Pc3VJWGlzZkNnTlgwMVlFNWRuR3JHMllERDFNUnpxZzgwak5HNTMwcFRDc2pJRWppRWtoQkxGSElDdkV5ejQtRlFhWkdYbGlyUmRzeWlPdHI0UWZkejNfREZHc19CdTVEYnhhanJBYjgw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hyundai_mobis-2027-01-01-012",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "[Photo] Hyundai Mobis players celebrate victory in first game of the New Year - Chosunbiz",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWZfcXl3VXNLbmtkaDZ3Z2NydVJmUUlmalM1elhQNEU0LXY2ZkpjbGkxQ3hKWGdJbjhyVmxOaVAzeUVHRWVPZGJYUngzcVRzcS1HS3gwUklEQUZMd0pSdlBXY1g5ajAwT2RNcm9TeVlQeGNzR2k3aDAzSTRsQ1RmRFpCZFlWakktV0FTdE1RaEd3eVBzU3VB0gGXAUFVX3lxTE45Zl9xeXdVc0tua2RoNndnY3J1UmZRSWZqUzV6WFA0RTQtdjZmSmNsaTFDeEpYZ0luOHJWbE5pUDN5RUdFZU9kYlhSeDNxVHNxLUdLeDBSSURBRkx3SlJ2UFdjWDlqMDBPZE1yb1N5WVB4Y3NHaTdoMDNJNGxDVGZEWkJkWVZqSS1XQVN0TVFoR3d5UHNTdUE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hyundai_mobis-2027-01-01-008",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Gauge Prim Returns to Lead Ulsan Hyundai Mobis Past Seoul SK 98-73 - 조선일보",
+      "companies": [
+        "hyundai_mobis",
+        "hyundai"
+      ],
+      "related": {
+        "customers": [
+          "hyundai"
+        ],
+        "suppliers": [
+          "hyundai_mobis"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEFOT1A4OFFOcElzUWtTR1FrSUY3cEZwMHBBcFo1V0Rwc1JHTGtJV181Nkk1ZFBZMTVWRXJvOVlLSlBRUW9Ocjh1M2cyYk95VnVUX01uZkpHancyN3lKbDAybWFRVWRhSjdPVGcxMXc2cUFpSHgtUXQxQTBqVlFhZ2ZKU0RXUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 23,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 31,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.16,
+      "sentiment_7d_avg": null
+    },
+    "ev_penetration": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "auto_sales": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.36,
+      "sentiment_7d_avg": null
+    },
+    "inventory_days": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_tariff_trade": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "hyundai",
+      "to": "hyundai_mobis",
+      "relation": "supplier_customer",
+      "co_mention_count": 5,
+      "topics": [
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 46,
+    "sentiment_distribution": {
+      "positive": 8,
+      "neutral": 36,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "hyundai",
+        "count": 8
+      },
+      {
+        "id": "ford",
+        "count": 8
+      },
+      {
+        "id": "stellantis",
+        "count": 6
+      },
+      {
+        "id": "hyundai_mobis",
+        "count": 5
+      },
+      {
+        "id": "bridgestone",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 31
+      },
+      {
+        "id": "earnings",
+        "count": 23
+      },
+      {
+        "id": "auto_sales",
+        "count": 7
+      },
+      {
+        "id": "ev_penetration",
+        "count": 5
+      },
+      {
+        "id": "inventory_days",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 700,
+    "dup_title": 388,
+    "too_old": 159,
+    "gate1_blocked": 27,
+    "gate2_blocked": 55,
+    "passed": 71,
+    "pass_rate": "22.8%",
+    "gate2_block_rate": "17.6%",
+    "gate2_samples": [
+      "Rebar prices in Ukraine are 20% higher than in the EU due to ArcelorMittal Kryvyi Rih shutdown — GMK",
+      "Matchbox Twenty Nashville tickets on sale at Bridgestone Arena - TicketNews",
+      "Ali Siddiq Nashville tickets on sale at Bridgestone Arena - TicketNews",
+      "Saint-Gobain SA Lobbyists, 2022 - OpenSecrets",
+      "250 Years After Trenton: The Icy Crossing That Saved the Continental Army - Military.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 46 則事件，焦點為Hyundai Motor、Ford、斯泰蘭蒂斯相關動態：「Hyundai Mobis Rout SK 98-73 Behind Prim and Bazley's 51 P...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hyundai Mobis Rout SK 98-73 Behind Prim and Bazley's 51 Points - 조선일보（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Prim and Bazley combine for 51 points as Hyundai Mobis routs SK - Chosunbiz（財報）",
+        "level": "red"
+      },
+      {
+        "text": "電動車滲透率持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

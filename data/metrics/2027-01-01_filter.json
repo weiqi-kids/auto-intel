@@ -1,0 +1,16 @@
+{
+  "total_raw": 700,
+  "dup_title": 388,
+  "no_date": 0,
+  "too_old": 159,
+  "gate1_fail": 27,
+  "gate2_fail": 55,
+  "passed": 71,
+  "gate2_samples": [
+    "Rebar prices in Ukraine are 20% higher than in the EU due to ArcelorMittal Kryvyi Rih shutdown — GMK",
+    "Matchbox Twenty Nashville tickets on sale at Bridgestone Arena - TicketNews",
+    "Ali Siddiq Nashville tickets on sale at Bridgestone Arena - TicketNews",
+    "Saint-Gobain SA Lobbyists, 2022 - OpenSecrets",
+    "250 Years After Trenton: The Icy Crossing That Saved the Continental Army - Military.com"
+  ]
+}
