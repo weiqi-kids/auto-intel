@@ -1,5 +1,667 @@
 [
   {
+    "id": "unknown-2027-01-02-001",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Best Things to Do in Nashville This Weekend: Jan 8–10 - Ones To Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1uQUprM2pmVDhYVjk5MkhvWktaVXZfZkh3TUg3WTlJVXVoLTlONnBpSUVzYThNWnpINk1kSktPVEtpYjNZUkk2RHhweGQ3U01ScDFUVkt4a1JzaHpLdlNGWFdYcnliVTdoeHI4TmY4Yw",
+    "sources": [
+      {
+        "name": "bridgestone",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uQUprM2pmVDhYVjk5MkhvWktaVXZfZkh3TUg3WTlJVXVoLTlONnBpSUVzYThNWnpINk1kSktPVEtpYjNZUkk2RHhweGQ3U01ScDFUVkt4a1JzaHpLdlNGWFdYcnliVTdoeHI4TmY4Yw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "3m-2027-01-02-002",
+    "date": "2027-01-02",
+    "companies": [
+      "3m"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "3M Materials Science for AI Hardware at CES 2027 - Hardware Busters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBTbHQ4Xy1YTUk5cWt5a0pNZFU2c1dRa2RDQXc4aVZpZEF6b080N2J5MzE4RHBGcmZERGRNQjBuQ1p1bEJEQTV6d3VFUnV2YVJIY2VrNWF2M1hEOUxsMGF3M2dwRFNYQWpxUS14T2ZOU0",
+    "sources": [
+      {
+        "name": "3m",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTbHQ4Xy1YTUk5cWt5a0pNZFU2c1dRa2RDQXc4aVZpZEF6b080N2J5MzE4RHBGcmZERGRNQjBuQ1p1bEJEQTV6d3VFUnV2YVJIY2VrNWF2M1hEOUxsMGF3M2dwRFNYQWpxUS14T2ZOU0o4VV9sbGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "continental-2027-01-02-003",
+    "date": "2027-01-02",
+    "companies": [
+      "continental"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Celebrating 50 Years of Basketball History – Saturday, February 6 - Continental eNews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnVscGF5WlhaeTFaNlNKY090dTdvTHdWWU1DNTFKc1pqVUE5dVNJbmduU1B3LUlFOU4tMnd3bXdNZEg4czNsQ0s3dGZ3bTlBTkxQSWRTczU0MFU0V1JROWFPdVhEZ0Q3U1pfR1FVZ2",
+    "sources": [
+      {
+        "name": "continental",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnVscGF5WlhaeTFaNlNKY090dTdvTHdWWU1DNTFKc1pqVUE5dVNJbmduU1B3LUlFOU4tMnd3bXdNZEg4czNsQ0s3dGZ3bTlBTkxQSWRTczU0MFU0V1JROWFPdVhEZ0Q3U1pfR1FVZ2ZPT2w1TDl5aXRVQ2JqT0lFU19ZTVR2LVNlMG9TV1BNbnRXM19xT1Q4Z1FqQ2dld1dzS0puZg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-004",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "auto_tariff_trade",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWNqaHBBMzVUeFZJVVZBYnlaNFdacmZ5Q2JpMG5ROHZrZnhCeHh0TzRSQ1NMSlNKVXlDRXBSUnk1bHNXejIwWDZUSFlLbkp5ZmNpQlVkd0s2cDNYVTZEWk1LVWxoLW5scXFGXzFJQm",
+    "sources": [
+      {
+        "name": "ford",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWNqaHBBMzVUeFZJVVZBYnlaNFdacmZ5Q2JpMG5ROHZrZnhCeHh0TzRSQ1NMSlNKVXlDRXBSUnk1bHNXejIwWDZUSFlLbkp5ZmNpQlVkd0s2cDNYVTZEWk1LVWxoLW5scXFGXzFJQmlQeDc4ZzV2ZjZSZVhTV2M1NXEwbGVJUUlEWGVrNWNXOVVET1BOZk1GODdzanNSSzVrS3ZSaXNKMFo1SjZzRlJiMUFaWnJ2clU4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-005",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2023 Ford F-250 Diesel Owner Review After One Year: What a Power Stroke Really Costs to Own - Pickup Truck +SUV Talk",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmtyLTdKQmI2U1VOcDBBdmFoZHFvdHItUU9nV2sySVc2cjlHRHBSdzM5MUM1clBWTGVueFA2ZkIxRTYxbmdqdjBKMi1KRlhPTkFaQV81ZG54Z0RHSlIzX1JoVmtWbV9xeTNwaFpFUn",
+    "sources": [
+      {
+        "name": "ford",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmtyLTdKQmI2U1VOcDBBdmFoZHFvdHItUU9nV2sySVc2cjlHRHBSdzM5MUM1clBWTGVueFA2ZkIxRTYxbmdqdjBKMi1KRlhPTkFaQV81ZG54Z0RHSlIzX1JoVmtWbV9xeTNwaFpFUnVXWm1xTDY3SUpPWU9jRi1zSnpfUWpXY0tPa2JzenpLRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-006",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Ford Motor (F) Undervalued As Tariff News Clouds Its Mixed Valuation Picture? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWgxUkFycDZjalNhNDJma1Foc3JFdkNubVVfS0tTNlpvb3V1Q05QS0lhM0hVT1U1cVFhQU14V05FX3hIUDhIZnFTWEphV3dud0NzdDVCWGY0R3JQenNpUkROUFZnbmxlbVBnSUFsUH",
+    "sources": [
+      {
+        "name": "ford",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWgxUkFycDZjalNhNDJma1Foc3JFdkNubVVfS0tTNlpvb3V1Q05QS0lhM0hVT1U1cVFhQU14V05FX3hIUDhIZnFTWEphV3dud0NzdDVCWGY0R3JQenNpUkROUFZnbmxlbVBnSUFsUHB2eC10a2wtUnl6NzgyTFY1QklzMDVUcFk5eC1qWXlUYU9Yd2ZOaTY5U2xMQnFkQnZUdXBDbk9ZSmRwVllHdVlwclRqMHFJdFFfcEFjckZGam9wNDAt?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2027-01-02-007",
+    "date": "2027-01-02",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai and Kia give Utah drivers engine warranties in settlement - The Herald Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaTladlMzSVVMWHFERFRVWGtIajFfc3Y2dDhrbTVGbGhabFplWjJLNW1YdzhMblhLWUpyajZhSlloTFFXdnNndmlWYVFxQWMtS1JrclZ3dEVBV29fOFVBbWRlLUNYUnc5Y3RwM2xaLW",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaTladlMzSVVMWHFERFRVWGtIajFfc3Y2dDhrbTVGbGhabFplWjJLNW1YdzhMblhLWUpyajZhSlloTFFXdnNndmlWYVFxQWMtS1JrclZ3dEVBV29fOFVBbWRlLUNYUnc5Y3RwM2xaLW1UX0Zxc1h0Wko2cF9lX3VvTnFfWm54WFQ1aFJDQ2c0WDBkZ2NzRzl5am9sMHRSTWgwd2pvbkVHeEhQVldqb3JjYkNIVjRCVjQ1U2dmbzJTdUlpSG5sMGVLMWVqanhtQWw2Nk1KLUY2Mm9XV3NFNVhJRzBR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-008",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese Automakers Have Already Reshaped Philippine Auto Market - CleanTechnica",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDd0NDhMN19yaHVKVHA0NGU1T1Y0S09tVUlFX2w4b05sRDNJU2hpeHdUMzRWRVFxNXhvaFVoODBJUGo3SWdhUkRYTFlkU0FzN0hsMWhmYWdsTWs5dGpHOFU2TGx0UXo5RjBudkdTRT",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDd0NDhMN19yaHVKVHA0NGU1T1Y0S09tVUlFX2w4b05sRDNJU2hpeHdUMzRWRVFxNXhvaFVoODBJUGo3SWdhUkRYTFlkU0FzN0hsMWhmYWdsTWs5dGpHOFU2TGx0UXo5RjBudkdTRTFpM3A0VXZkVW0zekstRU9naG1TR0JxaXBoZEx2dGJjMGo0emJ2a2lJemk5UHJHQTBUSVZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-02-009",
+    "date": "2027-01-02",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "BYD Becomes Brazil's Fourth-Largest Automaker as Market Share Nearly Doubles - Asia Business Outlook",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGF1THRKdFhQRmFTX1Vwd3pKR0ZkcnJoWHNxcjdWbTZNeHNwcnFUclRSQTdrTk5PTWs1MWRubWNfelFMSFk3eE1jT1RNNXloY1RIdmJUdXR6WktjeWU0RHBWRlRZZVJHX2FaTnozV0",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGF1THRKdFhQRmFTX1Vwd3pKR0ZkcnJoWHNxcjdWbTZNeHNwcnFUclRSQTdrTk5PTWs1MWRubWNfelFMSFk3eE1jT1RNNXloY1RIdmJUdXR6WktjeWU0RHBWRlRZZVJHX2FaTnozV0pNSUhvM2pVSmlMTEhpOFZTSERmdm5wdE5mdWg4YkFKMkxzd1hxelhDelNLdVdnZVVndEI3TGE2ZFZycWJCNkRmbXF5SDd4R3NzV1ZfaGRfS0tXV1R5V0RVbXVNVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "stellantis-2027-01-02-010",
+    "date": "2027-01-02",
+    "companies": [
+      "stellantis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Stellantis to sell stake in Indiana battery factory to Samsung SDI - The Journal Gazette",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxONURGZjJFcDcyMU1MTzFSOE1DWWcwYmFOZVU3anRYUktiV3c0dFRjLThRdzBRLUdKQ2d4RU1xVmJhZTk0aF95UGE3dVNPQkxRS1NmTjVNcklDNExwejZHX2s4QWUweWZxNEt0UUwzQU",
+    "sources": [
+      {
+        "name": "stellantis",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONURGZjJFcDcyMU1MTzFSOE1DWWcwYmFOZVU3anRYUktiV3c0dFRjLThRdzBRLUdKQ2d4RU1xVmJhZTk0aF95UGE3dVNPQkxRS1NmTjVNcklDNExwejZHX2s4QWUweWZxNEt0UUwzQUR3QzVZOHJ6Y2h2eGxWTXlDUDRqY2RNa3NDV3UweFhRbFZGN3RDbi1qZGlDb3dCQmxtZHZpNTRxOUhBendVaU8wQ2VGMDVoSGFVTTFja2k3cUs5TXJPNTZoOTdRRWtUdWxtaWt6UHFpZWRmNTFYcEYzekEwZ2EzRDZqQS1BZQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-011",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NASCAR Ford Powerhouse Looks To Build On 2026 Success",
+    "summary": "Although they know the new Mustang is going to throw a wrench in things.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2027/01/nascar-ford-powerhouse-looks-to-build-on-2026-success/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-012",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Future Ford Vehicle May Make Themselves Easier To Clean",
+    "summary": "By moving seats around automatically.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2027/01/future-ford-vehicle-may-make-themselves-easier-to-clean/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-013",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NASCAR Ford Drivers Take Mustang On 500-Lap Roundabout Run",
+    "summary": "Not beating the allegations here.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2027/01/nascar-ford-drivers-take-mustang-on-500-lap-roundabout-run/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-014",
+    "date": "2027-01-02",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Americans Cannot Buy This 2027 Ford Taurus Hybrid Sedan: Video",
+    "summary": "Would you buy one if you could?",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2027/01/americans-cannot-buy-this-2027-ford-taurus-hybrid-sedan-video/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-02-015",
+    "date": "2027-01-02",
+    "companies": [
+      "ford",
+      "tesla"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Tesla Model Y Overshadows Ford Mustang Mach-E, Everything Else In Q3 2026",
+    "summary": "The dominant EV only grew its market share.",
+    "sources": [
+      {
+        "name": "ford_authority",
+        "url": "https://fordauthority.com/2027/01/tesla-model-y-overshadows-ford-mustang-mach-e-everything-else-in-q3-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-016",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rivian Cut Half The R2’s Seat Ventilation. This YouTuber Found A Way To Bring It Back",
+    "summary": "Only the base of the R2’s front seats is ventilated, but the automaker left everything ready for a retrofit.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/820558/rivian-r2-seat-fan-retrofit/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-017",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Norway Registered Over 40,000 New Cars Last Month. Only 331 Weren't EVs",
+    "summary": "The world's most mature EV market just had its best year ever, even as the government continues to scale back incentives.",
+    "sources": [
+      {
+        "name": "insideevs",
+        "url": "https://insideevs.com/news/820615/norway-december-ev-sales-record/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-018",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Studebaker Once Supercharged the Avanti, But Wouldn’t Warranty the Engine",
+    "summary": "<p>If you've never seen an Avanti R3, don't be surprised. Only nine were built, but they were faster than the Ferraris of the day.</p>\n<p>The post <a href=\"https://www.thedrive.com/news/studebaker-onc",
+    "sources": [
+      {
+        "name": "thedrive",
+        "url": "https://www.thedrive.com/news/studebaker-once-supercharged-the-avanti-but-wouldnt-warranty-the-engine",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-019",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "auto_sales",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Germany news: Electric car sales set to surge despite overall drop in car production - DW.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOam1jcFM1RGF2Z1h1UEZYWHN5WkxoMkdValdjVE9SQm1HZDlOZHl0bXFObmZOYkdqTnhnY0ZneUVKMDhhYS1JbU9WSzZwNlprWXpNLS1rcUlabm0weUNzNWhwTFRsLURkZDFtaHgyT2",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOam1jcFM1RGF2Z1h1UEZYWHN5WkxoMkdValdjVE9SQm1HZDlOZHl0bXFObmZOYkdqTnhnY0ZneUVKMDhhYS1JbU9WSzZwNlprWXpNLS1rcUlabm0weUNzNWhwTFRsLURkZDFtaHgyT29DUkhaWjFiNXpoZHRhaGZjSFNlY28tYlB2WFk2UlN2QUlJZ0g3U2NYNG1NWTVHQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-020",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "auto_sales",
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "German car industry expects electric vehicle sales to surge in 2027 - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQbE1YR05wQVRXZW56bTRqQVFJN2hTTlA0cklpVy1oTTBJVFVFd2FqeUVjVWtadnBnTEgzTWpWeXJDa09aSUtHTVd3eUt6OFdOYUdKU0QxUlY1UVpMUG5vMnMzYjUxb0czejl0cV9sVE",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbE1YR05wQVRXZW56bTRqQVFJN2hTTlA0cklpVy1oTTBJVFVFd2FqeUVjVWtadnBnTEgzTWpWeXJDa09aSUtHTVd3eUt6OFdOYUdKU0QxUlY1UVpMUG5vMnMzYjUxb0czejl0cV9sVEp2Ynljd05tNUQ5aWNhOE1CRWZhSU5mUDBXMWdpaFlWVEVLaUhGZURtOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-021",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "auto_tariff_trade",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly roundup: Trump signs Chinese vehicle ban, Auto tariffs top $40.4 billion, FTC issues refund checks - CBT News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmkxMzZKWVFRZE1jTjU1YmtPR3Z5dWMyRXEtSVJrNHRWRjZwWEYzU05VUW1uQWh5dmliRUdTSEpybGNEbW5aNzhNSjl0VC1xTEkxaVVTajhoWTlzdjVIMXpSYzFQUV9hTDA2dUFTUX",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmkxMzZKWVFRZE1jTjU1YmtPR3Z5dWMyRXEtSVJrNHRWRjZwWEYzU05VUW1uQWh5dmliRUdTSEpybGNEbW5aNzhNSjl0VC1xTEkxaVVTajhoWTlzdjVIMXpSYzFQUV9hTDA2dUFTUXRrWWgtUWZqUjI5T1JwM0pFdXZfbjRqQkRKMldvWjVqR0VPTjhQWW1UNWU3Mm41d2FzWDA4cnM2b20tZ3lEaEhjYmppMkpON2M0TjRINnVaRXNieFVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2027-01-02-022",
+    "date": "2027-01-02",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "auto_sales",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tesla Breaks Annual Record With Strong End-of-Year Car Sales - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVlwQzZUSGd4M0thNUthb05OU19zZ0lNNHBjcm5TQUVLeDFjYlRnUjl2a0lESHVmT25wYzVlU2ZVUkQyeUFvVEJOdmEyWGszWFJSaW9HWW1hRkN4MFlDQ25qN21IdzVJc0l1b0xuYk",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVlwQzZUSGd4M0thNUthb05OU19zZ0lNNHBjcm5TQUVLeDFjYlRnUjl2a0lESHVmT25wYzVlU2ZVUkQyeUFvVEJOdmEyWGszWFJSaW9HWW1hRkN4MFlDQ25qN21IdzVJc0l1b0xuYklUSXgzeUxkNVRmOWt4dlJ3aWs5S2RueVFXbURPejRhN2FlNUNSRlM1OG5xUzRPQ2hEMmdUV3NMQnZrNFhST0FhMi02OUVyZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-023",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "India’s PV sales race past 5 million in 2026; Maruti’s supply woes help Mahindra, Tata narrow gap in Dec.. - ET Auto",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxNUXdnUkJFWjA1SDJIeDF3OW1aN3BjOHJ5b2pxek9qNEdDbDdPdHBDX0dmY0ktXzdXeG1jaWQwN0ZCSndscXVyOGtwWHVTZ3A4a2thM1F4bmhqeVNQekpSWVdGTE1NT2ZxZDR3WFZHUT",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUXdnUkJFWjA1SDJIeDF3OW1aN3BjOHJ5b2pxek9qNEdDbDdPdHBDX0dmY0ktXzdXeG1jaWQwN0ZCSndscXVyOGtwWHVTZ3A4a2thM1F4bmhqeVNQekpSWVdGTE1NT2ZxZDR3WFZHUTRpdHhwMkxwd0ZUemNfVWltX0FndXUxSW5uaGNrRWRfTEZDOW9vazJrcTVWcmlwNjcxVlZKR2dIY1VVYzJEenNjZTFRdi1FSk1RV2RLUUF1dGtqUHhpLXRyeWRsa2dTelRPT3hPMkJlVjZsTmtWNE1NTGlRaEhLN1FZbktHMFRIVE0zVllHTTdfaFhzR1dPXzBqcGROcVRoT1pzVDhG0gGSAkFVX3lxTE5vRTU1X0N0VHdMN1dPQkR1YkJXUnlMRy1kMjZvVkh1cmM5SGI5Z2c5V1d6YVhpYkFjeDBDUWFnX0Q3Q0ZOVnNQNkUwZVdSNW9LSV9CSzdsODNmbWhERTZwX0RzazRSYjVHRlVBMFZJdE52TXRNZ1A5UWlrLVpMcExRdjNKcEFMYm9Wbm5yWmU0V2RYVTIwaDdQVmthMlJmR3NNOXRmRW5NeXNnTlVFWFNLQ1VTcjNzdF85SHpQUThmWXp4clBkeXBabEstYUFXSldMU0tNdnFCMkIzbjZyM0VIZzJFLVdHYWxra3NEcHNvSmg3SldZTjlqX08tN1Ruc2xwMHZuWk1hb0VWUXNPSGhxNHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-024",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The cheap, popular cars Congress won’t let you buy - Vox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVZJTU8yUnd6eW1zQXQ5SXhKXzNpS1RPR1pDVXFER2p1azdyVlFaTUhpajd1TWVodG1xMlNRcmJJQ05icEYtYTRBN1Nfclpla0YtTGpxVU9qVTZ0RmRpNjZVLVZha0g5cnVyaHhrM0",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVZJTU8yUnd6eW1zQXQ5SXhKXzNpS1RPR1pDVXFER2p1azdyVlFaTUhpajd1TWVodG1xMlNRcmJJQ05icEYtYTRBN1Nfclpla0YtTGpxVU9qVTZ0RmRpNjZVLVZha0g5cnVyaHhrM040OXcxOTlzOUo3V1FPeXRnV1J3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-025",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China EV Subsidy 2027: Up to RMB 20,000 per Car - shattered.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxON3I2cUpXQ01yVEhWZmpEVWZiQ3p2QjAyRVRSVVZyU2pFb3lDZ2tUc2JSYjdYRUF6dVhoZXJyenM4WUtUVFFkMF93MGowMDByTWQ1ZEl4VHBETEkxaUxvbGlIRjhnQXU2bF9Wc3hzWT",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3I2cUpXQ01yVEhWZmpEVWZiQ3p2QjAyRVRSVVZyU2pFb3lDZ2tUc2JSYjdYRUF6dVhoZXJyenM4WUtUVFFkMF93MGowMDByTWQ1ZEl4VHBETEkxaUxvbGlIRjhnQXU2bF9Wc3hzWTlMOWkyaWRCc05wTGhGTTZ2RXVsZ3RzWDYwM0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-02-026",
+    "date": "2027-01-02",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "BYD's global sales growth hits six-year low as competition squeezes EV giant - ET Auto",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWDdEQVdqUU5uME50d0pVUDVjR1dHLTdBNVhfWW5xQnlRUnBUMHhhZlZMSjREcmhtc0I1UzFQRGw3eWdkTDFJOU91cm9qeVJhdzBYbm5SMTFyVEhBc0MtU2lUcmpiQjh6Y2t0cWg3UX",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWDdEQVdqUU5uME50d0pVUDVjR1dHLTdBNVhfWW5xQnlRUnBUMHhhZlZMSjREcmhtc0I1UzFQRGw3eWdkTDFJOU91cm9qeVJhdzBYbm5SMTFyVEhBc0MtU2lUcmpiQjh6Y2t0cWg3UXlhTXl5cExvV3hNc2pVMHc0ZVVaLUlFcDR3S0pVTzViVFNhQW9mZEpGUXE3YWdRZHA1QUNlV1ZaRWJuN05oN2F5ZFVvZlIxdHVTVGp5OTZjTkpxOEVYNlEyWnBkWkFrY0FXQUF4aG5JX3FhdnFFbXJQZU50LU7SAeoBQVVfeXFMTXA3YWdrSndYLTRkQ3ZnREE5MmZNUGlOUlV3UVRlckxIMzBQQ2Yzb0I4eU9mRHdkaUwtd2kxc2NFVGpmRzZLRkIzOFA2U1pZZTg5dVREMXhWTjBrb1VHV0MyTnhkTFBZVUVnM1hNRm9IM2tmMm1JcDMtWXZxQ1RwdHhtc08zRGNFT0tQVHdFVUZyaUtlekRDYUh4T2hBcExleGhYUlVJdUZScV9CdV84bkJRYTVISDZqSU1aYmV2enI4UE1CNGJocmczVWRibGxfNm9JV0FUMFpFNHpVTVZxOFR5enZDeXpwNDNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-027",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "German EV market set for strong growth even as overall car production declines - Malay Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWJwNlV5VFZsMGU5V3ZlNlJuUFJWbzVlajRZVkZQajlQYktlYmFDSjFPZ3dScmRkYjRVWlc4cWI4Zmh2N0F1Ny1CRDU5VDNwdmFkWmwwU2dpZGtNNEFyUlMtNVhKakFieXRuVG8tWU",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWJwNlV5VFZsMGU5V3ZlNlJuUFJWbzVlajRZVkZQajlQYktlYmFDSjFPZ3dScmRkYjRVWlc4cWI4Zmh2N0F1Ny1CRDU5VDNwdmFkWmwwU2dpZGtNNEFyUlMtNVhKakFieXRuVG8tWUJTS3RaeFFGX3NhSUo4clJlTHpWM3FtbUN5M0I3V2wxU2ctMWtIOUdYNHRsekpFWm42Y0g0NDgxNW9pME8xSUlDNXMxVTJLV3dEeGtiamFOY0NFRTNhV2dXMVo3ZWtkQdIB0wFBVV95cUxPLTdvcHkxOHdqMVlWQTQwRXA5Wnhfc1FRaDlUNGVsdGV6dFRsLUZJZTFPMWF3TWN5cmRXTm5WMWk5NWt6U1Z1OGE5NVJVNDNMREV6MjM4eXpCVHFFWWN2WllEWUcyakhNV29TV2RCSHRkM0s3ZjU3S205ajQzZ3JLeVlRWkh0VjdDVjdhVU5ELTFKTWF5V095UHVDRFhOQ1QzUjcyVnhtMUthWmtmVnZ1X2M5MnE4LS01djh3WkRjZFlneDlWQjZVemg3TUJPR1JmN3Zz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-028",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Not Porsche, Not GMC, This Was The First Turbocharged SUV",
+    "summary": "Decades before the Typhoon and Cayenne Turbo, a company better known for tractors fitted a factory turbo to its 4x4 to help ranchers at altitude.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2357430/not-porsche-gmc-but-international-harvester-scout-first-turbocharged-suv/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-029",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "The Chinese Government Is Bringing Back Subsidies To Combat Slowing EV Sales",
+    "summary": "While the demand for electric vehicles slowed in China in 2026, new EV subsidies, as well as the removal of combustion-engine subsidies, may help boost sales.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2360110/china-ev-hybrid-subsidies/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-030",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Man Rips Rear Wing Off Lamborghini Huracán In Heated New Year's Eve Confrontation",
+    "summary": "A disagreement over the Lamborghini's loud exhaust quickly turned physical, leaving the expensive supercar with a damaged rear wing.",
+    "sources": [
+      {
+        "name": "motor1",
+        "url": "https://www.motor1.com/news/820609/man-rips-wing-off-lamborghini-video/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-031",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese Electric SUV Claims First 45-Degree Snow Slope Climb",
+    "summary": "Voyah's electric Taishan X8 tackles a claimed 45-degree snow slope, but the comparison with Audi's Quattro runs raises key questions.",
+    "sources": [
+      {
+        "name": "motor1",
+        "url": "https://www.motor1.com/news/820604/voyah-taishan-x8-snow-climb/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-032",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
+    "summary": "<p>BEVs are ramping up, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 13% year over year (YoY) globally in November, ending the month at around 2.25 million units. T",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-02-033",
+    "date": "2027-01-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese Automakers Have Already Reshaped Philippine Auto Market",
+    "summary": "<p>Rules in the Philippines encourage zero-tariff imports rather than local assembly, for now WHILE Chinese automakers have built nearly 1 million units of annual vehicle manufacturing capacity across",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2027/01/01/chinese-automakers-have-already-reshaped-philippine-auto-market/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toyota-2027-01-02-034",
+    "date": "2027-01-02",
+    "companies": [
+      "toyota"
+    ],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+    "summary": "<p>t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new \"Scion by Toyota\" innovation-centered brand.</p>\n<p",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2027-01-01-001",
     "date": "2027-01-01",
     "companies": [],
@@ -906,6 +1568,501 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bridgestone-2027-01-01-047",
+    "date": "2027-01-01",
+    "companies": [
+      "bridgestone"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Tommee Profitt’s The Birth of a King to Return to Bridgestone Arena in 2027 - Dickson County Source",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWXBWNmNHaWZBZXhucDhIX1N0SUNldUQzeVhsQTg2SzdwN2txQzIzbmpLTjFkUlNhUjZ2dnNPVzJIc2JuR2diMUdPRGZKS0ZpYks3dUNaR2V2MExSMUd3OFV6THQtQWp0MFVTLV9JMW",
+    "sources": [
+      {
+        "name": "bridgestone",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWXBWNmNHaWZBZXhucDhIX1N0SUNldUQzeVhsQTg2SzdwN2txQzIzbmpLTjFkUlNhUjZ2dnNPVzJIc2JuR2diMUdPRGZKS0ZpYks3dUNaR2V2MExSMUd3OFV6THQtQWp0MFVTLV9JMWluWll0Tm5YVGpqRnlNblJNa3UyV1h4RlNrNFl0TjlrRWVMUU9ERG5DU3RMel8zX3ZSeWp3ekVmMHVnckk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bridgestone-2027-01-01-048",
+    "date": "2027-01-01",
+    "companies": [
+      "bridgestone"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Bridgestone-Firestone Hires Public Affairs Chief - Provoke Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPS241QndSZEZhaWl4eHduSm8zZVRLVXJJaUoxM3I5UDAxMnZYREtHNnJMbTA3eWYzS1NTV0p3MHJoeUhpaVBKUFpJOW9ieHk0c0M3aDUwSERWNE8yRXVCQUd6ZlJpVmdSZzg2XzdhR3",
+    "sources": [
+      {
+        "name": "bridgestone",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS241QndSZEZhaWl4eHduSm8zZVRLVXJJaUoxM3I5UDAxMnZYREtHNnJMbTA3eWYzS1NTV0p3MHJoeUhpaVBKUFpJOW9ieHk0c0M3aDUwSERWNE8yRXVCQUd6ZlJpVmdSZzg2XzdhR3prTnE1LUxnWWlLVk5vYWViRUxObU0ycjhSa0pFaC12UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2027-01-01-049",
+    "date": "2027-01-01",
+    "companies": [
+      "hyundai",
+      "hyundai_mobis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "KBL's Hyundai Mobis Rout Seoul SK 98-73 Behind Prim's 27 Points - 스타뉴스",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBGbXdFSHVLQ2lzcndGbmRSbFZrblNTOXZEQ0hCVWJrSVNRMkM4R05rdjZHWXFjeEQwSG5ETkNqWFdMa194Tkx2SkRPaXlVQmhINFNoUTdpMnBQUzlLa1VUZEN4czZVc28yWXZGdnRqZW",
+    "sources": [
+      {
+        "name": "hyundai_mobis",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGbXdFSHVLQ2lzcndGbmRSbFZrblNTOXZEQ0hCVWJrSVNRMkM4R05rdjZHWXFjeEQwSG5ETkNqWFdMa194Tkx2SkRPaXlVQmhINFNoUTdpMnBQUzlLa1VUZEN4czZVc28yWXZGdnRqZWRoSVhvTk90OGl3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-01-050",
+    "date": "2027-01-01",
+    "companies": [
+      "ford"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bombshell new claim in deaths of student couple, 20, whose bodies found in car 15ft from dorm as families sue Ford - The Sun",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNNENJXzZnNFkzeXVUcU45ZEhxRVI0V1J0SFdtUE41eGozN3pNZ3ZBX2p0M3N5UzNCVTlIRmRoaklzOEtEenlWa2VlT2E5Sy1RWnU4X0REb0g4QmFjdnJsYUsxdndkbHBYMVBYUDBOTF",
+    "sources": [
+      {
+        "name": "ford",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNENJXzZnNFkzeXVUcU45ZEhxRVI0V1J0SFdtUE41eGozN3pNZ3ZBX2p0M3N5UzNCVTlIRmRoaklzOEtEenlWa2VlT2E5Sy1RWnU4X0REb0g4QmFjdnJsYUsxdndkbHBYMVBYUDBOTFB6d0tiNUdRZ0VLYU9YWEpETmxYaGdydFNSYk9GcVpCTlFwSmw3MnE1RmUzdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2027-01-01-051",
+    "date": "2027-01-01",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2028 Hyundai Santa Fe Vs Old Santa Fe: The Changes Side By Side In Real Photos - Korean Car Blog",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWRwUkI0aTVIS0dvQXJtNVNha19tX0JIbTgwR0FXWXVyUG9rbGEwZXNoTzJnRkJ3c2RJcnhwRU5GaWhKMlRMMFlNdnQ2dFY5MnNBU1A3ZjZkclU0R2lEdUIwY0o0eTJMQkNWelExUn",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWRwUkI0aTVIS0dvQXJtNVNha19tX0JIbTgwR0FXWXVyUG9rbGEwZXNoTzJnRkJ3c2RJcnhwRU5GaWhKMlRMMFlNdnQ2dFY5MnNBU1A3ZjZkclU0R2lEdUIwY0o0eTJMQkNWelExUnlNcUU0X3Exa1g4U2dwV3dCN0xDRFFUemlyTEtxTFk0TjA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-052",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-053",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share - 740 The FAN",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1EtZzhMT0ZZMHFpSmNZSFN2b0IwbjNfVlVpZnd5TkZfR2FSNWIzcFo1ejJtYkpYdzZtSVNIMDJ5MzVNWTkydVMtQ1NaVDdtVUJ4RGl3bWJiTE1ETXVKTXROMVE0QTlpRWY1SXU5Vl",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1EtZzhMT0ZZMHFpSmNZSFN2b0IwbjNfVlVpZnd5TkZfR2FSNWIzcFo1ejJtYkpYdzZtSVNIMDJ5MzVNWTkydVMtQ1NaVDdtVUJ4RGl3bWJiTE1ETXVKTXROMVE0QTlpRWY1SXU5VlZuRVJGZUg0Z3gxcm1XNk51dXBmTXNucE5kT1JWWmtlTlo2YzhETFdWeTVNdDNOQk5ZQzZYVllRbUlodUp0TUpyTHlB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-054",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD’s China-Built EVs Lift Automaker to Brazil’s No. 4 Spot in 2026 - The China-Global South Project",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSVVtS1JmQXJFYlR2SThzSHAtdDIzT08yWU1tZWlMS2xUZkNBMlZmcVJwZmpJWklpNXE0ZDc3ay1haDh5MHhqb09iSUhBM1lRQnVSS2laNTEyMmFLRUdpd09qdVVIZ3oxM09LQmhWRW",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVVtS1JmQXJFYlR2SThzSHAtdDIzT08yWU1tZWlMS2xUZkNBMlZmcVJwZmpJWklpNXE0ZDc3ay1haDh5MHhqb09iSUhBM1lRQnVSS2laNTEyMmFLRUdpd09qdVVIZ3oxM09LQmhWRWthMEJPRTdIZG15UmZHeW1fRlczdDE0dHNKbnZiUlRIN2Vjb2lJTFZYTFJLQ0xaZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-055",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share - The Lufkin Daily News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNRmtKTVg4ZG5ESFR1THlPZHhCc3hnTmJmRlF0NkhvdERmMzhUNlk0U2FDSUJMLVFDaVFVblAzMEpkYzR5UF9JWm1iNmpfQklJRklnMjF5Z291OE5aOHd4clBaMWx3SE1zZnJ1dmhIZm",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRmtKTVg4ZG5ESFR1THlPZHhCc3hnTmJmRlF0NkhvdERmMzhUNlk0U2FDSUJMLVFDaVFVblAzMEpkYzR5UF9JWm1iNmpfQklJRklnMjF5Z291OE5aOHd4clBaMWx3SE1zZnJ1dmhIZmdGZC16bzlrMDZ5SUZ2bl9qaWthaEhVQXg5c2xNZXVJZ2I5UXBub3hGWjJxR1E4cnM4OTdOTTIwTExYQWJFQ2RybXFWeHByVDBwNVBrbjhOUGg0RjRjU29fcl9LUGV6Q0NYcmxZWWhhVnZVaXYtNU94cGEyTE4zSkd0ODBObFlSUExZel90bW5OMDRUOGNOUzE2MTU0djVkNGdBZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-056",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD becomes Brazil's fourth-largest automaker in 2026, doubles market share to 8.4% - Firstpost",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXN4MmNVdWdrMmRKTjBhQ2tzR0QxOUdrZDdsMTRVbmNTcGYyVnlZdXJMRUhyLTBHLVBPUlJNMFdNUFp0QjhIeThCbmFiNDZIZHlTa1JTUWxDLTlvaXc1V2loYnJWMVliNkhLY0FpaD",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXN4MmNVdWdrMmRKTjBhQ2tzR0QxOUdrZDdsMTRVbmNTcGYyVnlZdXJMRUhyLTBHLVBPUlJNMFdNUFp0QjhIeThCbmFiNDZIZHlTa1JTUWxDLTlvaXc1V2loYnJWMVliNkhLY0FpaDVJRXEtSnJReEI4dHRSUGFPcWJDZ2xYWlNyZllueURTeHdKVS1jWDE5TjFZWVdrTE1hdVA4elAyLTFHam11WU9TWHJYZjAyOEtucExpd0lZOEp0Qm5Hb2VEONIBzgFBVV95cUxPb21naTJQdGJrNHljdjFfWFhNSmExTFBXSUI4Umh2ZkU0eVdWUXczbjl4TVBfNGtOb1NBMllpY3JLTG9sSV85U3RFb211OGZuc291Q3RDQkRyb3Y1ZHNwekNOSkkyNUM5czgxQzdfN2c4VkVzNnRXOWREVkwzdHBGdm5nWDQ2M2p1SVVTWDNFM0Qzd3FnVWVNakVLUEFETDU5dVBDcUtyaTZUbWEyZjRBNW40djM1RXhEWWZSbWdWZ3N1QW4yb1VYOWdGMUxBZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-057",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD Becomes Brazil's Fourth-Largest Automaker As Market Share Nearly Doubles To 8.4% - NDTV Profit",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxObTJmcFFvOE9aa0xid20wQVNpNFRBTnZNenhXbWlKM3Z1aTc2Y1dQa0JVWjdHeDdBWHk5bFBPczY4Q2pMemlfREViOFctVG1fZ2Z5dDlNRFFtOEFFXzZrRTV6UFdIMl9vOGVjYnU1bH",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObTJmcFFvOE9aa0xid20wQVNpNFRBTnZNenhXbWlKM3Z1aTc2Y1dQa0JVWjdHeDdBWHk5bFBPczY4Q2pMemlfREViOFctVG1fZ2Z5dDlNRFFtOEFFXzZrRTV6UFdIMl9vOGVjYnU1bHZSYU5ldHdNYlRnREZDZ29LTk5hUnVuSGRiZlI2cjQyMDJTbXNiUkFlYXlhY1BnVld6MHN6cDBCTHR4Y044akk4eGdKNjhiczAxZXJYdlliMjVISDFYc3fSAc4BQVVfeXFMTXYyWUljanZaSWI0LUc2M09GbkdWU2V0OXlZU2VKU2QtVXBLcVNWei1jdnhZZUU2NGxRNXI0R2dHcHVuTU40UTRZMkROQW1QWGZpb2Z3U2lWSm5iRjRZbkNscUFRNG5FNWRuNW9WeEM4UVhhdG5fS3BGSF8xYklwa3VzakpRQnZJa0xjMkpnMXhsaG5QVGZaVjhtZkc1b3luT2JOWFl1aUZaQ3N3Z2Q0MkwzUm56UURhOTl2bUw1bGd1YkRJMjk3NEYxQ0d1WlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-058",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3plSUphX29VWjc1elI2UmRIYWxtS0pQaU45dGZJS0I2TkhTRkhwRlN5LU16YWFZeGlVTFlhUUVqUUNITlhhTVN0aDY4cHpWck9yb2V5eTNVMVZBWkNqNnlDMklfZ090R0MtQkdIa2",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3plSUphX29VWjc1elI2UmRIYWxtS0pQaU45dGZJS0I2TkhTRkhwRlN5LU16YWFZeGlVTFlhUUVqUUNITlhhTVN0aDY4cHpWck9yb2V5eTNVMVZBWkNqNnlDMklfZ090R0MtQkdIa2NmM0xVNV94dHhQN3ByTjFrQV9pcmlRUy1BcVZQQ3NMdFB6MC1YV0hPTXFJOUhYczN0YXZBX0p4RmVWQkZKUlhFVzBmMGtPQnI2RWk1R0JuR3FPTmRuQmxXUm4yMUVoVUNGVXpfWW50YVBlYUhleWNld2xFRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-059",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD ends 2026 as Brazil's fourth-largest automaker with 8.4% market share - MLQ.ai",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjVjYWIxWS0zT1A0SGlGNERYNU5ESUNKM2w1eVN4YVo5ZlZuTmxxbkg0MzVfTEtfc1NiYXBXYllMUzVFQmJyZG00cFpYSXgyaHg4YV9PRmNwaWVBd1ZZQ2FKd004RlZwdnRXWVF3cT",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjVjYWIxWS0zT1A0SGlGNERYNU5ESUNKM2w1eVN4YVo5ZlZuTmxxbkg0MzVfTEtfc1NiYXBXYllMUzVFQmJyZG00cFpYSXgyaHg4YV9PRmNwaWVBd1ZZQ2FKd004RlZwdnRXWVF3cThYTGo1TDZielNlaHJSek9lLWc3UWxfWDlnVTl4ek1jY29oR3E5TGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "byd-2027-01-01-060",
+    "date": "2027-01-01",
+    "companies": [
+      "byd"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share - AOL.co.uk",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHB6SlFrcGRxcUdyZTZKSVZLUC10V1FWN3h0d0NPRzUtNG5nWGE0aXNTVU1kdVpXc2hTNVZTWjlzMzN5NHhFVWotdFVIUHhlR3lvSHJyTVBfNHc5aDNZRnY2MmZlOXdvYlRIdHZSQ2",
+    "sources": [
+      {
+        "name": "byd",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3eHB6SlFrcGRxcUdyZTZKSVZLUC10V1FWN3h0d0NPRzUtNG5nWGE0aXNTVU1kdVpXc2hTNVZTWjlzMzN5NHhFVWotdFVIUHhlR3lvSHJyTVBfNHc5aDNZRnY2MmZlOXdvYlRIdHZSQ2lMUEE1QzF5YnFpMU42SzQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ford-2027-01-01-061",
+    "date": "2027-01-01",
+    "companies": [
+      "ford",
+      "stellantis"
+    ],
+    "topics": [
+      "auto_tariff_trade",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Forget Ford: Stellantis Has More to Lose From Trump’s 35% Canadian Auto Tariff - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0ZFQlZCNVdXemtXYTcxazJiQWpjRkJCMzVCTHg4ZVNBSE94TXhLUzJvdk5aNTdvMWlIY3N2ZTZ6S1B1VGN5bktVQzBMWGs3OFFGakFWcGtfVTg2YlZDRXo2Uk9Sck1lc0lyWHRQbE",
+    "sources": [
+      {
+        "name": "stellantis",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0ZFQlZCNVdXemtXYTcxazJiQWpjRkJCMzVCTHg4ZVNBSE94TXhLUzJvdk5aNTdvMWlIY3N2ZTZ6S1B1VGN5bktVQzBMWGs3OFFGakFWcGtfVTg2YlZDRXo2Uk9Sck1lc0lyWHRQbEpfY0IxSzNmYVpPNEdaUWRFWXM1cmI5Z2ttbzVfenJDWHU0ck55aFp3NFJVdzhETllKRkNUdVBuVVVQaXlpaEs4V2ZrRzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "stellantis-2027-01-01-062",
+    "date": "2027-01-01",
+    "companies": [
+      "stellantis"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Stellantis Offloads Stake in USA Battery JV - Rigzone",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFpxNTVhMTFRd3psRXpxS0Y2QU4wOG1jMHBFOGxYU29RZWg2Vk9iRndubDVtNHB1Nkl2M3FmMTJWNkxLMXdhT0hfS2I4Mk9zdTVwcTVoaVRKakw1UzQ5NHB3a1ZIUkdqRVJKb0lJZG",
+    "sources": [
+      {
+        "name": "stellantis",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFpxNTVhMTFRd3psRXpxS0Y2QU4wOG1jMHBFOGxYU29RZWg2Vk9iRndubDVtNHB1Nkl2M3FmMTJWNkxLMXdhT0hfS2I4Mk9zdTVwcTVoaVRKakw1UzQ5NHB3a1ZIUkdqRVJKb0lJZGRfcVEzRGpoa2lxNnY2ZFM1RzVRNmtlNWJoTDNvWXFSdGlUYWZWYnhndEdpUTRweGRiWVdudlItbkg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tesla-2027-01-01-063",
+    "date": "2027-01-01",
+    "companies": [
+      "tesla"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tesla seat patent reveals a quieter way to build cars faster",
+    "summary": "<p>Tesla seat patent shows wiring built into the frame to save manufacturing time and cost</p>\n<p>The post <a href=\"https://www.teslarati.com/tesla-seat-patent-wiring-assembly/\">Tesla seat patent reve",
+    "sources": [
+      {
+        "name": "teslarati",
+        "url": "https://www.teslarati.com/tesla-seat-patent-wiring-assembly/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-064",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "ev_penetration",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "This 1982 Dodge Ram Bought to Flee Nuclear War Is Still in the Barn With 239 Miles",
+    "summary": "<p>Uncle Bob's Mad Max getaway truck never got its moment. It doesn't run, but bidding has topped $21,000 and there's no reserve.</p>\n<p>The post <a href=\"https://www.thedrive.com/news/this-1982-dodge",
+    "sources": [
+      {
+        "name": "thedrive",
+        "url": "https://www.thedrive.com/news/this-1982-dodge-ram-bought-to-flee-nuclear-war-is-still-in-the-barn-with-239-miles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-065",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Chinese OEMs Hit 16.7% Share in Mexico, Reshaping Dealer Margins - Mexico Business News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNZXFka09GTTNvaHdXNmlzSDNrc0dGME5BaTJfMUVOcTViOGRaejdXZ2owZzMzNklHc1dYRGxBaFlJcnU4OHY0Q2g4ajVfVXV4cE50b1l3aE1rNlBVcGlWSWhwaVRIcERQSHdHQUVWZm",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZXFka09GTTNvaHdXNmlzSDNrc0dGME5BaTJfMUVOcTViOGRaejdXZ2owZzMzNklHc1dYRGxBaFlJcnU4OHY0Q2g4ajVfVXV4cE50b1l3aE1rNlBVcGlWSWhwaVRIcERQSHdHQUVWZmtMUFZRelpwTHlDV2RUanRYS3JmX1lEREo4R0NhZEkzbjBHd21XbFZEOVZTNXpuSDBUeS1odQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-066",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Which Southeast Asian country has the biggest electric car market? - VnExpress International",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGJ4YjlLTWZ4LTVENVJBci1vN2M0djFZMy13SUlfTlRESDV0U0VEeEx2U09ISDVWczVrNzhraE05VTgtU2xHamlhREZUbEFVMnNRTlBBMElWOExiVGZreFh5eVgwYVFhcklkRGpsa0",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGJ4YjlLTWZ4LTVENVJBci1vN2M0djFZMy13SUlfTlRESDV0U0VEeEx2U09ISDVWczVrNzhraE05VTgtU2xHamlhREZUbEFVMnNRTlBBMElWOExiVGZreFh5eVgwYVFhcklkRGpsa0dBbk9mWUNnb0NMSE41MWlGUUtwb0ZIU1ExWEsxLU1TWjQzRXhXN3g1OTd6b2hRQU9vMENiUExyM19CLXZVMFpqdnJIa2hTU1BYRTY5N2ZZUW5Sem5Z?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-067",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Small U.S. Shop Is Bringing Back The Wild 1990s Romulus Predator",
+    "summary": "The Romulus Predator was supposed to be one of the first American-made supercars. Now, a shop in Wisconsin plans to update and resurrect the concept.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2359431/romulus-predator-sema-return/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-2027-01-01-068",
+    "date": "2027-01-01",
+    "companies": [
+      "volkswagen"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Audi Has Approval To Start Level 4 Testing In Germany",
+    "summary": "Audi has taken the lead on developing VW Group&#39;s autonomy capabilities. It now has the green light to begin testing Level 4 capabilities on public roads.",
+    "sources": [
+      {
+        "name": "carscoops",
+        "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gm-2027-01-01-069",
+    "date": "2027-01-01",
+    "companies": [
+      "gm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
+    "summary": "GM’s patent imagines control pucks and replaceable grips that move between the steering wheel, cabin mounts, and a wheelchair joystick.",
+    "sources": [
+      {
+        "name": "motor1",
+        "url": "https://www.motor1.com/news/820561/gm-steering-wheel-patent-wheelchair/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-070",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China's Flying Car Dream Just Hit A Major Roadblock",
+    "summary": "Aridge denies large-scale layoffs while the X3-F misses its 2026 target and engineers pivot toward the six-seat A868 program.",
+    "sources": [
+      {
+        "name": "motor1",
+        "url": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-071",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+    "summary": "<p>The US Army is taking another step on its journey into all-electric solar powered un-crewed aircraft, with the Air Force, Navy, and Marine Corps also on board with zero emission flight.</p>\n<p>The ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
         "type": "rss"
       }
     ]
@@ -2474,6 +3631,45 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-31-082",
+    "date": "2026-12-31",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New Hampshire Joins Hyundai, Kia Settlement Over Engine Defects - Patch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTTJxd3ZhLXFWZnJIMGZrbVZEb0FpMnc3Z09IOVZQN29BWmIweDBOWkRCeTh5TWFTRHFLYmt6bTRhU1pVWDAxV1h6bnZKM3VBY0JqbGlkZ09yNUpnNVNKZTJWWlZ1VHBKb3czRUU2bX",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTTJxd3ZhLXFWZnJIMGZrbVZEb0FpMnc3Z09IOVZQN29BWmIweDBOWkRCeTh5TWFTRHFLYmt6bTRhU1pVWDAxV1h6bnZKM3VBY0JqbGlkZ09yNUpnNVNKZTJWWlZ1VHBKb3czRUU2bXdITHROdkxEUWYxbmdfeWliZDJZNV9nNU1RemJwVXFQNk04anhpMWxXR1VoTXZXTXJfdUZtX3B6R3fSAboBQVVfeXFMT3NUVFUyYUR5TGlXTzZ0aUVBSklvQUNQYmdONXU2eUNPUDJoZTdJSEk2elBxU0JNb0VidENQX1FVN2Zyenl0cHMzUnZpMk0tLUszSzJoaWFfTDV3czVVcV9YTjRxVWNEbGNWcnJvUDUzSnpzbWxnVWpwSFVxSE80QWFSZDQxbDgyRHpVTmJDRl96c2xJQ0lWb3FiS3NoalAzSVY3RVFOOW9vMXFGOFJsM2hRZDlGUmdtSk9n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-083",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers - PBS",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTJ4OGM3Tm5KalZwWGRRczVPYmJZOFk0LXdVTEtrQkZ4UkI0SEs4UHRHb004Rm1PYUlZRDdPQXVTMVNBNDFQSzNtYlgxMFBMQXdOb2tORG92MGZ6T3VZWkdFcGVfTnRreVVXWVBqeE",
+    "sources": [
+      {
+        "name": "google_auto_industry",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTJ4OGM3Tm5KalZwWGRRczVPYmJZOFk0LXdVTEtrQkZ4UkI0SEs4UHRHb004Rm1PYUlZRDdPQXVTMVNBNDFQSzNtYlgxMFBMQXdOb2tORG92MGZ6T3VZWkdFcGVfTnRreVVXWVBqeEJEdkZIc3FwZ2dLS2hIRU14ODFPYndsWlBVZWRadEdJUDl6YW94LTFRNlp6XzlfbVF0eTFvb1hJU0x2Q1V5d0tUQVQ2U1VFbU1DR2pHcldORTdvZlVMTEY0RGNxV3pvUjhCUzNNUnNn?oc=5",
         "type": "rss"
       }
     ]
@@ -4779,6 +5975,231 @@
     ]
   },
   {
+    "id": "nippon_steel-2026-12-30-119",
+    "date": "2026-12-30",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Corp (NPS.HM) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMQklobjdtVEk5QWhtX2gtU1M5c2tobW1XRGd5dlY1ZER2Z0xWT2xmTE9KSWFleS05Qmw1Q1p1V1B5RnBZNkFLVHh0YlFYc3kyTWRMdQ?oc=5\" target=\"_blank\">Nippon Steel ",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMQklobjdtVEk5QWhtX2gtU1M5c2tobW1XRGd5dlY1ZER2Z0xWT2xmTE9KSWFleS05Qmw1Q1p1V1B5RnBZNkFLVHh0YlFYc3kyTWRMdQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-30-120",
+    "date": "2026-12-30",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BUzJqU1lHMmZtajNScWphYnhfQ3JFWTAzRzBDbVFiNnZIdTdwVm9ZampfU2gyeWxWWHhGWjhodmEzNkZUWTh2dVZVWXlGN29tZ0wycV9hYlJ5THIzSkYxdzZIRmc?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BUzJqU1lHMmZtajNScWphYnhfQ3JFWTAzRzBDbVFiNnZIdTdwVm9ZampfU2gyeWxWWHhGWjhodmEzNkZUWTh2dVZVWXlGN29tZ0wycV9hYlJ5THIzSkYxdzZIRmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-12-30-121",
+    "date": "2026-12-30",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Corp (NPS.HM) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WWgyYlFvcnd0S24xWUhKMk55QWxJTWtncnE3MjZlaV9NcXhRWjlTS19BYmhQZ1c4VU9iNVpOQXdYUHZ2eG9pdVRwbHQ0TWpuaEEwTVlha3ZLVFFyd3JhMA?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WWgyYlFvcnd0S24xWUhKMk55QWxJTWtncnE3MjZlaV9NcXhRWjlTS19BYmhQZ1c4VU9iNVpOQXdYUHZ2eG9pdVRwbHQ0TWpuaEEwTVlha3ZLVFFyd3JhMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-122",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai, Kia owners could get free engine replacements and cash reimbursements after $80M settlement — see who qualifies - New York Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVkVSUXFiME5raDdlREM4RkxiMlE5NlVuOGpGWWkzazAyWDFlaVJvRHJLcV94OXRHRGU0ODNfN0p6UG02TXBaN19XY0VsWDFxWXZFLVpUVkk4NnNENHJaYmNCNWJmb2c5bWpMSW9la1",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVkVSUXFiME5raDdlREM4RkxiMlE5NlVuOGpGWWkzazAyWDFlaVJvRHJLcV94OXRHRGU0ODNfN0p6UG02TXBaN19XY0VsWDFxWXZFLVpUVkk4NnNENHJaYmNCNWJmb2c5bWpMSW9la1p6dlRBVklpSmRRYXMwSkpqN1hRUjlfc0JSMzBGT3ItOVFSZlpUN2pRX2tlVjdPSDZHMjlJSGRuZXQ3dUR0S2d1dDA4elVDWThmRFkxOFN3ZVdPYXBiNnkyUi1zYmR1UFVjU3I5QUltVWdvZ2ZXa0lXSTQ2T1FaNXE5TG9RcklR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-123",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hyundai and Kia will pay $80 million in settlement over engine defects - Los Angeles Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNX29KX3dVS2IwZ0dOX29XTlRhc2dELW1rVVdpYjhOcHlQY2RyNXRWMnhwX0F6THVuaTV1TWpzT3RNTjdLS1VHaGF6TVZoNHBEOHc5Mk1GS0xqNmNyUWkyWHZvcEdrR0VDeE92OFM3M1",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX29KX3dVS2IwZ0dOX29XTlRhc2dELW1rVVdpYjhOcHlQY2RyNXRWMnhwX0F6THVuaTV1TWpzT3RNTjdLS1VHaGF6TVZoNHBEOHc5Mk1GS0xqNmNyUWkyWHZvcEdrR0VDeE92OFM3M1dNSnhjNi1jM3gxUGJGbEppSXEwcVVBVEMwRnNqVFFxMndrWVU1X2tsWFBmcGNjc2Jycnh4dVFtR3RFOU1qanJvVXFYTXVkdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-124",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz - CarScoops",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZnBDZUlqRkFmb2xqWHM1Q0llQ3c3bUhEa0RVaFZ3Y2NlZ2IyVU0wUHZCemFMVVluZFR1dkoxajVSd1UydW9lX0VMWEhfOVBxNVVpUzBnNjZOMGFyV3c4b1dzdlR0azM2SGE0?oc=5\"",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZnBDZUlqRkFmb2xqWHM1Q0llQ3c3bUhEa0RVaFZ3Y2NlZ2IyVU0wUHZCemFMVVluZFR1dkoxajVSd1UydW9lX0VMWEhfOVBxNVVpUzBnNjZOMGFyV3c4b1dzdlR0azM2SGE0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-125",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Oregon reaches $80M settlement with Hyundai, Kia over engine fires - KOIN.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQelEzMDZ5N19XX3otUDV4bWJzWWtYdVpCcU1famVUc0FFck16OGs1czhqcDhQVHc0a29ycThUWXBpWDlLQzNOZXE4LWNnRUNTQ2tSZWhmUjNDblk4WmEwTVF6YlBvc3FlMktoTktHbz",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelEzMDZ5N19XX3otUDV4bWJzWWtYdVpCcU1famVUc0FFck16OGs1czhqcDhQVHc0a29ycThUWXBpWDlLQzNOZXE4LWNnRUNTQ2tSZWhmUjNDblk4WmEwTVF6YlBvc3FlMktoTktHbzRHb0lxbTBqQ01hQXhsSy05QUlQeEdHZEZmeW42NzBMejlTeG9lQ1hTV1EzNmZlUU3SAaQBQVVfeXFMTWdQNzlTUnR1cHZkSm9uM1h1cjM3aUFZcXVzdWZsRTVOR2YxTEw3ZnBtNjU1bDVidXZvZ0g1ck9SdEdCc0dmM05ZTHkxTFl5Xzh5S2lZR081RVZCdDNhd24wLVU3UE9INnhwVlJYYzlmU3dra3d0UjFFQ0o4VWdPQnNwckxSeV9jSUhfQWpVQWQyNW1DYURkUmRuSG5mVmkwX2tsWWE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-126",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AG James Secures $80 Million for Car Owners Affected by Hyundai and Kia s Engine Failures - WSTM",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONjNSMk9LYmlEYlNkQ3dUbklDRXFMYTc1VjdCeWJ5NDdiM0tTX3NsNUNfR2JRLU8yYWQtS3RwT3o3VENMNk5GUk9DU2R0VTYyWUxUeHpQZFljZWd6c2U0b0gya1UwOUNVWXVrdGxWUF",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONjNSMk9LYmlEYlNkQ3dUbklDRXFMYTc1VjdCeWJ5NDdiM0tTX3NsNUNfR2JRLU8yYWQtS3RwT3o3VENMNk5GUk9DU2R0VTYyWUxUeHpQZFljZWd6c2U0b0gya1UwOUNVWXVrdGxWUFRDS3h1dk5YbWh6eFUzNF9xRTJSODUzNjd4ZmpFd2EzWDNZWVRRNzhKNXpnLUNuT2daM25mbWY1V1R3Q3k4SUNEYjlIc3dnSUVhVXhuSWNn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-127",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Utah joins $80M nationwide settlement with Kia, Hyundai over engine fire risks - KUTV",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUNocy1JWDRaTFhOTUJseE9NLTlrcGlFWUktYUM1SXBXZzI2R1lJZ3FNNTg4YkpDLWNGeHVqRlpkRUpPbHY4Y1JsVDJLcVhCS3d0QjQyOFJIQmotNUR0QldVZmg1VGZUV2R5Mm03X0",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUNocy1JWDRaTFhOTUJseE9NLTlrcGlFWUktYUM1SXBXZzI2R1lJZ3FNNTg4YkpDLWNGeHVqRlpkRUpPbHY4Y1JsVDJLcVhCS3d0QjQyOFJIQmotNUR0QldVZmg1VGZUV2R5Mm03X01SaEw2RzNKZXpvR2lNQm5QLUI4R1BUZzV6d2ZaUEtmNGhFdzRqSmRHYkV3QnBtajNUem5sM2JnblR6c3g1NzJtUWpwTXgxQW8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-30-128",
+    "date": "2026-12-30",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Hyundai Motor Group Expands Social Contributions Using Automotive Technology - 조선일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmh3YTRQRFR5dVVRTGJKS21XMzR0NWV2Z0pKR0JRbTFPWnNTTGpNTnh2bjc0YzY3a2FfNlpQeXo4V2hZWEhJZkRfVXNVMWh5aFBKLW5FTlVzX2RaT210RTNnT0NTYk5EWmV3TmJGOF",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmh3YTRQRFR5dVVRTGJKS21XMzR0NWV2Z0pKR0JRbTFPWnNTTGpNTnh2bjc0YzY3a2FfNlpQeXo4V2hZWEhJZkRfVXNVMWh5aFBKLW5FTlVzX2RaT210RTNnT0NTYk5EWmV3TmJGOFRTck1SRU5ZX1ctRFQ1YndHaWRxUjRaaWVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-129",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "ev_penetration",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China Unveils Fresh Subsidies for Electric Vehicle Buyers - WSJ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPUG05aUtzMzRjTzQ3b0l6MEhJaC00eXBtUC1GQ04yRUtMVWNJbEx0OFQ5TzlqRmh5aVpDZzQyelJHelA4OHFyWk04UFlFU1RmWllNUkp3U2ZmMkZyZWcycUVLc3V0QUxYWndPb05xbl",
+    "sources": [
+      {
+        "name": "google_ev_market",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUG05aUtzMzRjTzQ3b0l6MEhJaC00eXBtUC1GQ04yRUtMVWNJbEx0OFQ5TzlqRmh5aVpDZzQyelJHelA4OHFyWk04UFlFU1RmWllNUkp3U2ZmMkZyZWcycUVLc3V0QUxYWndPb05xblBzcUZzMlU3bUNmaUJiUUZMTnQ2cjA0TXltUHQyMW02ZFk2ZTVXMjZxa3FnMG8wUlpRZFVB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "posco-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [
@@ -6996,6 +8417,26 @@
       {
         "name": "stellantis",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmFXMmZpVHNIeUQzSGpDQzFCa2tWTVAtZHRIcHBwZzBWQkdIRzlSOGhYWjVhbHFuOWZQR0RKVE94SEFyOFpDNUVtNmM4bGxoU056ZTdTb2REa1FBdWRvRkIwRXFqTEhxZXlJdWxvRVhoamlRMVRoVGZqTjQ1NDUyMV9pdHZqSzlObzJjRUFB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-2026-12-29-114",
+    "date": "2026-12-29",
+    "companies": [
+      "hyundai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Hyundai and Kia to pay $80 million to settle claims they were slow to recall fire-prone engines - CBS News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTZOM3dyOHpzenFEcmFUaTh5QXYxRE9Sd1JvdmRSR2FDOVpZcFpaYmFTTVYwSE05U29rYmFqcW9ZbkZXVlJDdnNHNU9rR1F3YW41WGRkcHd5bGJaNjFib3hFM08zQnBnbmhRV2doWV",
+    "sources": [
+      {
+        "name": "hyundai",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTZOM3dyOHpzenFEcmFUaTh5QXYxRE9Sd1JvdmRSR2FDOVpZcFpaYmFTTVYwSE05U29rYmFqcW9ZbkZXVlJDdnNHNU9rR1F3YW41WGRkcHd5bGJaNjFib3hFM08zQnBnbmhRV2doWVJZYmk1eXdQOG0tbXJLeFNWTE53?oc=5",
         "type": "rss"
       }
     ]
